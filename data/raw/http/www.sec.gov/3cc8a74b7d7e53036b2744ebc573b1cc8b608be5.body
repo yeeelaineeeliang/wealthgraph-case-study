@@ -1,0 +1,166 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002001426</cik>
+        <entityName>ROC Asia Pacific Private Equity Fund VI</entityName>
+        <issuerAddress>
+            <street1>C/O ROC CAPITAL PTY LIMITED</street1>
+            <street2>LEVEL 4, 11 YOUNG STREET</street2>
+            <city>SYDNEY, NEW SOUTH WALES</city>
+            <stateOrCountry>C3</stateOrCountry>
+            <stateOrCountryDescription>AUSTRALIA</stateOrCountryDescription>
+            <zipCode>2000</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>61(0) 2 9099 1900</issuerPhoneNumber>
+        <jurisdictionOfInc>AUSTRALIA</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Other</entityType>
+        <entityTypeOtherDesc>Private equity fund as a Trust entity.</entityTypeOtherDesc>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2023</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Lance</firstName>
+                <middleName>M.</middleName>
+                <lastName>Zarb</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Roc Asia Pacific Private Equity Fund VI</street1>
+                <street2>Level 4, 11 Young Street</street2>
+                <city>Sydney, New South Wales</city>
+                <stateOrCountry>C3</stateOrCountry>
+                <stateOrCountryDescription>AUSTRALIA</stateOrCountryDescription>
+                <zipCode>2000</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Company Secretary/Director of Roc Capital Pty Limited, the Manager of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Frewen</firstName>
+                <lastName>Lam</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Roc Asia Pacific Private Equity Fund VI</street1>
+                <street2>Level 4, 11 Young Street</street2>
+                <city>Sydney, New South Wales</city>
+                <stateOrCountry>C3</stateOrCountry>
+                <stateOrCountryDescription>AUSTRALIA</stateOrCountryDescription>
+                <zipCode>2000</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Michael</firstName>
+                <lastName>Lukin</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Roc Asia Pacific Private Equity Fund VI</street1>
+                <street2>Level 4, 11 Young Street</street2>
+                <city>Sydney, New South Wales</city>
+                <stateOrCountry>C3</stateOrCountry>
+                <stateOrCountryDescription>AUSTRALIA</stateOrCountryDescription>
+                <zipCode>2000</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Private Equity Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>3C.7</item>
+            <item>06b</item>
+            <item>3C</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0000911420-24-000163</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2023-10-10</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+            <isOtherType>true</isOtherType>
+            <descriptionOfOtherType>Trust interests</descriptionOfOtherType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>5000000</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>300000000</totalOfferingAmount>
+            <totalAmountSold>146520000</totalAmountSold>
+            <totalRemaining>153480000</totalRemaining>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>42</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>ROC Asia Pacific Private Equity Fund VI</issuerName>
+                <signatureName>/s/ Lance M. Zarb</signatureName>
+                <nameOfSigner>Lance M. Zarb</nameOfSigner>
+                <signatureTitle>Secretary/Director of Manager of Issuer</signatureTitle>
+                <signatureDate>2025-07-23</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

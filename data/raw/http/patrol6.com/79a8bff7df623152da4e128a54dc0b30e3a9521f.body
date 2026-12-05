@@ -1,0 +1,104 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<title>About · PATROL6</title><link rel="canonical" href="https://patrol6.com/about.html"><meta name="description" content="PATROL6 combines AI body cameras, live command-center visibility, automated incident reporting, and evidence workflows so private security operators can execute faster and present cleaner proof to clients and stakeholders."><meta property="og:type" content="website"><meta property="og:site_name" content="PATROL6"><meta property="og:locale" content="en_US"><meta property="og:title" content="About · PATROL6"><meta property="og:description" content="PATROL6 combines AI body cameras, live command-center visibility, automated incident reporting, and evidence workflows so private security operators can execute faster and present cleaner proof to clients and stakeholders."><meta property="og:url" content="https://patrol6.com/about.html"><meta property="og:image" content="https://patrol6.com/assets/products/product-system-patrol6-v3.jpg"><meta property="og:image:width" content="1536"><meta property="og:image:height" content="1024"><meta property="og:image:alt" content="P1 body camera and BC1 Badge Cam on a pale desk in window light, in front of a monitor showing the Patrol6 live dashboard."><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"AboutPage","@id":"https://patrol6.com/about.html#webpage","url":"https://patrol6.com/about.html","name":"About · PATROL6","description":"PATROL6 combines AI body cameras, live command-center visibility, automated incident reporting, and evidence workflows so private security operators can execute faster and present cleaner proof to clients and stakeholders.","inLanguage":"en","isPartOf":{"@type":"WebSite","@id":"https://patrol6.com/#website","name":"PATROL6","url":"https://patrol6.com/"},"breadcrumb":{"@id":"https://patrol6.com/about.html#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://patrol6.com/about.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://patrol6.com/"},{"@type":"ListItem","position":2,"name":"About","item":"https://patrol6.com/about.html"}]}]}</script><link rel="icon" href="assets/brand/favicon-jakarta-6-v1.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-jakarta-6-v1-32.png"><link rel="stylesheet" href="typography.css?v=f4b50c8414"><link rel="stylesheet" href="base.css?v=9658b9a24b"><link rel="stylesheet" href="site.css?v=a17b85c23d"><link rel="stylesheet" href="product-detail.css?v=d5f71df92c"><link rel="stylesheet" href="company-pages.css?v=beca8a953a"><script src="company-pages.js?v=beca8a953a" defer></script><link rel="stylesheet" href="layout-grid.css?v=f20cd6ed94"><link rel="stylesheet" href="baseline-type.css?v=f20cd6ed94"><script src="navigation.js?v=1dda71f2f1" defer></script><script src="analytics.js?v=bcac1753da" defer data-measurement-id="G-E7WC78TKD2" data-host="patrol6.com"></script>
+<link rel="stylesheet" href="demo-request.css?v=0552c3ef0a"><script src="demo-request.js?v=0552c3ef0a" defer></script></head><body id="top">
+<header class="site-header" data-responsive-header><div class="wrap header-inner">
+  <a class="brand brand-logo" href="index.html#top" aria-label="PATROL6 home"><span class="brand-mark"><span class="brand-word">PATROL</span><span class="brand-digit">6</span></span></a>
+  <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+    <a href="index.html#top">Overview</a><a href="index.html#wearables">Wearables</a><a href="index.html#how">How it works</a>
+    <a href="index.html#products">Products</a>
+    <a href="index.html#solutions">Solutions</a>
+    <details class="login-menu" data-nav-dropdown>
+      <summary>Login <span class="login-chevron" aria-hidden="true"></span></summary>
+      <div class="login-menu__links"><a href="https://prod.patrol6.app/">Patrol6</a><a href="https://enterprise.report6.ai/auth/login/">Report6</a></div>
+    </details>
+  </nav>
+  <button class="button nav-contact" type="button" data-open-demo="navigation">Let’s talk</button>
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+</div></header><main><div id="company-content" class="company-page company-about">
+<section class="company-hero"><div class="wrap"><p class="eyebrow">About PATROL6</p>
+<h1>PATROL6 is building an AI body camera platform for modern private security teams</h1><p class="company-lead">PATROL6 combines AI body cameras, live command-center visibility, automated incident reporting, and evidence workflows so private security operators can execute faster and present cleaner proof to clients and stakeholders.</p>
+<div class="actions"><a class="button" href="patrol6.html">Explore the platform</a><button class="button secondary" type="button" data-open-demo="about_contact">Contact PATROL6</button></div>
+<p class="company-profile">For third-party coverage and public company records, see the <a href="https://ipvm.com/reports/patrol6-profile-2026" target="_blank" rel="noopener noreferrer">IPVM company profile</a>.</p></div></section>
+<section class="company-section company-principles"><div class="wrap"><article><h2>Built for private security</h2><p>PATROL6 focuses on the workflows private security operators actually run: field capture, reporting, escalation, and client accountability.</p></article><article><h2>AI body camera plus workflow layer</h2><p>The platform pairs body-worn capture with reporting speed, command-center visibility, and enterprise-ready evidence posture.</p></article><article><h2>Operator-first rollout mindset</h2><p>The goal is a system teams can evaluate, pilot, deploy, and defend with procurement, legal, and client stakeholders.</p></article></div></section>
+<section class="company-section company-soft"><div class="wrap"><div class="company-section-heading"><h2>Where to go next</h2><p>Whether you&#x27;re evaluating, operating, or integrating, these pages are the fastest way to get up to speed on PATROL6.</p></div><div class="company-resources"><a class="company-resource" href="patrol6.html"><h3>AI Body Camera <span aria-hidden="true">↗</span></h3><p>Review the core PATROL6 platform for private security teams.</p></a><a class="company-resource" href="ai-body-camera-buyers-guide.html"><h3>Buyer&#x27;s Guide <span aria-hidden="true">↗</span></h3><p>Compare evaluation criteria, pilot metrics, and rollout assumptions.</p></a><a class="company-resource" href="ai-body-camera-pilot-scorecard.html"><h3>Pilot Scorecard <span aria-hidden="true">↗</span></h3><p>Download the weighted private-security scorecard for body camera pilots.</p></a><a class="company-resource" href="enterprise-readiness.html"><h3>Enterprise Readiness <span aria-hidden="true">↗</span></h3><p>Understand evidence integrity, governance, and procurement posture.</p></a><a class="company-resource" href="private-security-body-camera-rfp-checklist.html"><h3>RFP Checklist <span aria-hidden="true">↗</span></h3><p>Use the private-security procurement checklist to structure vendor review.</p></a><a class="company-resource" href="developers.html"><h3>Developer API <span aria-hidden="true">↗</span></h3><p>Explore the integration guide, API reference, and OpenAPI contract.</p></a></div></div></section>
+</div></main>
+<footer class="site-footer full-footer" id="footer"><div class="wrap">
+  <div class="footer-grid">
+    <div class="footer-intro">
+      <a class="brand" href="index.html#top" aria-label="PATROL6 home"><span class="brand-mark"><span class="brand-word">PATROL</span><span class="brand-digit">6</span></span></a>
+      <p>AI assistance for the work in front of you. Reliable work, supervisor visibility, and less paperwork, with a shared memory for the whole team.</p>
+    </div>
+    <nav class="footer-column" aria-labelledby="footer-patrol6"><h2 id="footer-patrol6">Patrol6</h2><ul>
+      <li><a href="patrol6.html">Overview</a></li>
+      <li><a href="patrol6.html#cameras">Cameras &amp; hardware</a></li>
+      <li><a href="patrol6.html#integrations">Integrations &amp; API</a></li>
+      <li><a href="patrol6.html#pricing">Pricing</a></li>
+      <li><a href="patrol6.html#faq">FAQ</a></li>
+      <li><a href="patrol6.html#support">Support</a></li>
+    </ul></nav>
+    <nav class="footer-column" aria-labelledby="footer-report6"><h2 id="footer-report6">Report6</h2><ul>
+      <li><a href="report6.html">Overview</a></li>
+      <li><a href="report6.html#download">Get the app</a></li>
+      <li><a href="report6.html#templates">Report templates</a></li>
+      <li><a href="report6.html#pricing">Pricing</a></li>
+      <li><a href="report6.html#faq">FAQ</a></li>
+      <li><a href="https://report6.ai/support">Support</a></li>
+    </ul></nav>
+    <nav class="footer-column" aria-labelledby="footer-solutions"><h2 id="footer-solutions">Solutions</h2><ul>
+      <li><a href="security.html">Security</a></li>
+      <li><a href="property.html">Property management</a></li>
+      <li><a href="retail.html">Retail</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="index.html#conversation">Your industry</a></li>
+    </ul></nav>
+    <nav class="footer-column" aria-labelledby="footer-resources"><h2 id="footer-resources">Resources</h2><ul>
+      <li><a href="developers.html">Developer API</a></li>
+      <li><a href="https://trust.patrol6.com/">Trust Center</a></li>
+      <li><a href="enterprise-readiness.html">Enterprise readiness</a></li>
+      <li><a href="privacy-policy.html">Privacy policy</a></li>
+      <li><a href="terms-of-service.html">Terms of service</a></li>
+      <li><a href="accessibility.html">Accessibility</a></li>
+    </ul></nav>
+    <nav class="footer-column" aria-labelledby="footer-company"><h2 id="footer-company">Company</h2><ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="mailto:info@patrol6.com">Contact</a></li>
+      <li><button class="footer-demo" type="button" data-open-demo="footer">Request a demo</button></li>
+    </ul></nav>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copyright">© <span data-current-year>2026</span> PATROL6, Inc. All rights reserved.</p>
+  </div>
+</div></footer><dialog class="demo-dialog" id="demo-request-dialog" aria-labelledby="demo-request-title" aria-describedby="demo-request-intro">
+  <button class="demo-dialog__close" type="button" data-close-demo aria-label="Close demo request"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  <h2 id="demo-request-title">Request a demo</h2>
+  <p class="demo-dialog__intro" id="demo-request-intro">Fill out the form below and we’ll get back to you shortly.</p>
+  <form class="demo-form" action="https://formsubmit.co/ajax/info@patrol6.com" method="post">
+    <input type="hidden" name="_subject" value="Demo Request - PATROL6">
+    <input type="hidden" name="product" value="General">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden aria-hidden="true">
+    <fieldset class="demo-form__fields">
+      <legend class="demo-form__sr-only">Your contact details</legend>
+      <div class="demo-form__field"><label for="demo-name">Name <span aria-hidden="true">*</span></label><input id="demo-name" name="name" autocomplete="name" required maxlength="200" autofocus></div>
+      <div class="demo-form__field"><label for="demo-organization">Organization <span class="demo-form__optional">(optional)</span></label><input id="demo-organization" name="organization" autocomplete="organization" maxlength="200"></div>
+      <div class="demo-form__field"><label for="demo-email">Email <span aria-hidden="true">*</span></label><input id="demo-email" name="email" type="email" autocomplete="email" required maxlength="254"></div>
+      <div class="demo-form__field"><label for="demo-phone">Phone <span class="demo-form__optional">(optional)</span></label><input id="demo-phone" name="phone" type="tel" autocomplete="tel" maxlength="80"></div>
+      <div class="demo-form__field demo-form__field--wide"><label for="demo-note">Note <span class="demo-form__optional">(optional)</span></label><textarea id="demo-note" name="note" rows="3" maxlength="5000" placeholder="Anything you’d like us to know?"></textarea></div>
+    </fieldset>
+    <p class="demo-form__required">* Required fields</p>
+    <p class="demo-form__error" role="alert" tabindex="-1" hidden>We couldn’t confirm your request. Please try again or email <a href="mailto:info@patrol6.com">info@patrol6.com</a>.</p>
+    <button class="button demo-form__submit" type="submit">Submit request</button>
+    <span class="demo-form__sr-only" role="status" data-demo-status></span>
+    <p class="demo-form__email">Prefer email? <a href="mailto:info@patrol6.com">info@patrol6.com</a></p>
+  </form>
+  <div class="demo-dialog__success" hidden tabindex="-1">
+    <span class="demo-dialog__check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
+    <p>Your demo request is on the way. We’ll respond as soon as possible.</p>
+    <button class="button" type="button" data-close-demo>Close</button>
+  </div>
+</dialog>
+</body></html>

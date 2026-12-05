@@ -1,0 +1,314 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002093306</cik>
+        <entityName>Asia Alternatives Secondaries Top-Up, LP</entityName>
+        <issuerAddress>
+            <street1>ONE EMBARCADERO CENTER</street1>
+            <street2>16TH FLOOR</street2>
+            <city>SAN FRANCISCO</city>
+            <stateOrCountry>CA</stateOrCountry>
+            <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+            <zipCode>94111</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>415-723-8100</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2025</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <issuerList>
+        <issuer>
+            <cik>0002093342</cik>
+            <entityName>AACP Tax-Exempt Secondaries Top-Up, L.P.</entityName>
+            <issuerAddress>
+                <street1>ONE EMBARCADERO CENTER</street1>
+                <street2>16TH FLOOR</street2>
+                <city>SAN FRANCISCO</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>94111</zipCode>
+            </issuerAddress>
+            <issuerPhoneNumber>415-723-8100</issuerPhoneNumber>
+            <jurisdictionOfInc>CAYMAN ISLANDS</jurisdictionOfInc>
+            <issuerPreviousNameList>
+                <value>None</value>
+            </issuerPreviousNameList>
+            <edgarPreviousNameList>
+                <value>None</value>
+            </edgarPreviousNameList>
+            <entityType>Other</entityType>
+            <entityTypeOtherDesc>CAYMAN ISLANDS EXEMPTED LIMITED PARTNERSHIP</entityTypeOtherDesc>
+            <yearOfInc>
+                <withinFiveYears>true</withinFiveYears>
+                <value>2025</value>
+            </yearOfInc>
+        </issuer>
+    </issuerList>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>ASIA ALTERNATIVES GP SIDECAR, LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>431 1ST AVE W</street1>
+                <street2>SUITE 2</street2>
+                <city>KALISPELL</city>
+                <stateOrCountry>MT</stateOrCountry>
+                <stateOrCountryDescription>MONTANA</stateOrCountryDescription>
+                <zipCode>59901-4835</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>ASIA ALTERNATIVES GP SIDECAR, LLC IS THE GENERAL PARTNER OF THE ISSUERS.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>ASIA ALTERNATIVES MANAGEMENT LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>ONE EMBARCADERO CENTER</street1>
+                <street2>16TH FLOOR</street2>
+                <city>SAN FRANCISCO</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>94111</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>ASIA ALTERNATIVES MANAGEMENT LLC (&quot;AAM&quot;) IS THE INVESTMENT MANAGER OF THE ISSUER.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>MELISSA</firstName>
+                <lastName>MA</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>ONE EMBARCADERO CENTER</street1>
+                <street2>16TH FLOOR</street2>
+                <city>SAN FRANCISCO</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>94111</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>MS. MA IS A MANAGING PARTNER OF AAM.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>REBECCA</firstName>
+                <lastName>XU</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>ROOM 2102, 21/F NEXXUS BUILDING</street1>
+                <street2>41 CONNAUGHT ROAD</street2>
+                <city>CENTRAL HONG KONG</city>
+                <stateOrCountry>K3</stateOrCountry>
+                <stateOrCountryDescription>HONG KONG</stateOrCountryDescription>
+                <zipCode>00000</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>MS. XU IS A MANAGING DIRECTOR OF AAM.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>AKIHIKO</firstName>
+                <lastName>YASUDA</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>ROOM 2102, 21/F NEXXUS BUILDING</street1>
+                <street2>41 CONNAUGHT ROAD</street2>
+                <city>CENTRAL HONG KONG</city>
+                <stateOrCountry>K3</stateOrCountry>
+                <stateOrCountryDescription>HONG KONG</stateOrCountryDescription>
+                <zipCode>00000</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>MR. YASUDA IS A MANAGING DIRECTOR OF AAM.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>PRANEET</firstName>
+                <lastName>GARG</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>ROOM 2102, 21/F NEXXUS BUILDING</street1>
+                <street2>41 CONNAUGHT ROAD</street2>
+                <city>CENTRAL HONG KONG</city>
+                <stateOrCountry>K3</stateOrCountry>
+                <stateOrCountryDescription>HONG KONG</stateOrCountryDescription>
+                <zipCode>00000</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>MR. GARG IS A MANAGING DIRECTOR OF AAM.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>DAN</firstName>
+                <lastName>DASHIELL</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>ONE EMBARCADERO CENTER</street1>
+                <street2>16TH FLOOR</street2>
+                <city>SAN FRANCISCO</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>94111</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>MR. DASHIELL IS A MANAGING DIRECTOR OF AAM.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>SUNG</firstName>
+                <lastName>PARK</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>ROOM 2102, 21/F NEXXUS BUILDING</street1>
+                <street2>41 CONNAUGHT ROAD</street2>
+                <city>CENTRAL HONG KONG</city>
+                <stateOrCountry>K3</stateOrCountry>
+                <stateOrCountryDescription>HONG KONG</stateOrCountryDescription>
+                <zipCode>00000</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>MS. PARK IS A MANAGING DIRECTOR OF AAM.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>VALERIE</firstName>
+                <lastName>LEUNG</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>ONE EMBARCADERO CENTER</street1>
+                <street2>16TH FLOOR</street2>
+                <city>SAN FRANCISCO</city>
+                <stateOrCountry>CA</stateOrCountry>
+                <stateOrCountryDescription>CALIFORNIA</stateOrCountryDescription>
+                <zipCode>94111</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>MS. LEUNG IS A MANAGING DIRECTOR OF AAM.</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Private Equity Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>false</isAmendment>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <yetToOccur>true</yetToOccur>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>0</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>0</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Asia Alternatives Secondaries Top-Up, LP</issuerName>
+                <signatureName>DAN DASHIELL</signatureName>
+                <nameOfSigner>DAN DASHIELL</nameOfSigner>
+                <signatureTitle>MANAGING DIRECTOR OF THE GENERAL PARTNER OF THE ISSUER</signatureTitle>
+                <signatureDate>2025-10-27</signatureDate>
+            </signature>
+            <signature>
+                <issuerName>AACP Tax-Exempt Secondaries Top-Up, L.P.</issuerName>
+                <signatureName>DAN DASHIELL</signatureName>
+                <nameOfSigner>DAN DASHIELL</nameOfSigner>
+                <signatureTitle>MANAGING DIRECTOR OF THE GENERAL PARTNER OF THE ISSUER</signatureTitle>
+                <signatureDate>2025-10-27</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

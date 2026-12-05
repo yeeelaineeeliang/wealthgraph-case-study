@@ -1,0 +1,301 @@
+cik,entity_name,pred,confidence,reason
+1087815,PERCEPTIVE LIFE SCIENCES FUND L P,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1225702,WINSTON GLOBAL FUND LTD,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1300306,EMERGING HOLDINGS INC,shell_holding,high,H1 holding/aggregator/acquisition token in name
+1343394,Nationwide BOLI Private Placement Variable Account,operating,low,O2 no vehicle evidence; operating signals: industry=Insurance
+1419828,GS Finance Corp.,operating,high,"O2 no vehicle evidence; operating signals: industry=Investment Banking, corporation, named executive officer"
+1459599,"AQR Apex Total Return Fund, L.P.",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1462116,"Cedar Street Offshore Fund, Ltd.",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1469651,"DVM Systems, LLC",operating,high,"O2 no vehicle evidence; operating signals: industry=Agriculture, named executive officer"
+1470315,"CSP Investments, Inc.",operating,high,"O2 no vehicle evidence; operating signals: corporation, discloses revenue range, named executive officer"
+1473242,"Sancus Capital Select Master Fund, Ltd.",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1498826,"Equinox Fund International, Ltd.",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1516215,"LSV MICRO CAP FUND, LP",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1519441,"PARKSIDE FINANCIAL, INC.",operating,high,"O2 no vehicle evidence; operating signals: industry=Commercial Banking, corporation, named executive officer"
+1524794,"Pari Washington India Master Fund, Ltd.",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1541555,KARYA FUND LLC,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1546975,"D. E. Shaw Asymptote Fund, L.L.C.",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1559325,"DSC Thomson Reuters PE/VC Index Partners, L.P.",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1572909,"Old Kings Capital Long Only, L.P.",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1575813,KL Special Opportunities Fund LP,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1589368,AETOS CAPITAL MULTI-STRATEGY ARBITRAGE CAYMAN FUND II,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1589401,"Mission Value Global Fund, L.P.",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1610870,"Q30 Sports Science, LLC",operating,low,O2 no vehicle evidence; operating signals: named executive officer
+1634122,"Provivi, Inc.",operating,high,"O2 no vehicle evidence; operating signals: industry=Agriculture, corporation, named executive officer"
+1657169,Net Venture,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1657433,"SkyKnight Capital Fund, L.P.",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1663939,VOLEON INSTITUTIONAL STRATEGIES FUND LP,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1676753,"EVR Opportunity Fund, LP",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1681630,"BASSWOOD CO-INVESTMENT PARTNERS, LTD.",fund,low,S4x co-invest name but program/hedge-fund: multi-deal
+1683273,"Polyarc, Inc.",operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, corporation, named executive officer"
+1688068,Real Estate Sub-Fund of M&G Asia Property Fund,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1705381,"CeleCor Therapeutics, Inc.",operating,high,"O2 no vehicle evidence; operating signals: industry=Pharmaceuticals, corporation, named executive officer"
+1705521,GOLDEN SUNRISE NUTRACEUTICAL INC,operating,high,"O2 no vehicle evidence; operating signals: industry=Pharmaceuticals, corporation, discloses revenue range, named executive officer"
+1721008,Blackstone Property Partners Europe L.P.,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1727874,"Contrarian Holdings, LLC",shell_holding,low,H1 holding/aggregator/acquisition token in name
+1727883,"Parsec Onshore Partners, L.P.",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1730395,LIFEMARK REINSURANCE Co,operating,high,"O2 no vehicle evidence; operating signals: industry=Insurance, corporation, named executive officer"
+1730799,"Finwave Semiconductor, Inc.",operating,high,"O2 no vehicle evidence; operating signals: corporation, named executive officer"
+1753251,IIF HEDGED LP,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1753858,Left Brain Capital Appreciation Offshore Ltd,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1754226,"Orange County Bancorp, Inc. /DE/",operating,high,O1 bank holding company (holds an operating bank)
+1762596,"MiddleGround Partners I, L.P.",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1776935,"Therini Bio, Inc.",operating,high,"O2 no vehicle evidence; operating signals: industry=Biotechnology, corporation, named executive officer"
+1795944,Whale Rock Long Opportunities Fund II LP,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1802914,Welwing US Fund,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1807606,BLUES WIRELESS INC.,operating,high,"O2 no vehicle evidence; operating signals: industry=Telecommunications, corporation, named executive officer"
+1810037,"AG Commercial Real Estate Debt Opportunities Fund III, L.P.",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+1811478,System 2 International Fund Ltd,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1818286,"Perimeter Medical Imaging AI, Inc.",operating,high,"O2 no vehicle evidence; operating signals: industry=Other Health Care, corporation, named executive officer"
+1819319,"IMAGEN DENTAL PARTNERS, LLC",operating,high,"O2 no vehicle evidence; operating signals: industry=Other Health Care, named executive officer"
+1823629,VantageRock Capital Fund LP,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1834899,"Sundance Capital Partners, LLC",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1836871,KKR Diversified Core Infrastructure USD Feeder Fund (B) SCSp,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1854490,"PENNY LANE EK, LP",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1865394,"PFD MANAGEMENT FUND 1004, LLC",fund,low,F2 fund/master/feeder token in name outside Pooled Investment Fund industry
+1868908,"52Ten Fund II, LP",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+1875739,Evanston Alpha Strategies Offshore Fund Ltd.,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1882038,Pantera Blockchain Fund LP,fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+1887037,"UNIFYING SPIRITS, LLC",operating,low,O2 no vehicle evidence; operating signals: named executive officer
+1893139,Evening Star Fund LLC,fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+1893727,"Brookfield Super-Core Infrastructure iCapital Access Fund, L.P.",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1904168,Caligan Partners Offshore LP,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1906681,"Oaktree Global Credit Plus Fund, L.P. / Cayman Islands",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1910416,"Stoka Global, LP",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1912865,"Spacefaring Ventures Fund 4, LLC",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1920779,Xona Space Systems Inc.,operating,high,"O2 no vehicle evidence; operating signals: corporation, named executive officer"
+1921949,"AG Asia Realty Fund V, L.P.",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+1932508,MOUNT GREY PARTNERS LP,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1939496,"Apollo Credit Strategies Absolute Return Offshore Fund, L.P.",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1940102,"AQR Adaptive Multi-Asset Master Account III, L.P.",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1948056,KKR Infrastructure Conglomerate LLC,operating,low,O2 no vehicle evidence; operating signals: named executive officer
+1952719,"Coller International Partners IX - C, SLP",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+1952926,GH CENTURY OFFSHORE FEEDER FUND,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1954117,Tycho AI Inc.,operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, corporation, named executive officer"
+1959690,"LA H.I.G SPV, a series of Long Angle Investments LLC",spv,high,S1 name contains SPV
+1976362,"FHC Value Add Debt Fund I, LLC",fund,low,S5x real estate with fund/portfolio/REIT name: multi-asset
+1976521,Private Investor Club Feeder Fund 2022-D LLC,fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+1976658,"BA Capital Investment Fund, LP",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1982418,"SoMa Long Opportunities Offshore, Ltd.",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+1984545,"Epoch Biotech, LLC",operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, named executive officer"
+1987595,"Galliard Intermediate Aggregate Fund, LLC",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+1989146,"Midloch Value Fund III, LLC",fund,low,S5x real estate with fund/portfolio/REIT name: multi-asset
+1993758,Fiera Comox Private Credit Opportunities Open-End Fund (International) L.P.,fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+1996181,"OSAAS-VIZI, LLC",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2001426,ROC Asia Pacific Private Equity Fund VI,fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2003057,Investcorp Employee Co-Investment Program Incentive Limited Partnership,fund,low,S4x co-invest name but program/hedge-fund: multi-deal
+2003666,Bernstein Impact Alternatives II (Delaware) Fund L.P.,fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2008210,NexPoint Life Sciences III DST,spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2015785,"Orchard Investment Partners Fund I, LP",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2016652,Perfumeo Corp,operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, corporation, named executive officer"
+2020086,"ALLENS CREEK PARTNERS, LP",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2020815,Intuitive Autonomy Inc.,operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, corporation, named executive officer"
+2021159,ExchangeRight Net-Leased All-Cash 4 DST,spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2028415,Barrow Hanley Emerging Markets Equity Fund LP,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2029647,"InvestBev Growth Fund V, LP",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2032199,Silver Rock Onshore Tactical Allocation Fund - Vintage 2025 LP,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+2033111,"OCRA Senior Opportunity Partners, LLC",operating,low,O2 no vehicle evidence; operating signals: none
+2036834,Shenkman Multi-Asset Credit Values Screening Fund,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2036871,"EB5AN Tamarack Resort Fund XXV, LP",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2039030,Universa Black Swan Protection Protocol XC L.P.,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+2039074,Coatue Qualified Partners II LP,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+2039410,"Latitude IV, L.P.",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2040067,"Driftwood Florida Space Coast Portfolio, LP",fund,low,S5x real estate with fund/portfolio/REIT name: multi-asset
+2044647,Navi Brazil Long Only Fund LLC,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+2048017,"Carlyle Flexible Credit Opportunities Feeder Fund, L.P.",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2049611,"Everberg Capital Partners III, L.P.",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2049688,"Cuadrilla Cornerstone Coinvest Fund, LP",spv,high,S4 co-invest / sidecar vehicle (single deal)
+2054424,Axcelus Financial Life Insurance Co Separate Account VA 402,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2055056,"Townsend Real Estate Capital Solutions IV, L.P.",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2057137,"Seven Bridges Emerging Markets Fund Series Interests of the SALI Multi-Series Fund, LP",fund,low,S3x series vehicle but hedge-fund type: treated as multi-asset fund
+2057815,"Moore Specialty Credit Fund III, LP",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2061200,"Apollo Hybrid Value Fund III, L.P.",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2061447,ValueQuest India G.I.F.T. Fund,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2061955,American Landmark Fund V LP,fund,low,S5x real estate with fund/portfolio/REIT name: multi-asset
+2065842,Axcelus Financial Life Insurance Co Separate Account VL 479,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2065988,Aevumed Inc.,operating,high,"O2 no vehicle evidence; operating signals: industry=Biotechnology, corporation, named executive officer"
+2069482,"BiomEdit, Inc.",operating,high,"O2 no vehicle evidence; operating signals: industry=Biotechnology, corporation, named executive officer"
+2069699,Induro LP,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+2069776,"Catalyst Fund IV, a series of Stage 2 Capital X Fund, LP",spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2069804,"JPB-ML Investors, LLC",spv,low,S7 '<X> Investors/Investment LLC/LP' with no fund name: single-deal investor vehicle
+2072111,"AGC Lambda II a series of AGC Opportunities Fund I, LP",spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2072193,"IN-04091 Fund I, a series of Roll Up Vehicles, LP",spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2073201,Elevation GP Real Estate Opportunity Fund LP,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2073314,Litquidity Venutes Fund LLC - Series 17,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2073321,Litquidity Ventures Fund LLC - Series 9,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2073389,Terramont Horizon Blocker LLC,fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2073605,"Avance Investment Partners II, L.P.",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2073802,Trexity SPV a series of Meltzer Companies SPVs LLC,spv,high,S1 name contains SPV
+2074221,"Learner Driven Investments, LLC",spv,low,S7 '<X> Investors/Investment LLC/LP' with no fund name: single-deal investor vehicle
+2074517,"Attimet Capital Fund, LP",fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+2076018,Brookfield Strategic Real Estate Partners V-A (U) L.P.,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2076909,"Stakeboat Investments, LP - II",spv,low,S7 '<X> Investors/Investment LLC/LP' with no fund name: single-deal investor vehicle
+2076918,"Apis & Heritage Legacy Fund II-B, LLC",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2076973,"Primada Capital Early Stage Fund I, LLC",fund,low,F2 fund/master/feeder token in name outside Pooled Investment Fund industry
+2076980,Llama Group SA,operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, corporation, named executive officer"
+2077118,Homewood Rentals LLC,operating,high,"O2 no vehicle evidence; operating signals: industry=Business Services, discloses revenue range, named executive officer"
+2077679,"MI-0602 Fund I, a series of Multifaceted Vehicles, LP",spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2078042,"24 Capital Search Fund Investments in Brazil, LLC",fund,low,F2 fund/master/feeder token in name outside Pooled Investment Fund industry
+2078107,AstroX,fund,low,F5 industry group 'Investing'
+2078817,Cultural Rocketship SPV 3 a Series of CGF2021 LLC,spv,high,S1 name contains SPV
+2079119,Babyark Ltd.,operating,high,"O2 no vehicle evidence; operating signals: industry=Retailing, corporation, named executive officer"
+2079137,"Stout Holdings Management Aggregator IV, L.P.",fund,low,F3 manager/adviser/GP entity
+2079199,ALL PRO WICKLOW LLLP,spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2079620,Solist Capital - Project x a Series of CGF2021 LLC,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2080251,INVENTIA II A SERIES OF VUVP FUND,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2080713,Project Nootropic Ltd,operating,low,O2 no vehicle evidence; operating signals: corporation
+2081186,SPC Apollo Heights LLC,fund,low,S5x real estate with fund/portfolio/REIT name: multi-asset
+2081451,"Visionary Fiber Technologies, Inc.",operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, corporation, named executive officer"
+2082281,"IM-06191 Fund I, a series of Roll Up Vehicles, LP",spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2083512,"Blitz Fund I, LLC",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2083525,"Arya Ventures Fund I, LP",fund,high,F1 Pooled Investment Fund (Venture Capital Fund) with no single-deal evidence
+2083539,"Blitz SPV II, LLC",spv,high,S1 name contains SPV
+2084243,151 N Chestnut Holdings LLC,spv,low,S6 name is a street address: single-property vehicle
+2084632,"Pleasant Grove Partners, LLC",spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2085328,"Ramrod Investments I, LLC",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2085368,"DigitalDx Femtech I, LP",fund,high,F1 Pooled Investment Fund (Venture Capital Fund) with no single-deal evidence
+2085527,Top Flite Capital LLC,spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2086333,GROQ Opportunity 7 a Series of CGF2021 LLC,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2087079,"Jude Gomila, LP - F1",fund,high,F1 Pooled Investment Fund (Venture Capital Fund) with no single-deal evidence
+2087238,Patrol 6 LLC,operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, named executive officer"
+2087575,"PCIP I BE Coinvest, LP",spv,high,S4 co-invest / sidecar vehicle (single deal)
+2087759,"MR Forest Park Argyle, LLC",spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2088338,"Southeast Swim School-Capital Funding, LLC",operating,low,O2 no vehicle evidence; operating signals: named executive officer
+2088491,"BTF III, LP",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2089355,Good Bacteria CC Ltd,fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2091864,Kincaid Fund Ltd.,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+2092052,"Fan Health Network, LLC",operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, named executive officer"
+2092712,HarbourVest Opportunistic Credit Secondaries Parallel Fund L.P.,fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2092983,Seven Grand Growth Opportunities SPV I LP,spv,high,S1 name contains SPV
+2093306,"Asia Alternatives Secondaries Top-Up, LP",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2093874,Private Credit Managers (2026) Offshore LP,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2093954,Turing Strategy SPV I a Series of CGF2021 LLC,spv,high,S1 name contains SPV
+2095356,Radcliff Spoons I LLC,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2096697,Trinity Water Series of Ehrenberg Chesler Capital Partners LLC,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2097493,"Hayfin PES SMA Co-Investment Fund A, a Sub-Fund of Hayfin PES SCSP-RAIF",spv,high,S4 co-invest / sidecar vehicle (single deal)
+2097897,DDS Double Lions Fund a Series of DDS Founders Fund LLC,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2098110,GreyLion Fund IV B LP,fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2098295,Momentum Cyber Group LLC,operating,high,"O2 no vehicle evidence; operating signals: industry=Investment Banking, named executive officer"
+2098884,"SUNDIAL HOLDINGS I, LLC",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2099162,Clover Capital Investments Fund LP,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+2099301,"Partners Group Lobos, L.P.",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2100242,Venus JC4 SPV Nov 2025 a Series of CGF2021 LLC,spv,high,S1 name contains SPV
+2101496,Danielle Guizio LLC,operating,low,O2 no vehicle evidence; operating signals: named executive officer
+2101907,EliteSpace Fund 1 LLC,fund,low,S5x real estate with fund/portfolio/REIT name: multi-asset
+2102079,AVAcore Technologies a Series of CGF2021 LLC,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2102210,SLR Multi-Strategy Private Credit Fund III L.P.,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2102756,SpaceX Tender Dec 2025 a Series of CGF2021 LLC,spv,high,S2 tender-offer vehicle for one company
+2103510,CH Steamboat Investor LLC,spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2104023,Roers Eden Prairie Apartments LLC,spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2104583,Atreides Special Circumstances Offshore Fund SPC - Series V DIs SP,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2104688,Cane River 2 LP,operating,low,O2 no vehicle evidence; operating signals: named executive officer
+2104735,DRG ORMOND LLC,spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2105023,"Cornelius Capital General Fund VII, LP",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2105130,CATS by Ashwini Anburajan a Series of Clutch Capital LLC,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2105525,Time Therapeutics - Dec 2025 a Series of CGF2021 LLC,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2105810,"Origin Nona, DST",spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2107703,"Sarival Development REIT II, LLC",fund,low,S5x real estate with fund/portfolio/REIT name: multi-asset
+2107833,USEDC 2026 Drilling Fund 2 LP,fund,low,F2 fund/master/feeder token in name outside Pooled Investment Fund industry
+2107868,SMID Biotech Access Fund LP,fund,low,F2 fund/master/feeder token in name outside Pooled Investment Fund industry
+2107958,200 IRVING HILL LLC,spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2108730,"CABI Feeder, L.P.",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2110585,Valqevia Digital Markets LTD,operating,low,"O2 no vehicle evidence; operating signals: industry=Other Banking and Financial Services, corporation, discloses revenue range"
+2111147,ALC 135 L.P.,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2111461,"BANG AMI Labs, LLC",fund,high,F1 Pooled Investment Fund (Venture Capital Fund) with no single-deal evidence
+2111798,Litquidity Ventures Fund LLC - Series 33,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2112574,"Resurgens III Co-Invest A, L.P.",spv,high,S4 co-invest / sidecar vehicle (single deal)
+2112820,Lakeview Property Holding LLC,spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2113350,"Chariot Defense, Inc.",operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, corporation, named executive officer"
+2114722,AQR Flex 1 Series LLC - Series L4,fund,low,S3x series vehicle but hedge-fund type: treated as multi-asset fund
+2114830,Sequence Series A NMJFF Feb 2026 a Series of CGF2021 LLC,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2115737,"OSP III Co-Invest Sidecar P, LP",spv,high,S4 co-invest / sidecar vehicle (single deal)
+2116248,Jozie AI Inc.,operating,high,"O2 no vehicle evidence; operating signals: corporation, discloses revenue range, named executive officer"
+2119401,"Dalfort Capital Partners Fund II, L.P.",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2120426,"1315 Capital Emerging Growth & Buyout II, L.P.",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2120661,"Balaji Rolling Fund QP, LP - D2",fund,high,F1 Pooled Investment Fund (Venture Capital Fund) with no single-deal evidence
+2121025,ACM Onshore Fund,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+2121510,"Atreides Private Opportunities Fund II, LP",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2122788,Sage Infusion LLC,operating,high,"O2 no vehicle evidence; operating signals: industry=Other Health Care, named executive officer"
+2123410,"Benson QOZF Phase II, LLC",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2124490,PE BK Co-Invest LLC,spv,high,S4 co-invest / sidecar vehicle (single deal)
+2125014,VALOR EQUITY PARTNERS VII FEEDER L.P.,fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2125194,"VP Deliver Holdings, LP",shell_holding,high,H1 holding/aggregator/acquisition token in name
+2126988,Cedar Legacy II Holding LLC,fund,high,F1 Pooled Investment Fund (Venture Capital Fund) with no single-deal evidence
+2127136,CellType a Series of CGF2021 LLC,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2127611,Photon Capital Fund LP,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+2127654,"Wrapped Technologies, Inc.",operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, corporation, named executive officer"
+2127933,WorldQuant Millennium Advisors SABER Access LLC,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2128847,"Seventeen65 Fund, LP",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2129072,EquityZen Growth Technology Fund LLC - Series 2310,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2129580,Meridiem CAV Onshore LP,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2129976,VoicePatrol Investment Fund LLC,fund,low,F2 fund/master/feeder token in name outside Pooled Investment Fund industry
+2130020,WM Alternatives Apollo XI Feeder Fund L.P.,fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2130295,Long Angle Investments LLC - Sava CP IV 2026 SPV,spv,high,S1 name contains SPV
+2130866,"Congress Avenue Ventures Fund 8, LLC",fund,high,F1 Pooled Investment Fund (Venture Capital Fund) with no single-deal evidence
+2131146,Anduril Apr 2026 a Series of CGF2021 LLC,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2131445,"MA-0419 Fund I, a series of DVC, LP",spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2131566,ASPIRE PARK LP,spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2132358,"EM-0420 Gaingels Fund I, a series of Zachary Ginsburg Funds, LP",spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2132486,Eniac Special Omicron LLC,fund,high,F1 Pooled Investment Fund (Venture Capital Fund) with no single-deal evidence
+2132726,"WE-0421 Fund I, a series of Shor Capital, LP",spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2132773,"SU-1101 Fund I, a series of Roll Up Vehicles, LP",spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2132905,"Sands Capital - IS, L.P.",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2133568,"Verix Sapphire Co-Invest, LP",spv,high,S4 co-invest / sidecar vehicle (single deal)
+2134758,"Weston AI, Inc.",operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, corporation, discloses revenue range, named executive officer"
+2134819,Tactical Systems Fund Limited Partnership,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+2134829,"Brightstar Capital Partners Kristoff, L.P.",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2135222,"Reverence Rio Co-Invest, LP",spv,high,S4 co-invest / sidecar vehicle (single deal)
+2135758,"Goldmount VII a series of Allocations 2026 Master, LLC",spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2137564,Planar Inc.,operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, corporation, named executive officer"
+2137830,"Unmet Frontier Fund I, L.P.",fund,high,F1 Pooled Investment Fund (Venture Capital Fund) with no single-deal evidence
+2139205,Teasley Crossing Partners LP,fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2139534,CRESVOW LTD,operating,low,"O2 no vehicle evidence; operating signals: industry=Other Banking and Financial Services, corporation, discloses revenue range"
+2141254,Prometheus Opportunity Fund I a Series of CGF2021 LLC,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2142695,PRM2605,fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2142892,Growth Healthcare Investments LLC,spv,low,S7 '<X> Investors/Investment LLC/LP' with no fund name: single-deal investor vehicle
+2142932,V360 Holdings LLC Series Ohio State Early Investor Network 2025 - DASI Simulations Follow On,fund,high,F1 Pooled Investment Fund (Venture Capital Fund) with no single-deal evidence
+2143033,TS Growth Partners Vehicle II a Series of CGF2021 LLC,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2143416,Valliance Long Short US Feeder Fund,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+2144085,Northern Discovery Metals Inc.,operating,high,"O2 no vehicle evidence; operating signals: corporation, named executive officer"
+2144858,Play Money I a Series of Clutch Capital LLC,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2144905,Palladian Asset LLC,spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2145527,"Vesalius Partners, LLC",fund,low,F5 industry group 'Investing'
+2145693,"IV Series 30A, a Series of Ineffable Ventures Series, LLC",spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2145787,Short Term Tactical Fund 1 LLC,fund,low,S5x real estate with fund/portfolio/REIT name: multi-asset
+2145843,"Pitch Fund I, LP",fund,high,F1 Pooled Investment Fund (Venture Capital Fund) with no single-deal evidence
+2145858,"ASI I, a Series of Astro Funds LLC",spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2146686,Jumpspeed NK 2026 LLC,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2147803,"BMP II Meal Prep Sunday Investment, LP",spv,low,S7 '<X> Investors/Investment LLC/LP' with no fund name: single-deal investor vehicle
+2148002,"MONTERRA NORTH 115, LLC",spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2148814,Tierra Viva Pre-Development LLC,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2149657,"AREC Debt Fund SMA, LP",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2150313,"SNR 826 dBU, L.P.",fund,high,F1 Pooled Investment Fund (Venture Capital Fund) with no single-deal evidence
+2150330,"4PT Jackson 1, LLC",spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2150946,"AA-0803 Fund I, a series of MV Funds, LP",spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2151628,"GS GIP I Investors, LLC",spv,low,S7 '<X> Investors/Investment LLC/LP' with no fund name: single-deal investor vehicle
+2152871,"Bluefields, Inc.",operating,high,"O2 no vehicle evidence; operating signals: industry=Insurance, corporation, named executive officer"
+2154748,"Inference BB VIII, a Series of A Master Series, LLC",spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2154928,Nuvion Physical Intelligence VII Sep 26 a Series of CGF2021 LLC,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2155497,Venture Capital Plus Portfolio 2027 LP,fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2155645,"Fusion Co-Invest V, LP",spv,high,S4 co-invest / sidecar vehicle (single deal)
+2155703,INDICAP MYRIK LLC,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2158003,"Sixth Street Real Estate Opportunities (A), L.P.",fund,high,F1 Pooled Investment Fund (Private Equity Fund) with no single-deal evidence
+2158173,"Immuno Cancer Biotherapeutics, Inc.",operating,high,"O2 no vehicle evidence; operating signals: industry=Biotechnology, corporation, named executive officer"
+2158307,Artis Defense Inc.,operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, corporation, named executive officer"
+2159065,Hydregen Ltd,operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, named executive officer"
+2159489,"Operose Capital Real Estate II, LP",fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2159623,Lumyna Alternative Funds SICAV - Lumyna - King Street credit Opportunities Fund,fund,high,F1 Pooled Investment Fund (Other Investment Fund) with no single-deal evidence
+2159893,"Sound Ventures AI Inference Fund, L.P.",fund,high,F1 Pooled Investment Fund (Venture Capital Fund) with no single-deal evidence
+2160184,"Trust Ventures Fund V, LP",fund,high,F1 Pooled Investment Fund (Venture Capital Fund) with no single-deal evidence
+2160874,"Kippy Studios, Inc.",operating,high,"O2 no vehicle evidence; operating signals: corporation, named executive officer"
+2160941,"NVC Stord SPV II, LLC",spv,high,S1 name contains SPV
+2161210,PRhobe Inc.,operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, corporation, discloses revenue range, named executive officer"
+2162270,Steel Atlas SPV8 a Series of CGF2026 LLC,spv,high,S1 name contains SPV
+2162283,MJS Investors LLC,spv,low,S7 '<X> Investors/Investment LLC/LP' with no fund name: single-deal investor vehicle
+2162370,DTI 1026 a Series of CGF2026 LLC,spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+2163084,"Clearwood, PBC",operating,high,"O2 no vehicle evidence; operating signals: industry=Other Technology, corporation, named executive officer"
+2163742,ARCHIV Capital Fund S LP,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+2163762,"Reserve Residential Holdings, LLC",spv,low,S5 real-estate LLC/LP/DST without fund name: assumed single-asset vehicle
+2165826,"NonPublic LLM Fund XXXIX, a Series of 1988 Master, LP",spv,high,"S3 'a series of' platform vehicle (one series per deal, e.g. '... a Series of CGF2021 LLC')"
+843550,BAY STREET ASSOCIATES LTD,fund,high,F1 Pooled Investment Fund (Hedge Fund) with no single-deal evidence
+948708,"SMITH MICRO SOFTWARE, INC.",operating,high,"O2 no vehicle evidence; operating signals: industry=Telecommunications, corporation, named executive officer"

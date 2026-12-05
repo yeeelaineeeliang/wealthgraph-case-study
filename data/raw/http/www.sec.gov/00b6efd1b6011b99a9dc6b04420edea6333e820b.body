@@ -1,0 +1,182 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001343394</cik>
+        <entityName>Nationwide BOLI Private Placement Variable Account</entityName>
+        <issuerAddress>
+            <street1>ONE NATIONWIDE PLAZA</street1>
+            <city>COLUMBUS</city>
+            <stateOrCountry>OH</stateOrCountry>
+            <stateOrCountryDescription>OHIO</stateOrCountryDescription>
+            <zipCode>43215</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>614-435-6308</issuerPhoneNumber>
+        <jurisdictionOfInc>OHIO</jurisdictionOfInc>
+        <edgarPreviousNameList>
+            <previousName>Nationwide PPVUL Separate Account - 6</previousName>
+            <previousName>Nationwide BOLI Private Placement Variable Account</previousName>
+        </edgarPreviousNameList>
+        <entityType>Other</entityType>
+        <entityTypeOtherDesc>Insurance Company Separate Account</entityTypeOtherDesc>
+        <yearOfInc>
+            <overFiveYears>true</overFiveYears>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Jessica</firstName>
+                <middleName>A.</middleName>
+                <lastName>Dowdy</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>One Nationwide Plaza</street1>
+                <city>Columbus</city>
+                <stateOrCountry>OH</stateOrCountry>
+                <stateOrCountryDescription>OHIO</stateOrCountryDescription>
+                <zipCode>43215</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Insurance</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Not Applicable</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.1</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0001343394-25-000008</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2004-07-05</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+            <isOtherType>true</isOtherType>
+            <descriptionOfOtherType>Variable Insurance Policies</descriptionOfOtherType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>1</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>Jessica Dowdy</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>One Nationwide Plaza</street1>
+                    <city>Columbus</city>
+                    <stateOrCountry>OH</stateOrCountry>
+                    <stateOrCountryDescription>OHIO</stateOrCountryDescription>
+                    <zipCode>43215</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>DE</state>
+                    <description>DELAWARE</description>
+                    <state>IL</state>
+                    <description>ILLINOIS</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                    <state>CO</state>
+                    <description>COLORADO</description>
+                    <state>AR</state>
+                    <description>ARKANSAS</description>
+                    <state>CT</state>
+                    <description>CONNECTICUT</description>
+                    <state>PA</state>
+                    <description>PENNSYLVANIA</description>
+                    <state>WI</state>
+                    <description>WISCONSIN</description>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                    <state>NC</state>
+                    <description>NORTH CAROLINA</description>
+                    <state>ND</state>
+                    <description>NORTH DAKOTA</description>
+                    <state>MD</state>
+                    <description>MARYLAND</description>
+                    <state>OH</state>
+                    <description>OHIO</description>
+                    <state>GA</state>
+                    <description>GEORGIA</description>
+                    <state>TN</state>
+                    <description>TENNESSEE</description>
+                    <state>MI</state>
+                    <description>MICHIGAN</description>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>5830223831</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>57</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>51756903</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Nationwide BOLI Private Placement Variable Account</issuerName>
+                <signatureName>/s/JAMES RABENSTINE</signatureName>
+                <nameOfSigner>James S Rabenstine</nameOfSigner>
+                <signatureTitle>VP and Chief Compliance Officer</signatureTitle>
+                <signatureDate>2025-08-18</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

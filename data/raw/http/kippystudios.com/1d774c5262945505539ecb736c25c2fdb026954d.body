@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#113c78" />
+    <meta name="description" content="Meet the Kippy Studios team." />
+    <title>Team — Kippy Studios</title>
+    <link rel="icon" type="image/png" href="assets/jake-favicon.png" />
+    <link rel="apple-touch-icon" href="assets/jake-apple-touch.png" />
+    <meta property="og:site_name" content="Kippy Studios" />
+    <meta
+      property="og:image"
+      content="https://kippystudios.com/assets/jake-social-preview.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="Jake the cucumber in the Kippy Studios sapphire and gold ring"
+    />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Kippy Studios home"
+        ><img
+          class="brand-icon"
+          src="assets/jake-ring-128.webp"
+          srcset="
+            assets/jake-ring-128.webp 128w,
+            assets/jake-ring-256.webp 256w
+          "
+          sizes="(max-width:700px) 42px, 56px"
+          alt=""
+          width="128"
+          height="128"
+        /><span class="brand-name gold-text">KIPPY STUDIOS</span></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="projects.html">Our Work</a
+        ><a href="team.html" aria-current="page">Team</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="team-intro"><h1>Team</h1></section>
+      <section class="section roster" aria-label="Kippy Studios team">
+        <div class="team-grid">
+          <article class="person">
+            <span class="person-index">01</span>
+            <h2>Coby Palivathukal</h2>
+            <p class="person-role">Co-Founder and Studio Head</p>
+            <details>
+              <summary>
+                More about Coby <span aria-hidden="true">+</span>
+              </summary>
+              <div class="bio">
+                <p>
+                  Coby is an award-winning filmmaker and creative technologist
+                  working at the intersection of animation, storytelling, and
+                  emerging media.
+                </p>
+                <p>
+                  Coby holds a BA in Philosophy with a minor in Film &amp; Media
+                  Studies from Stanford University and an MFA in Animation &amp;
+                  Digital Arts from USC's School of Cinematic Arts.
+                </p>
+                <a href="https://www.linkedin.com/in/cobypalivathukal/"
+                  >LinkedIn</a
+                ><a href="mailto:coby@kippystudios.com">Email</a>
+              </div>
+            </details>
+          </article>
+          <article class="person">
+            <span class="person-index">02</span>
+            <h2>Brendan Healy</h2>
+            <p class="person-role">Co-Founder and Business Advisor</p>
+            <details>
+              <summary>
+                More about Brendan <span aria-hidden="true">+</span>
+              </summary>
+              <div class="bio">
+                <p>
+                  Brendan is a product builder working at the intersection of
+                  media, technology, and creative systems.
+                </p>
+                <p>
+                  Brendan holds a BA in History with a minor in Film from UCLA.
+                  He is currently getting his MBA at Wharton.
+                </p>
+                <a href="https://www.linkedin.com/in/healy-brendan/">LinkedIn</a
+                ><a href="mailto:brendan@kippystudios.com">Email</a>
+              </div>
+            </details>
+          </article>
+          <article class="person">
+            <span class="person-index">03</span>
+            <h2>Drew Semler</h2>
+            <p class="person-role">Head of Story</p>
+            <details>
+              <summary>
+                More about Drew <span aria-hidden="true">+</span>
+              </summary>
+              <div class="bio">
+                <p>
+                  Drew is a screenwriter and story developer with experience
+                  across entertainment and advertising. He brings an
+                  understanding of character, comedy, audience, and brand
+                  storytelling to Kippy Studios.
+                </p>
+                <p>Drew wrote THE BATHROOM and Paper Penguin.</p>
+                <p>
+                  He holds a BA from Stanford University and an MFA in
+                  Screenwriting from NYU.
+                </p>
+                <a href="https://www.linkedin.com/in/drew-semler-39799513a/"
+                  >LinkedIn</a
+                >
+              </div>
+            </details>
+          </article>
+          <article class="person">
+            <span class="person-index">04</span>
+            <h2>Yimin Zhang</h2>
+            <p class="person-role">Chief Technology Officer</p>
+            <details>
+              <summary>
+                More about Yimin <span aria-hidden="true">+</span>
+              </summary>
+              <div class="bio">
+                <p>
+                  Yimin is an innovative engineering leader working at the
+                  intersection of software architecture, emerging technologies,
+                  and scalable systems.
+                </p>
+                <p>
+                  He develops creative content pipelines and leads the technical
+                  vision for complex automated workflows.
+                </p>
+                <p>
+                  Yimin holds a BA in animation and digital arts from the
+                  University of Southern California.
+                </p>
+                <a href="https://www.linkedin.com/in/yiminzhangusc/"
+                  >LinkedIn</a
+                >
+              </div>
+            </details>
+          </article>
+          <article class="person">
+            <span class="person-index">05</span>
+            <h2>Brenda Chen</h2>
+            <p class="person-role">Creative Director</p>
+          </article>
+          <article class="person">
+            <span class="person-index">06</span>
+            <h2>Andy Huang</h2>
+            <p class="person-role">Character Designer</p>
+          </article>
+          <article class="person">
+            <span class="person-index">07</span>
+            <h2>Monica Vu</h2>
+            <p class="person-role">Marketing</p>
+            <details>
+              <summary>
+                More about Monica <span aria-hidden="true">+</span>
+              </summary>
+              <div class="bio">
+                <p>
+                  Monica is a strategic marketing leader working at the
+                  intersection of brand storytelling, digital growth, and
+                  creative campaigns.
+                </p>
+                <p>
+                  She leads go-to-market strategy and helps scale audience
+                  engagement across global markets.
+                </p>
+                <p>
+                  Monica holds a BS in product design from Stanford and an MBA
+                  from The Wharton School.
+                </p>
+                <a href="https://www.linkedin.com/in/vumonica/">LinkedIn</a>
+              </div>
+            </details>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-top">
+        <a class="footer-brand gold-text" href="index.html">KIPPY STUDIOS</a
+        ><a class="contact-link" href="mailto:coby@kippystudios.com"
+          >Get in touch</a
+        >
+      </div>
+      <nav class="socials" aria-label="Find Kippy Studios">
+        <a
+          href="https://www.youtube.com/@CobyPal/featured"
+          target="_blank"
+          rel="noopener noreferrer"
+          >YouTube </a
+        ><a
+          href="https://www.instagram.com/cobypal/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Instagram </a
+        ><a
+          href="https://www.tiktok.com/@cobypal"
+          target="_blank"
+          rel="noopener noreferrer"
+          >TikTok </a
+        ><a
+          href="https://x.com/kippystudios"
+          target="_blank"
+          rel="noopener noreferrer"
+          >X </a
+        ><a
+          href="https://www.threads.com/@kippystudios"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Threads </a
+        ><a
+          href="https://www.linkedin.com/company/kippystudios/?viewAsMember=true"
+          target="_blank"
+          rel="noopener noreferrer"
+          >LinkedIn </a
+        ><a
+          href="https://facebook.com/kippystudiosofficial"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Facebook
+        </a>
+      </nav>
+      <p class="copyright">© 2026 Kippy Studios. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

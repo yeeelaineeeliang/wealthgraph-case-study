@@ -1,0 +1,170 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001498826</cik>
+        <entityName>Equinox Fund International, Ltd.</entityName>
+        <issuerAddress>
+            <street1>C/O EQUINOX PARTNERS INVESTMENT MGMT LLC</street1>
+            <street2>301 TRESSER BLVD., 13TH FLOOR</street2>
+            <city>STAMFORD</city>
+            <stateOrCountry>CT</stateOrCountry>
+            <stateOrCountryDescription>CONNECTICUT</stateOrCountryDescription>
+            <zipCode>06901</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>203-516-2270</issuerPhoneNumber>
+        <jurisdictionOfInc>BERMUDA</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Other</entityType>
+        <entityTypeOtherDesc>INVESTMENT FUND INCORPORATED IN BERMUDA</entityTypeOtherDesc>
+        <yearOfInc>
+            <overFiveYears>true</overFiveYears>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>SEAN</firstName>
+                <lastName>FIELER</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>301 Tresser Blvd.</street1>
+                <street2>13th Floor</street2>
+                <city>Stamford</city>
+                <stateOrCountry>CT</stateOrCountry>
+                <stateOrCountryDescription>CONNECTICUT</stateOrCountryDescription>
+                <zipCode>06901</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Mr. Fieler is the managing member of the Issuer's investment manager</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>CLARENDON</firstName>
+                <middleName>HUGH</middleName>
+                <lastName>MASTERS</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>c/o M Q Services Ltd.</street1>
+                <street2>Victoria Place, 31 Victoria Street</street2>
+                <city>HAMILTON</city>
+                <stateOrCountry>D0</stateOrCountry>
+                <stateOrCountryDescription>BERMUDA</stateOrCountryDescription>
+                <zipCode>HM 10</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Mr. Masters is a Director of the Issuer.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>KIRK</firstName>
+                <middleName>L.</middleName>
+                <lastName>DAVIS</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>c/o M Q Services Ltd.</street1>
+                <street2>Victoria Place, 31 Victoria Street</street2>
+                <city>HAMILTON</city>
+                <stateOrCountry>D0</stateOrCountry>
+                <stateOrCountryDescription>BERMUDA</stateOrCountryDescription>
+                <zipCode>HM 10</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Mr. Davis is a Director of the Issuer.</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Hedge Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0001013594-25-000788</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2003-10-01</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>851928595</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>134</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse>The Issuer's Investment Manager, Equinox Partners Investment Management LLC, receives a management fee calculated pursuant to the Issuer's offering documents.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Equinox Fund International, Ltd.</issuerName>
+                <signatureName>/s/ Denise Alejo</signatureName>
+                <nameOfSigner>Denise Alejo</nameOfSigner>
+                <signatureTitle>Chief Financial Officer and Chief Compliance Officer</signatureTitle>
+                <signatureDate>2026-06-30</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

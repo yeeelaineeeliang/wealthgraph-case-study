@@ -1,0 +1,184 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001993758</cik>
+        <entityName>Fiera Comox Private Credit Opportunities Open-End Fund (International) L.P.</entityName>
+        <issuerAddress>
+            <street1>1981 MCGILL COLLEGE AVENUE</street1>
+            <street2>SUITE 1500</street2>
+            <city>MONTREAL</city>
+            <stateOrCountry>A8</stateOrCountry>
+            <stateOrCountryDescription>QUEBEC, CANADA</stateOrCountryDescription>
+            <zipCode>H3A 0H5</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>514-954-6455</issuerPhoneNumber>
+        <jurisdictionOfInc>QUEBEC, CANADA</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <overFiveYears>true</overFiveYears>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>-</firstName>
+                <lastName>Fiera Comox Private Credit Opportunities Open-End Fund (International) GP Inc.</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>1981 McGill College Avenue</street1>
+                <street2>Suite 1500</street2>
+                <city>Montreal</city>
+                <stateOrCountry>A8</stateOrCountry>
+                <stateOrCountryDescription>QUEBEC, CANADA</stateOrCountryDescription>
+                <zipCode>H3A 0H5</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>General Partner</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Frederic</firstName>
+                <lastName>Despars</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>1981 McGill College Avenue</street1>
+                <street2>Suite 1500</street2>
+                <city>Montreal</city>
+                <stateOrCountry>A8</stateOrCountry>
+                <stateOrCountryDescription>QUEBEC, CANADA</stateOrCountryDescription>
+                <zipCode>H3A 0H5</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Antoine</firstName>
+                <lastName>Bisson-McLernon</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>1981 McGill College Avenue</street1>
+                <street2>Suite 1500</street2>
+                <city>Montreal</city>
+                <stateOrCountry>A8</stateOrCountry>
+                <stateOrCountryDescription>QUEBEC, CANADA</stateOrCountryDescription>
+                <zipCode>H3A 0H5</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>-</firstName>
+                <lastName>Fiera Comox Partners Inc.</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>1981 McGill College Avenue</street1>
+                <street2>Suite 1500</street2>
+                <city>Montreal</city>
+                <stateOrCountry>A8</stateOrCountry>
+                <stateOrCountryDescription>QUEBEC, CANADA</stateOrCountryDescription>
+                <zipCode>H3A 0H5</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Manager</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Private Equity Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0001993758-25-000001</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2020-06-26</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>5000000</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>4000000</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>2</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse>The fund charges a management fee that is described in the fund's governing documents.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Fiera Comox Private Credit Opportunities Open-End Fund (International) L.P.</issuerName>
+                <signatureName>Frederic Despars</signatureName>
+                <nameOfSigner>Frederic Despars</nameOfSigner>
+                <signatureTitle>Director</signatureTitle>
+                <signatureDate>2026-06-12</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

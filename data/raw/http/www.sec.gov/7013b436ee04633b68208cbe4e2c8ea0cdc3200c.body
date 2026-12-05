@@ -1,0 +1,964 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001953940</cik>
+        <entityName>Blackstone Private Equity Strategies Fund (TE) L.P.</entityName>
+        <issuerAddress>
+            <street1>345 PARK AVENUE</street1>
+            <street2>40TH FLOOR</street2>
+            <city>NEW YORK</city>
+            <stateOrCountry>NY</stateOrCountry>
+            <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+            <zipCode>10154</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>212-583-5000</issuerPhoneNumber>
+        <jurisdictionOfInc>DELAWARE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2022</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Blackstone Private Equity Strategies Associates L.P.</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>345 Park Avenue</street1>
+                <street2>40th Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10154</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>The General Partner of the Issuer (the &quot;GP&quot;)</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>BXPEA L.L.C.</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>345 Park Avenue</street1>
+                <street2>40th Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10154</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>The General Partner of the GP</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Christopher</firstName>
+                <middleName>J.</middleName>
+                <lastName>James</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>345 Park Avenue</street1>
+                <street2>40th Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10154</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Thomas</firstName>
+                <middleName>M.</middleName>
+                <lastName>Morrison</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>345 Park avenue</street1>
+                <street2>40th Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10154</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Viral</firstName>
+                <lastName>Patel</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>345 Park Avenue</street1>
+                <street2>40th Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10154</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Matthew</firstName>
+                <middleName>J.</middleName>
+                <lastName>Bucci</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>345 Park Avenue</street1>
+                <street2>40th Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10154</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Eric</firstName>
+                <lastName>Liaw</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>345 Park Avenue</street1>
+                <street2>40th Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10154</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Christopher</firstName>
+                <lastName>Striano</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>345 Park Avenue</street1>
+                <street2>40th Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10154</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Raymond</firstName>
+                <middleName>J.</middleName>
+                <lastName>Beier</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>345 Park Avenue</street1>
+                <street2>40th Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10154</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>John</firstName>
+                <middleName>D.</middleName>
+                <lastName>Hershey</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>345 Park Avenue</street1>
+                <street2>40th Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10154</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Susan</firstName>
+                <middleName>Roth</middleName>
+                <lastName>Katzke</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>345 Park Avenue</street1>
+                <street2>40th Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10154</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Grace</firstName>
+                <lastName>Vandecruze</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>345 Park Avenue</street1>
+                <street2>40th Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10154</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Joan</firstName>
+                <lastName>Solotar</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>345 Park Avenue</street1>
+                <street2>40th Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10154</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>David</firstName>
+                <middleName>S.</middleName>
+                <lastName>Blitzer</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>345 Park Avenue</street1>
+                <street2>40th Floor</street2>
+                <city>New York</city>
+                <stateOrCountry>NY</stateOrCountry>
+                <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                <zipCode>10154</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Private Equity Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0001953940-25-000001</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2024-01-02</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>Merrill Lynch, Pierce, Fenner &amp; Smith Incorporated</recipientName>
+                <recipientCRDNumber>7691</recipientCRDNumber>
+                <associatedBDName>Merrill Lynch, Pierce, Fenner &amp; Smith Incorporated</associatedBDName>
+                <associatedBDCRDNumber>7691</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>One Bryant Park</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10036</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>UBS Financial Services Inc.</recipientName>
+                <recipientCRDNumber>8174</recipientCRDNumber>
+                <associatedBDName>UBS Financial Services Inc.</associatedBDName>
+                <associatedBDCRDNumber>8174</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1000 Harbor Blvd</street1>
+                    <city>Weehawken</city>
+                    <stateOrCountry>NJ</stateOrCountry>
+                    <stateOrCountryDescription>NEW JERSEY</stateOrCountryDescription>
+                    <zipCode>07086</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Morgan Stanley Smith Barney LLC</recipientName>
+                <recipientCRDNumber>149777</recipientCRDNumber>
+                <associatedBDName>Morgan Stanley Smith Barney LLC</associatedBDName>
+                <associatedBDCRDNumber>149777</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>525 5th Avenue, 13th Floor</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10036</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Citigroup Global Markets Inc.</recipientName>
+                <recipientCRDNumber>7059</recipientCRDNumber>
+                <associatedBDName>Citigroup Global Markets Inc.</associatedBDName>
+                <associatedBDCRDNumber>7059</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>388 Greenwich Street</street1>
+                    <street2>Tower Building</street2>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10013</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Citi Private Alternatives, LLC</recipientName>
+                <recipientCRDNumber>153777</recipientCRDNumber>
+                <associatedBDName>Citi Private Alternatives, LLC</associatedBDName>
+                <associatedBDCRDNumber>153777</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>388 Greenwich Street</street1>
+                    <street2>29th Floor</street2>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10013</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Blackstone Securities Partners LP</recipientName>
+                <recipientCRDNumber>17917</recipientCRDNumber>
+                <associatedBDName>Blackstone Securities Partners LP</associatedBDName>
+                <associatedBDCRDNumber>17917</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>345 Park Avenue</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10154</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Deutsche Bank Securities Inc.</recipientName>
+                <recipientCRDNumber>2525</recipientCRDNumber>
+                <associatedBDName>Deutsche Bank Securities Inc.</associatedBDName>
+                <associatedBDCRDNumber>2525</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1 Columbus Circle</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10019</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Sanctuary Securities, Inc.</recipientName>
+                <recipientCRDNumber>205</recipientCRDNumber>
+                <associatedBDName>Sanctuary Securities, Inc.</associatedBDName>
+                <associatedBDCRDNumber>205</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>3815 River Crossing Pkwy</street1>
+                    <street2>Suite 200</street2>
+                    <city>Indianapolis</city>
+                    <stateOrCountry>IN</stateOrCountry>
+                    <stateOrCountryDescription>INDIANA</stateOrCountryDescription>
+                    <zipCode>46240</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>&amp;Partners, LLC</recipientName>
+                <recipientCRDNumber>3767</recipientCRDNumber>
+                <associatedBDName>&amp;Partners, LLC</associatedBDName>
+                <associatedBDCRDNumber>3767</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>40 Burton Hills Blvd</street1>
+                    <street2>Suite 350</street2>
+                    <city>Nashville</city>
+                    <stateOrCountry>TN</stateOrCountry>
+                    <stateOrCountryDescription>TENNESSEE</stateOrCountryDescription>
+                    <zipCode>37215</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>LPL Financial LLC</recipientName>
+                <recipientCRDNumber>6413</recipientCRDNumber>
+                <associatedBDName>LPL Financial LLC</associatedBDName>
+                <associatedBDCRDNumber>6413</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1055 LPL Way</street1>
+                    <city>Fort Mill</city>
+                    <stateOrCountry>SC</stateOrCountry>
+                    <stateOrCountryDescription>SOUTH CAROLINA</stateOrCountryDescription>
+                    <zipCode>29715</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>ACP Securities, LLC</recipientName>
+                <recipientCRDNumber>139049</recipientCRDNumber>
+                <associatedBDName>ACP Securities, LLC</associatedBDName>
+                <associatedBDCRDNumber>139049</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1200 Brickell Avenue</street1>
+                    <street2>Suite 1700</street2>
+                    <city>Miami</city>
+                    <stateOrCountry>FL</stateOrCountry>
+                    <stateOrCountryDescription>FLORIDA</stateOrCountryDescription>
+                    <zipCode>33131</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>CT</state>
+                    <description>CONNECTICUT</description>
+                    <state>DE</state>
+                    <description>DELAWARE</description>
+                    <state>DC</state>
+                    <description>DISTRICT OF COLUMBIA</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                    <state>NJ</state>
+                    <description>NEW JERSEY</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                    <state>NC</state>
+                    <description>NORTH CAROLINA</description>
+                    <state>PR</state>
+                    <description>PUERTO RICO</description>
+                    <state>SD</state>
+                    <description>SOUTH DAKOTA</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                    <state>VA</state>
+                    <description>VIRGINIA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>RBC Capital Markets, LLC</recipientName>
+                <recipientCRDNumber>31194</recipientCRDNumber>
+                <associatedBDName>RBC Capital Markets, LLC</associatedBDName>
+                <associatedBDCRDNumber>31194</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>3 World Financial Center</street1>
+                    <street2>200 Vesey Street</street2>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10281</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Snowden Account Services LLC</recipientName>
+                <recipientCRDNumber>149794</recipientCRDNumber>
+                <associatedBDName>Snowden Account Services LLC</associatedBDName>
+                <associatedBDCRDNumber>149794</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>540 Madison Avenue</street1>
+                    <street2>9th Floor</street2>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10022</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>The Oak Ridge Financial Services Group, Inc.</recipientName>
+                <recipientCRDNumber>42941</recipientCRDNumber>
+                <associatedBDName>The Oak Ridge Financial Services Group, Inc.</associatedBDName>
+                <associatedBDCRDNumber>42941</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>701 Xenia Avenue South</street1>
+                    <street2>Suite 100</street2>
+                    <city>Golden Valley</city>
+                    <stateOrCountry>MN</stateOrCountry>
+                    <stateOrCountryDescription>MINNESOTA</stateOrCountryDescription>
+                    <zipCode>55416</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Deutsche Bank Trust Company Americas</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1 Columbus Circle</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10019</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Deutsche Bank National Trust Company</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1 Columbus Circle</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10019</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Deutsche Bank Trust Company, N.A.</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1 Columbus Circle</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10019</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Rockefeller Financial LLC</recipientName>
+                <recipientCRDNumber>291361</recipientCRDNumber>
+                <associatedBDName>Rockefeller Financial LLC</associatedBDName>
+                <associatedBDCRDNumber>291361</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>45 Rockefeller Plaza</street1>
+                    <street2>Floor 5</street2>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10111</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Stifel, Nicolaus &amp; Company, Incorporated</recipientName>
+                <recipientCRDNumber>793</recipientCRDNumber>
+                <associatedBDName>Stifel, Nicolaus &amp; Company, Incorporated</associatedBDName>
+                <associatedBDCRDNumber>793</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>50 North Broadway</street1>
+                    <city>St. Louis</city>
+                    <stateOrCountry>MO</stateOrCountry>
+                    <stateOrCountryDescription>MISSOURI</stateOrCountryDescription>
+                    <zipCode>63102</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Raymond James &amp; Associates, Inc.</recipientName>
+                <recipientCRDNumber>705</recipientCRDNumber>
+                <associatedBDName>Raymond James &amp; Associates, Inc.</associatedBDName>
+                <associatedBDCRDNumber>705</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>880 Carillon Parkway</street1>
+                    <city>St. Petersburg</city>
+                    <stateOrCountry>FL</stateOrCountry>
+                    <stateOrCountryDescription>FLORIDA</stateOrCountryDescription>
+                    <zipCode>33716</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Raymond James Financial Services, Inc.</recipientName>
+                <recipientCRDNumber>6694</recipientCRDNumber>
+                <associatedBDName>Raymond James Financial Services, Inc.</associatedBDName>
+                <associatedBDCRDNumber>6694</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>880 Carillon Parkway</street1>
+                    <city>St. Petersburg</city>
+                    <stateOrCountry>FL</stateOrCountry>
+                    <stateOrCountryDescription>FLORIDA</stateOrCountryDescription>
+                    <zipCode>33716</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Stonecrest Capital Markets, Inc.</recipientName>
+                <recipientCRDNumber>39616</recipientCRDNumber>
+                <associatedBDName>Stonecrest Capital Markets, Inc.</associatedBDName>
+                <associatedBDCRDNumber>39616</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>300 W. 6th Street</street1>
+                    <street2>Suite 1520</street2>
+                    <city>Austin</city>
+                    <stateOrCountry>TX</stateOrCountry>
+                    <stateOrCountryDescription>TEXAS</stateOrCountryDescription>
+                    <zipCode>78701</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>AL</state>
+                    <description>ALABAMA</description>
+                    <state>AZ</state>
+                    <description>ARIZONA</description>
+                    <state>CA</state>
+                    <description>CALIFORNIA</description>
+                    <state>CO</state>
+                    <description>COLORADO</description>
+                    <state>CT</state>
+                    <description>CONNECTICUT</description>
+                    <state>DE</state>
+                    <description>DELAWARE</description>
+                    <state>DC</state>
+                    <description>DISTRICT OF COLUMBIA</description>
+                    <state>FL</state>
+                    <description>FLORIDA</description>
+                    <state>GA</state>
+                    <description>GEORGIA</description>
+                    <state>HI</state>
+                    <description>HAWAII</description>
+                    <state>IL</state>
+                    <description>ILLINOIS</description>
+                    <state>IA</state>
+                    <description>IOWA</description>
+                    <state>KS</state>
+                    <description>KANSAS</description>
+                    <state>KY</state>
+                    <description>KENTUCKY</description>
+                    <state>LA</state>
+                    <description>LOUISIANA</description>
+                    <state>ME</state>
+                    <description>MAINE</description>
+                    <state>MD</state>
+                    <description>MARYLAND</description>
+                    <state>MA</state>
+                    <description>MASSACHUSETTS</description>
+                    <state>MI</state>
+                    <description>MICHIGAN</description>
+                    <state>MN</state>
+                    <description>MINNESOTA</description>
+                    <state>MO</state>
+                    <description>MISSOURI</description>
+                    <state>MT</state>
+                    <description>MONTANA</description>
+                    <state>NE</state>
+                    <description>NEBRASKA</description>
+                    <state>NV</state>
+                    <description>NEVADA</description>
+                    <state>NJ</state>
+                    <description>NEW JERSEY</description>
+                    <state>NY</state>
+                    <description>NEW YORK</description>
+                    <state>NC</state>
+                    <description>NORTH CAROLINA</description>
+                    <state>OH</state>
+                    <description>OHIO</description>
+                    <state>OK</state>
+                    <description>OKLAHOMA</description>
+                    <state>OR</state>
+                    <description>OREGON</description>
+                    <state>PA</state>
+                    <description>PENNSYLVANIA</description>
+                    <state>PR</state>
+                    <description>PUERTO RICO</description>
+                    <state>RI</state>
+                    <description>RHODE ISLAND</description>
+                    <state>SC</state>
+                    <description>SOUTH CAROLINA</description>
+                    <state>TN</state>
+                    <description>TENNESSEE</description>
+                    <state>TX</state>
+                    <description>TEXAS</description>
+                    <state>VA</state>
+                    <description>VIRGINIA</description>
+                    <state>WA</state>
+                    <description>WASHINGTON</description>
+                    <state>WI</state>
+                    <description>WISCONSIN</description>
+                    <state>WY</state>
+                    <description>WYOMING</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>LPL Enterprise, LLC</recipientName>
+                <recipientCRDNumber>8733</recipientCRDNumber>
+                <associatedBDName>LPL Enterprise, LLC</associatedBDName>
+                <associatedBDCRDNumber>8733</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1055 LPL Way</street1>
+                    <city>Fort Mill</city>
+                    <stateOrCountry>SC</stateOrCountry>
+                    <stateOrCountryDescription>SOUTH CAROLINA</stateOrCountryDescription>
+                    <zipCode>29715</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>A.G.P./Alliance Global Partners</recipientName>
+                <recipientCRDNumber>8361</recipientCRDNumber>
+                <associatedBDName>A.G.P./Alliance Global Partners</associatedBDName>
+                <associatedBDCRDNumber>8361</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>88 Post Road West, 2nd Floor</street1>
+                    <city>Westport</city>
+                    <stateOrCountry>CT</stateOrCountry>
+                    <stateOrCountryDescription>CONNECTICUT</stateOrCountryDescription>
+                    <zipCode>06880</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>DFPG Investment, LLC</recipientName>
+                <recipientCRDNumber>155576</recipientCRDNumber>
+                <associatedBDName>DFPG Investment, LLC</associatedBDName>
+                <associatedBDCRDNumber>155576</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>9017 S Riverside Drive, Suite 210</street1>
+                    <city>Sandy</city>
+                    <stateOrCountry>UT</stateOrCountry>
+                    <stateOrCountryDescription>UTAH</stateOrCountryDescription>
+                    <zipCode>84070</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>J.P. Morgan Securities LLC</recipientName>
+                <recipientCRDNumber>79</recipientCRDNumber>
+                <associatedBDName>J.P. Morgan Securities LLC</associatedBDName>
+                <associatedBDCRDNumber>79</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>383 Madison Avenue</street1>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10179</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Insigneo Securities LLC</recipientName>
+                <recipientCRDNumber>29249</recipientCRDNumber>
+                <associatedBDName>Insigneo Securities LLC</associatedBDName>
+                <associatedBDCRDNumber>29249</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>1221 Brickell Avenue</street1>
+                    <city>Miami</city>
+                    <stateOrCountry>FL</stateOrCountry>
+                    <stateOrCountryDescription>FLORIDA</stateOrCountryDescription>
+                    <zipCode>33131</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+            <recipient>
+                <recipientName>Bolton Global Capital, Inc.</recipientName>
+                <recipientCRDNumber>15650</recipientCRDNumber>
+                <associatedBDName>Bolton Global Capital, Inc.</associatedBDName>
+                <associatedBDCRDNumber>15650</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>579 Main Street</street1>
+                    <city>Bolton</city>
+                    <stateOrCountry>MA</stateOrCountry>
+                    <stateOrCountryDescription>MASSACHUSETTS</stateOrCountryDescription>
+                    <zipCode>01740</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>6203644603</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse>Total Amount Sold includes amounts sold relating to the Issuer and Blackstone Private Equity Strategies Fund L.P.</clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>10343</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>53000000</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse>Estimate based on expected annual fundraise of the Issuer and Blackstone Private Equity Strategies Fund L.P. Excludes any amounts paid directly by investors as such amounts are unknown to the Issuer.</clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Blackstone Private Equity Strategies Fund (TE) L.P.</issuerName>
+                <signatureName>/s/ Kate O'Neil</signatureName>
+                <nameOfSigner>Kate O'Neil</nameOfSigner>
+                <signatureTitle>Authorized Signatory</signatureTitle>
+                <signatureDate>2025-07-11</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

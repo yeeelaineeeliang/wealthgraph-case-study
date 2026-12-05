@@ -1,0 +1,146 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001854862</cik>
+        <entityName>Caribbean Water Technologies Inc.</entityName>
+        <issuerAddress>
+            <street1>5093 DRONNINGENS GADE</street1>
+            <street2>STE. 1</street2>
+            <city>CHARLOTTE AMALIE</city>
+            <stateOrCountry>VI</stateOrCountry>
+            <stateOrCountryDescription>VIRGIN ISLANDS, U.S.</stateOrCountryDescription>
+            <zipCode>00802</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>4703857188</issuerPhoneNumber>
+        <jurisdictionOfInc>VIRGIN ISLANDS, U.S.</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Corporation</entityType>
+        <yearOfInc>
+            <overFiveYears>true</overFiveYears>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Nimon</firstName>
+                <middleName>R</middleName>
+                <lastName>Bondurant</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>5093 Dronningens Gade</street1>
+                <street2>Ste 1</street2>
+                <city>Charlotte Amalie</city>
+                <stateOrCountry>VI</stateOrCountry>
+                <stateOrCountryDescription>VIRGIN ISLANDS, U.S.</stateOrCountryDescription>
+                <zipCode>00802</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>President; Director; Founder</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Julius</firstName>
+                <lastName>Jackson</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>5093 Dronningens Gade</street1>
+                <street2>STE. 1</street2>
+                <city>Charlotte Amalie</city>
+                <stateOrCountry>VI</stateOrCountry>
+                <stateOrCountryDescription>VIRGIN ISLANDS, U.S.</stateOrCountryDescription>
+                <zipCode>00802</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Director; Promoter</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Manufacturing</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>false</isAmendment>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2021-03-24</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>false</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isDebtType>true</isDebtType>
+            <isOtherType>true</isOtherType>
+            <descriptionOfOtherType>Convertible Promissory Note convertible into shares of Common Stock</descriptionOfOtherType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>27650</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>1</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Caribbean Water Technologies Inc.</issuerName>
+                <signatureName>Nimon R Bondurant</signatureName>
+                <nameOfSigner>Nimon R Bondurant</nameOfSigner>
+                <signatureTitle>President</signatureTitle>
+                <signatureDate>2026-09-14</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

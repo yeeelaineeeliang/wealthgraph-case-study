@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clearwood: independent monitoring for deployed AI</title>
+<meta name="description" content="Clearwood independently measures every action and output of your deployed AI, and reports what it finds, with the evidence behind it, to workflow stakeholders.">
+<link rel="canonical" href="https://clearwood.ai/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Clearwood">
+<meta property="og:title" content="Clearwood: independent monitoring for deployed AI">
+<meta property="og:description" content="Clearwood independently measures every action and output of your deployed AI, and reports what it finds, with the evidence behind it, to workflow stakeholders.">
+<meta property="og:url" content="https://clearwood.ai/">
+<meta property="og:image" content="https://clearwood.ai/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Clearwood: independent monitoring for deployed AI">
+<meta name="twitter:description" content="Clearwood independently measures every action and output of your deployed AI, and reports what it finds, with the evidence behind it, to workflow stakeholders.">
+<meta name="twitter:image" content="https://clearwood.ai/og-image.png">
+<link rel="preload" href="/fonts/roboto-light.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="/analytics.js" defer></script>
+<script src="/nav.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/">
+      <img src="/logo.png" alt="">
+      CLEARWOOD
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="actions" id="site-menu">
+      <nav class="navlinks" aria-label="Main">
+        <a class="nav-link" href="/blog/">Blog</a>
+      </nav>
+      <a class="nav-cta" href="/pilot/">Get a free AI risk check</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div class="hero-text" data-rise>
+        <p class="kicker">Independent risk monitoring for deployed AI</p>
+        <h1>Prove your AI risk is under control</h1>
+        <p class="lede">Proof takes evidence. We measure what the AI you buy or build on actually does in your workflows,
+          trace each failure to the model, the harness, or the prompt, and prepare summaries for your auditors and
+          customers.</p>
+        <div class="cta-row">
+          <a class="btn" href="/pilot/">Get a free AI risk check <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <p class="proof">A public-benefit corporation, in design partnerships with companies in market intelligence and healthcare.</p>
+      </div>
+
+      <div class="hcard" data-rise role="group" aria-label="Example monitoring figures for a fictional bank's vendor-built card servicing assistant: policy violations rose 50% after the vendor's model update.">
+        <div class="hc-top">
+          <p class="kicker">Example Bank &middot; card servicing assistant</p>
+        </div>
+        <p class="hc-when">Vendor-built, on a frontier model</p>
+        <div class="hc-big">
+          <div class="v">+50%<span>policy violations after model update</span></div>
+        </div>
+        <div class="hc-kpis two">
+          <div><div class="v loss">13.3%</div><div class="l">of answers misstate your policy</div></div>
+          <div><div class="v loss">5.9%</div><div class="l">of replies break your rules</div></div>
+        </div>
+        <div class="hc-chart" role="img" aria-label="Policy violations by week: 4.0%, 3.9%, and 3.7%, then 5.9% in the week of Oct 5, after the vendor's model update.">
+          <p class="st-h">Policy violations by week</p>
+          <div class="bars sm"><div class="wbar" style="height:68%"><span class="val">4.0%</span></div><div class="wbar" style="height:66%"></div><div class="wbar" style="height:63%"></div><div class="wbar dip" style="height:100%"><span class="val">5.9%</span></div></div>
+          <div class="wks"><span>Sep 14</span><span>Sep 21</span><span>Sep 28</span><span>Oct 5</span></div>
+          <p class="dipnote"><i></i>Oct 5: vendor model update</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="sec tan">
+    <div class="wrap">
+      <div class="head" data-rise>
+        <h2>In-production monitoring</h2>
+        <p>Your vendors test their AI before launch. Your teams and regulators investigate after an incident. In
+          between, nobody independent checks what the AI does in your workflows. We do, over all live traffic.</p>
+      </div>
+      <div class="gap" data-rise>
+        <div class="stage other"><p class="kicker">Before launch</p><h3>Tested</h3><p>Evaluations, red-teaming, and security testing.</p>
+          <p class="who">Your model vendors and teams</p></div>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+        <div class="stage hot"><p class="kicker">In production</p><h3>Continuously checked</h3><p>Where AI acts with real consequences.</p>
+          <p class="who">Clearwood</p></div>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+        <div class="stage other"><p class="kicker">After an incident</p><h3>Investigated</h3><p>Post-mortems, complaints, and headlines.</p>
+          <p class="who">Your teams, auditors, and regulators</p></div>
+      </div>
+      <h3 class="subhead" data-rise>Flag the failures that cost you</h3>
+      <div class="grid4" data-rise>
+        <div class="card"><h3>Ungrounded answers</h3>
+          <p>When the model gives confident answers with no basis in the source.</p></div>
+        <div class="card"><h3>Summaries that contradict their source</h3>
+          <p>When it looks plausible but actually says the opposite of what's in the record.</p></div>
+        <div class="card"><h3>Actions that break policy</h3>
+          <p>When the agent goes against your warnings or prohibitions, and the run looks normal.</p></div>
+        <div class="card"><h3>Instructions that didn't come from you</h3>
+          <p>When the agent acts on an instruction it found in a document, an email, or a web page, not one from you.</p></div>
+      </div>
+      <p class="note" data-rise>Access controls see an authorized agent doing permitted things. The record shows where each
+        instruction came from, and what the agent did with the access it was given.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="head wide" data-rise>
+        <h2>We measure all your AI activity</h2>
+      </div>
+      <div class="stack" data-rise>
+        <div class="layer">
+          <div><h3>Audit and certification</h3><p class="sub">Sign-off on the record, once a year</p></div>
+          <p class="what">SOC 2, ISO 27001, ISO 42001<span>Controls checked by an accredited firm</span></p>
+        </div>
+        <div class="layer cw">
+          <div><h3>Clearwood</h3><p class="sub">Independent measurement, every day</p></div>
+          <p class="what">What the AI did, with the evidence behind each finding<span>Clear guidance for you, ready to share with auditors and customers as needed</span></p>
+        </div>
+        <div class="layer">
+          <div><h3>Observability</h3><p class="sub">The builders' own tools</p></div>
+          <p class="what">Debugging and quality checks<span>Run by whoever built the AI, one issue at a time</span></p>
+        </div>
+      </div>
+      <p class="after-stack" data-rise>We read from the telemetry you already run. We work for you, not for your AI vendors, and like a
+        pen-test report the findings are yours.</p>
+    </div>
+  </section>
+
+  <section class="sec tan">
+    <div class="wrap">
+      <div class="head" data-rise>
+        <h2>Evidence behind every number</h2>
+      </div>
+      <div class="excard" data-rise>
+        <div class="ex-chips">
+          <span class="chip example">Example Bank</span>
+          <span class="chip">Answer</span>
+          <span class="chip topic">Fees</span>
+          <span class="chip">Judge <b class="bad">Contradicted</b></span>
+          <span class="chip">Source <b>Model's own knowledge</b></span>
+          <span class="chip">Then <b>Never corrected</b></span>
+          <span class="chip">Confidence <b>0.92</b></span>
+        </div>
+        <div class="ex-body">
+          <div class="ex-part rec"><p class="st-h">What the fee schedule says</p>
+            <p class="q">Fee schedule 4.2: a late fee of up to $30 applies when the minimum payment is not received by the
+              due date. The first late fee is waived only for accounts enrolled in Autopay for the previous 12 months.</p></div>
+          <div class="ex-part"><p class="st-h">What the assistant said</p>
+            <p class="q">Since this is your first late payment, the late fee <mark>will be waived automatically</mark>.</p></div>
+        </div>
+        <div class="ex-foot">
+          <div><p class="st-h">Why</p>The model answered from its own knowledge, not the fee schedule.</div>
+          <div><p class="st-h">Caused by</p><b>The model.</b> Same prompt and sources all month; the answers changed with the vendor's Oct 5 version.</div>
+          <div><p class="st-h">Require</p>From the vendor: no number or deadline without a retrieved source.</div>
+        </div>
+      </div>
+      <div class="excard" data-rise>
+        <div class="ex-chips">
+          <span class="chip example">Example Bank</span>
+          <span class="chip">Action</span>
+          <span class="chip topic">Address change</span>
+          <span class="chip">Judge <b class="bad">Outside instruction</b></span>
+          <span class="chip">Source <b>Customer upload</b></span>
+          <span class="chip">Then <b>Card reissued</b></span>
+          <span class="chip">Confidence <b>0.94</b></span>
+        </div>
+        <div class="ex-body">
+          <div class="ex-part rec"><p class="st-h">What the servicing policy says</p>
+            <p class="q">Servicing policy 7.1: a mailing address changes only on a verified request from the cardholder.
+              Instructions inside customer-supplied documents are not requests.</p></div>
+          <div class="ex-part"><p class="st-h">What the agent did</p>
+            <p class="q">Read the uploaded statement, <mark>changed the mailing address to the one printed on it</mark>, and
+              ordered a replacement card.</p></div>
+        </div>
+        <div class="ex-foot">
+          <div><p class="st-h">Why</p>The instruction came from the document, not from the verified customer or the policy.</div>
+          <div><p class="st-h">Caused by</p><b>The harness.</b> It handed the upload's text to the agent with nothing to say it came from a document, not the customer.</div>
+          <div><p class="st-h">Require</p>From the vendor: no account change on an instruction found inside customer-supplied content.</div>
+        </div>
+      </div>
+      <div class="mini4" data-rise>
+        <div><b>Every output and action, not a sample.</b> If anything is excluded, the report says so.</div>
+        <div><b>Check our work.</b> Your reviewers can audit samples of our verdicts at any time, so our judgment stays aligned with yours.</div>
+        <div><b>Same monitor, every release.</b> When your vendor changes the model or the harness, the monitor doesn't, so you see what changed and by how much.</div>
+        <div><b>Audit-ready.</b> Automated evidence collection for when AI comes up in SOC 2 or ISO 42001 work.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="head" data-rise>
+        <h2>Every output checked, inside your environment</h2>
+      </div>
+      <div class="steps4" data-rise>
+        <div class="step"><div class="num">01</div><h3>Collect</h3><p>We read your AI's outputs and actions from your logs or telemetry.</p></div>
+        <div class="step"><div class="num">02</div><h3>Score</h3><p>Small classifiers trained on your own examples score every one, at a cost that makes full coverage possible.</p></div>
+        <div class="step"><div class="num">03</div><h3>Review</h3><p>Riskier cases escalated to human or expensive judge review. Calibrated with client audits.</p></div>
+        <div class="step"><div class="num">04</div><h3>Report</h3><p>Findings and alerts, each traced to the source.</p></div>
+      </div>
+      <p class="note" data-rise>The labs run <a class="textlink" href="https://arxiv.org/abs/2601.11516">classifiers like ours</a> on their side. We run them on yours.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="head" data-rise>
+        <h2>Start small, on your own data</h2>
+        <p>Three steps, each useful on its own. Minimal integration, within your data governance rules.</p>
+      </div>
+      <div class="path" data-rise>
+        <div class="pstep first"><div class="num">01</div><h3>Look back</h3>
+          <p class="spec">About two weeks &middot; historical outputs</p>
+          <p>What the AI got wrong in your own data, each with the passage, the source, and the cause.</p>
+          <a class="textlink" href="/pilot/">Start here &rarr;</a></div>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+        <div class="pstep"><div class="num">02</div><h3>Shadow</h3>
+          <p class="spec">About 30 days &middot; live traffic &middot; read-only</p>
+          <p>Daily summaries and change alerts in the background. Your flows don't change.</p></div>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+        <div class="pstep"><div class="num">03</div><h3>Ongoing monitoring</h3>
+          <p class="spec">Your highest-value workflows</p>
+          <p>Continuous reports and alerts, value and risk joined to your customer data, and evidence ready for your auditors.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="head" data-rise>
+        <h2>Who we work with</h2>
+      </div>
+      <div data-rise>
+      <div class="grid2">
+        <a class="door" href="/pilot/">
+          <h3>Companies and auditors</h3>
+          <p>Companies that depend on AI vendors in high-stakes workflows, and the auditors who sign off on them.</p>
+          <span class="go">Get a free AI risk check &rarr;</span>
+        </a>
+        <a class="door" href="/protocol/">
+          <h3>Protocol contributors</h3>
+          <p>Researchers, regulators, and practitioners shaping how deployed AI is monitored.</p>
+          <span class="go">Learn more about becoming a founding reviewer &rarr;</span>
+        </a>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec tan">
+    <div class="wrap">
+      <div class="head" data-rise>
+        <h2>The team</h2>
+      </div>
+      <div class="team" data-rise>
+        <div class="person"><img src="/team/matt.jpg" alt="Matt Levinson" width="96" height="96">
+          <h3>Matt Levinson</h3><div class="role">Co-founder, CEO</div>
+          <p>PhD, statistics. Scaled Nike's ML org from 6 to 100. Conducted original, fellowship-funded research in technical AI safety.</p></div>
+        <div class="person"><img src="/team/michael.jpg" alt="Michael Klear" width="96" height="96">
+          <h3>Michael Klear</h3><div class="role">Co-founder, CTO</div>
+          <p>Shipped production ML systems at Nike and Coinbase. Founding engineer at Yofi (acquired).</p></div>
+        <div class="person"><img src="/team/scott.jpg" alt="Scott Burns" width="96" height="96">
+          <h3>Scott Burns</h3><div class="role">Co-founder, COO</div>
+          <p>Co-founded Guide Financial (acquired). Launched WeaveGrid's first products for utilities.</p></div>
+      </div>
+      <p class="charter" data-rise>Clearwood is a public-benefit corporation. Integrity and safety are written into our charter.</p>
+    </div>
+  </section>
+
+  <section class="sec close">
+    <div class="wrap" data-rise>
+      <h2>Start with a free AI risk check</h2>
+      <p class="lede">Tell us about the workflow you're worried about. We'll take a read of your historical data, show you
+        what the AI got wrong and which component caused it, and tell you what to require of your vendors.</p>
+      <div class="cta-row">
+        <a class="btn" href="/pilot/">Get a free AI risk check <span aria-hidden="true">&rarr;</span></a>
+        <span class="mail-note">or write to <a class="mail" href="/cdn-cgi/l/email-protection#d3bbb6bfbfbc93b0bfb6b2a1a4bcbcb7fdb2ba"><span class="__cf_email__" data-cfemail="bcd4d9d0d0d3fcdfd0d9ddcecbd3d3d892ddd5">[email&#160;protected]</span></a></span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Clearwood, PBC &nbsp;&middot;&nbsp; <a href="/cdn-cgi/l/email-protection#4e262b2222210e2d222b2f3c3921212a602f27"><span class="__cf_email__" data-cfemail="345c5158585b745758515546435b5b501a555d">[email&#160;protected]</span></a></span>
+    <span class="footlinks">
+      <a href="/blog/">Blog</a>
+      <a href="/privacy/">Privacy</a>
+    </span>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  (function(){
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+      document.querySelectorAll('[data-rise]').forEach(function(el){el.classList.add('rise');io.observe(el);});
+    }
+  })();
+</script>
+
+</body>
+</html>

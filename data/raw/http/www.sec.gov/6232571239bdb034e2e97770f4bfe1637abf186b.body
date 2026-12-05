@@ -1,0 +1,233 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001793407</cik>
+        <entityName>St. Cloud Outpatient Surgery, Ltd.</entityName>
+        <issuerAddress>
+            <street1>1526 NORTHWAY DRIVE</street1>
+            <city>ST. CLOUD</city>
+            <stateOrCountry>MN</stateOrCountry>
+            <stateOrCountryDescription>MINNESOTA</stateOrCountryDescription>
+            <zipCode>56303</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>320-251-8385</issuerPhoneNumber>
+        <jurisdictionOfInc>MINNESOTA</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <overFiveYears>true</overFiveYears>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>St. Cloud Surgical Center, LLC</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>569 Brookwood Village</street1>
+                <street2>Suite 901</street2>
+                <city>Birmingham</city>
+                <stateOrCountry>AL</stateOrCountry>
+                <stateOrCountryDescription>ALABAMA</stateOrCountryDescription>
+                <zipCode>35209</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>General Partner of Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>John</firstName>
+                <lastName>Fain</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>1526 Northway Drive</street1>
+                <street2>Suite 901</street2>
+                <city>St. Cloud</city>
+                <stateOrCountry>AL</stateOrCountry>
+                <stateOrCountryDescription>ALABAMA</stateOrCountryDescription>
+                <zipCode>56303</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Vice President and Secretary of Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Oren</firstName>
+                <lastName>Shill</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>1526 Northway Drive</street1>
+                <street2>Suite 901</street2>
+                <city>St. Cloud</city>
+                <stateOrCountry>AL</stateOrCountry>
+                <stateOrCountryDescription>ALABAMA</stateOrCountryDescription>
+                <zipCode>56303</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Vice President of Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Jordan</firstName>
+                <lastName>Jones</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>569 Brookwood Village</street1>
+                <street2>Suite 901</street2>
+                <city>Birmingham</city>
+                <stateOrCountry>AL</stateOrCountry>
+                <stateOrCountryDescription>ALABAMA</stateOrCountryDescription>
+                <zipCode>35209</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Manager of Issuer's General Partner</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Ladd</firstName>
+                <middleName>W.</middleName>
+                <lastName>Mark</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>569 Brookwood Village</street1>
+                <street2>Suite 901</street2>
+                <city>Birmingham</city>
+                <stateOrCountry>AL</stateOrCountry>
+                <stateOrCountryDescription>ALABAMA</stateOrCountryDescription>
+                <zipCode>35209</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Manager of Issuer's General Partner</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Patrick</firstName>
+                <middleName>Neal</middleName>
+                <lastName>Walker</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>569 Brookwood Village</street1>
+                <street2>Suite 901</street2>
+                <city>Birmingham</city>
+                <stateOrCountry>AL</stateOrCountry>
+                <stateOrCountryDescription>ALABAMA</stateOrCountryDescription>
+                <zipCode>35209</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Manager of Issuer's General Partner</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Other Health Care</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>false</isAmendment>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2026-02-19</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>false</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>N/A</recipientName>
+                <recipientCRDNumber>None</recipientCRDNumber>
+                <associatedBDName>SCA Development, LLC</associatedBDName>
+                <associatedBDCRDNumber>35451</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>569 Brookwood Village</street1>
+                    <street2>Suite 901</street2>
+                    <city>Birmingham</city>
+                    <stateOrCountry>AL</stateOrCountry>
+                    <stateOrCountryDescription>ALABAMA</stateOrCountryDescription>
+                    <zipCode>35209</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <state>MN</state>
+                    <description>MINNESOTA</description>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>73566</totalOfferingAmount>
+            <totalAmountSold>73566</totalAmountSold>
+            <totalRemaining>0</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>1</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>St. Cloud Outpatient Surgery, Ltd.</issuerName>
+                <signatureName>/s/ Meagan O. Davis</signatureName>
+                <nameOfSigner>Meagan O. Davis</nameOfSigner>
+                <signatureTitle>Attorney for Issuer</signatureTitle>
+                <signatureDate>2026-02-20</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

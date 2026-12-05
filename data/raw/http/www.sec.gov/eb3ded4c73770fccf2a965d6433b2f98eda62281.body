@@ -1,0 +1,194 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002076980</cik>
+        <entityName>Llama Group SA</entityName>
+        <issuerAddress>
+            <street1>ROUTE DE LENNIK, 451</street1>
+            <city>BRUSSELS</city>
+            <stateOrCountry>C9</stateOrCountry>
+            <stateOrCountryDescription>BELGIUM</stateOrCountryDescription>
+            <zipCode>1070</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>32 2 466 31 60</issuerPhoneNumber>
+        <jurisdictionOfInc>BELGIUM</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Corporation</entityType>
+        <yearOfInc>
+            <overFiveYears>true</overFiveYears>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Alexandre</firstName>
+                <lastName>Saboundjian</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>ROUTE DE LENNIK, 451</street1>
+                <city>BRUSSELS</city>
+                <stateOrCountry>C9</stateOrCountry>
+                <stateOrCountryDescription>BELGIUM</stateOrCountryDescription>
+                <zipCode>1070</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Olivier</firstName>
+                <lastName>Van Gulck</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>ROUTE DE LENNIK, 451</street1>
+                <city>BRUSSELS</city>
+                <stateOrCountry>C9</stateOrCountry>
+                <stateOrCountryDescription>BELGIUM</stateOrCountryDescription>
+                <zipCode>1070</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Camille</firstName>
+                <lastName>Pioch</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>ROUTE DE LENNIK, 451</street1>
+                <city>BRUSSELS</city>
+                <stateOrCountry>C9</stateOrCountry>
+                <stateOrCountryDescription>BELGIUM</stateOrCountryDescription>
+                <zipCode>1070</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Xavier</firstName>
+                <lastName>Faure</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>ROUTE DE LENNIK, 451</street1>
+                <city>BRUSSELS</city>
+                <stateOrCountry>C9</stateOrCountry>
+                <stateOrCountryDescription>BELGIUM</stateOrCountryDescription>
+                <zipCode>1070</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Other Technology</industryGroupType>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>false</isAmendment>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2025-07-10</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>false</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isOptionToAcquireType>true</isOptionToAcquireType>
+            <isSecurityToBeAcquiredType>true</isSecurityToBeAcquiredType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>Maxim Group, LLC</recipientName>
+                <recipientCRDNumber>120708</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>300 Park Avenue</street1>
+                    <street2>16th Floor</street2>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10022</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+                <foreignSolicitation>false</foreignSolicitation>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>1170300</totalOfferingAmount>
+            <totalAmountSold>1170300</totalAmountSold>
+            <totalRemaining>0</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>2</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>116841</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>23194</dollarAmount>
+                <isEstimate>true</isEstimate>
+            </grossProceedsUsed>
+            <clarificationOfResponse>Represents the maximum amount that could be paid to two of the company's directors.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Llama Group SA</issuerName>
+                <signatureName>/s/ Alexandre Saboundjian</signatureName>
+                <nameOfSigner>Alexandre Saboundjian</nameOfSigner>
+                <signatureTitle>Chief Executive Officer</signatureTitle>
+                <signatureDate>2025-07-21</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

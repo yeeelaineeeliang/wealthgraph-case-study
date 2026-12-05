@@ -1,0 +1,9 @@
+predicted_class,confidence,n_filings,pct_of_filings
+fund,high,140,46.7
+fund,low,21,7.0
+operating,high,44,14.7
+operating,low,11,3.7
+shell_holding,high,2,0.7
+shell_holding,low,1,0.3
+spv,high,56,18.7
+spv,low,25,8.3

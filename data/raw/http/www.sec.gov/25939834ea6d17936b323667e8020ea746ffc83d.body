@@ -1,0 +1,219 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0001843402</cik>
+        <entityName>Westbridge Capital Partners Income Trust</entityName>
+        <issuerAddress>
+            <street1>C/O WESTBRIDGE CAPITAL LTD.</street1>
+            <street2>2100 8TH STREET EAST, SUITE 300</street2>
+            <city>SASKATOON</city>
+            <stateOrCountry>A9</stateOrCountry>
+            <stateOrCountryDescription>SASKATCHEWAN, CANADA</stateOrCountryDescription>
+            <zipCode>S7H 0V1</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>(306) 384-9239</issuerPhoneNumber>
+        <jurisdictionOfInc>SASKATCHEWAN, CANADA</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Other</entityType>
+        <entityTypeOtherDesc>Unincorporated open-ended trust established under the laws of the Province of Alberta</entityTypeOtherDesc>
+        <yearOfInc>
+            <overFiveYears>true</overFiveYears>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Westbridge Capital Ltd.</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>2100 8th Street East, Suite 300</street1>
+                <city>Saskatoon</city>
+                <stateOrCountry>A9</stateOrCountry>
+                <stateOrCountryDescription>SASKATCHEWAN, CANADA</stateOrCountryDescription>
+                <zipCode>S7H 0V1</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Administrator of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Ndenisarya</firstName>
+                <lastName>Meekins</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>c/o Westbridge Capital Ltd.</street1>
+                <street2>2100 8th Street East, Suite 300</street2>
+                <city>Saskatoon</city>
+                <stateOrCountry>A9</stateOrCountry>
+                <stateOrCountryDescription>SASKATCHEWAN, CANADA</stateOrCountryDescription>
+                <zipCode>S7H 0V1</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Michael</firstName>
+                <lastName>Meekins</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>c/o Westbridge Capital Ltd.</street1>
+                <street2>2100 8th Street East, Suite 300</street2>
+                <city>Saskatoon</city>
+                <stateOrCountry>A9</stateOrCountry>
+                <stateOrCountryDescription>SASKATCHEWAN, CANADA</stateOrCountryDescription>
+                <zipCode>S7H 0V1</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Gord</firstName>
+                <lastName>Stewart</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>c/o Westbridge Capital Ltd.</street1>
+                <street2>2100 8th Street East, Suite 300</street2>
+                <city>Saskatoon</city>
+                <stateOrCountry>A9</stateOrCountry>
+                <stateOrCountryDescription>SASKATCHEWAN, CANADA</stateOrCountryDescription>
+                <zipCode>S7H 0V1</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Dan</firstName>
+                <lastName>Kemmer</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>c/o Westbridge Capital Ltd.</street1>
+                <street2>2100 8th Street East, Suite 300</street2>
+                <city>Saskatoon</city>
+                <stateOrCountry>A9</stateOrCountry>
+                <stateOrCountryDescription>SASKATCHEWAN, CANADA</stateOrCountryDescription>
+                <zipCode>S7H 0V1</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Trustee of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Patricia</firstName>
+                <lastName>Harris-Schentag</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>c/o Westbridge Capital Ltd.</street1>
+                <street2>2100 8th Street East, Suite 300</street2>
+                <city>Saskatoon</city>
+                <stateOrCountry>A9</stateOrCountry>
+                <stateOrCountryDescription>SASKATCHEWAN, CANADA</stateOrCountryDescription>
+                <zipCode>S7H 0V1</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Private Equity Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06c</item>
+            <item>3C</item>
+            <item>3C.1</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0000898432-25-000154</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2021-03-02</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>10000</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>4569440</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse>Total amount sold originally reported in CAD which has been corrected to USD.</clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>9</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse></clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Westbridge Capital Partners Income Trust</issuerName>
+                <signatureName>/s/ Michael Meekins</signatureName>
+                <nameOfSigner>Michael Meekins</nameOfSigner>
+                <signatureTitle>President of the Administrator of the Issuer</signatureTitle>
+                <signatureDate>2026-03-03</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

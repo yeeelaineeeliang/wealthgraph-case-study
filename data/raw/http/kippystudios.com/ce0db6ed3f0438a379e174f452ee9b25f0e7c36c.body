@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#113c78" />
+    <meta
+      name="description"
+      content="Original animated stories and branded entertainment"
+    />
+    <title>Kippy Studios — Original animated stories and branded entertainment</title>
+    <link rel="icon" type="image/png" href="assets/jake-favicon.png" />
+    <link rel="apple-touch-icon" href="assets/jake-apple-touch.png" />
+    <meta property="og:site_name" content="Kippy Studios" />
+    <meta
+      property="og:image"
+      content="https://kippystudios.com/assets/jake-social-preview.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="Jake the cucumber in the Kippy Studios sapphire and gold ring"
+    />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Kippy Studios home"
+        ><img
+          class="brand-icon"
+          src="assets/jake-ring-128.webp"
+          srcset="
+            assets/jake-ring-128.webp 128w,
+            assets/jake-ring-256.webp 256w
+          "
+          sizes="(max-width:700px) 42px, 56px"
+          alt=""
+          width="128"
+          height="128"
+        /><span class="brand-name gold-text">KIPPY STUDIOS</span></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a
+        ><a href="projects.html">Our Work</a><a href="team.html">Team</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="hero-copy">
+          <h1 class="brand-title" aria-label="Kippy Studios">
+            <span class="gold-text">KIPPY</span
+            ><span class="gold-text">STUDIOS</span>
+          </h1>
+          <p class="hero-tagline">
+            Original animated stories and branded entertainment
+          </p>
+          <div class="hero-actions">
+            <a class="button gold-button" href="projects.html">Our Work </a
+            ><a class="text-link" href="team.html">Meet the team </a>
+          </div>
+        </div>
+        <div class="jake-stage">
+          <img
+            class="hero-jake"
+            src="assets/jake-fullbody-1000.webp"
+            srcset="
+              assets/jake-fullbody-640.webp  249w,
+              assets/jake-fullbody-1000.webp 388w,
+              assets/jake-fullbody-1600.webp 622w
+            "
+            sizes="(max-width:700px) 140px, (min-width:1600px) 218px, 194px"
+            alt="Jake the cucumber, Kippy Studios’ original character from The Fridge"
+            width="662"
+            height="1704"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+      </section>
+      <figure
+        class="ensemble"
+        data-ensemble-revision="blue-studio-v04-blue-floor-tight"
+      >
+        <div
+          class="ensemble-viewport"
+          tabindex="0"
+          role="region"
+          aria-label="Kippy character lineup, including John the toilet. Scroll horizontally on smaller screens to see the full cast."
+        >
+          <img
+            src="assets/ensemble-with-john-blue-v04-tight-2560.webp"
+            srcset="
+              assets/ensemble-with-john-blue-v04-tight-1280.webp 1280w,
+              assets/ensemble-with-john-blue-v04-tight-1920.webp 1920w,
+              assets/ensemble-with-john-blue-v04-tight-2560.webp 2560w,
+              assets/ensemble-with-john-blue-v04-tight-3840.webp 3840w
+            "
+            sizes="(max-width:700px) 897px, (min-width:1920px) 1920px, 100vw"
+            alt="John the toilet at the center of Kippy Studios’ full ensemble of bathroom and food characters"
+            width="3840"
+            height="1370"
+            loading="eager"
+            decoding="async"
+          />
+        </div>
+        <figcaption>Scroll to see the full cast</figcaption>
+      </figure>
+      <section id="work" class="section">
+        <div class="section-heading">
+          <h2>Our Work</h2>
+          <a class="text-link" href="projects.html">View all projects</a>
+        </div>
+        <div class="film-grid">
+          <article class="film-card">
+            <a
+              class="film-image"
+              href="https://www.instagram.com/cobypal/reel/DZ8rlPfOWQp/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Watch episode one: THE BATHROOM"
+              ><img
+                src="assets/film-0.webp"
+                alt="The Bathroom — Original Animated Series"
+                width="1280"
+                height="720"
+                loading="lazy"
+            /></a>
+            <div class="film-meta">
+              <span>01 / Original Animated Series</span>
+              <h3>THE BATHROOM</h3>
+              <a
+                href="https://www.instagram.com/cobypal/reel/DZ8rlPfOWQp/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Watch episode one</a
+              >
+            </div>
+          </article>
+          <article class="film-card">
+            <a
+              class="film-image"
+              href="https://www.youtube.com/watch?v=PSyKONIfqiM"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Watch on YouTube: THE FRIDGE"
+              ><img
+                src="assets/film-1.webp"
+                alt="The Fridge — Animated Short"
+                width="1280"
+                height="720"
+                loading="lazy"
+            /></a>
+            <div class="film-meta">
+              <span>02 / Animated Short</span>
+              <h3>THE FRIDGE</h3>
+              <a
+                href="https://www.youtube.com/watch?v=PSyKONIfqiM"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Watch on YouTube</a
+              >
+            </div>
+          </article>
+          <article class="film-card">
+            <a
+              class="film-image"
+              href="https://www.youtube.com/watch?v=SQJE7rkXqWk"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Watch on YouTube: RON ROACH"
+              ><img
+                src="assets/film-2.webp"
+                alt="Ron Roach — Animated Short"
+                width="1280"
+                height="720"
+                loading="lazy"
+            /></a>
+            <div class="film-meta">
+              <span>03 / Animated Short</span>
+              <h3>RON ROACH</h3>
+              <a
+                href="https://www.youtube.com/watch?v=SQJE7rkXqWk"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Watch on YouTube</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-top">
+        <a class="footer-brand gold-text" href="index.html">KIPPY STUDIOS</a
+        ><a class="contact-link" href="mailto:coby@kippystudios.com"
+          >Get in touch</a
+        >
+      </div>
+      <nav class="socials" aria-label="Find Kippy Studios">
+        <a
+          href="https://www.youtube.com/@CobyPal/featured"
+          target="_blank"
+          rel="noopener noreferrer"
+          >YouTube </a
+        ><a
+          href="https://www.instagram.com/cobypal/"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Instagram </a
+        ><a
+          href="https://www.tiktok.com/@cobypal"
+          target="_blank"
+          rel="noopener noreferrer"
+          >TikTok </a
+        ><a
+          href="https://x.com/kippystudios"
+          target="_blank"
+          rel="noopener noreferrer"
+          >X </a
+        ><a
+          href="https://www.threads.com/@kippystudios"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Threads </a
+        ><a
+          href="https://www.linkedin.com/company/kippystudios/?viewAsMember=true"
+          target="_blank"
+          rel="noopener noreferrer"
+          >LinkedIn </a
+        ><a
+          href="https://facebook.com/kippystudiosofficial"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Facebook
+        </a>
+      </nav>
+      <p class="copyright">© 2026 Kippy Studios. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

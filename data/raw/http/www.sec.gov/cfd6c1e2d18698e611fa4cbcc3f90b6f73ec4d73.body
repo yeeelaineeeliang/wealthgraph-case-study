@@ -1,0 +1,238 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002061447</cik>
+        <entityName>ValueQuest India G.I.F.T. Fund</entityName>
+        <issuerAddress>
+            <street1>UNIT NO,B-107,NILA SPACES,PLOT NO. T1&amp;T4</street1>
+            <street2>ROAD 1A, BLOCK 11, ZONE 1. SEZ-PA</street2>
+            <city>GIFT CITY,GANDHINAGAR, GUJARAT</city>
+            <stateOrCountry>K7</stateOrCountry>
+            <stateOrCountryDescription>INDIA</stateOrCountryDescription>
+            <zipCode>382050</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>91 9824462211</issuerPhoneNumber>
+        <jurisdictionOfInc>INDIA</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Other</entityType>
+        <entityTypeOtherDesc>Restricted Scheme (Non-Retail) classified as a Category III AIF under the IFSCA FM Regulations</entityTypeOtherDesc>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2024</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>-</firstName>
+                <lastName>ValueQuest Investment Advisors Private Limited, (IFSC Branch)</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Unit No.B-107,Nila Spaces,Plot No. T1&amp;T4</street1>
+                <street2>Road 1A, Block 11, Zone 1, SEZ-PA</street2>
+                <city>Gift City,Gandhinagar, Gujarat</city>
+                <stateOrCountry>K7</stateOrCountry>
+                <stateOrCountryDescription>INDIA</stateOrCountryDescription>
+                <zipCode>382050</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Investment Manager of Fund</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Ravindra</firstName>
+                <lastName>Dharamshi</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohinoor Square Business Park, B - 4101</street1>
+                <street2>41st Floor, NC Kelkar Marg, Shivaji Park</street2>
+                <city>Dadar West, Mumbai</city>
+                <stateOrCountry>K7</stateOrCountry>
+                <stateOrCountryDescription>INDIA</stateOrCountryDescription>
+                <zipCode>400028</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Director of Investment Manager</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Sameer</firstName>
+                <lastName>Shah</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohinoor Square Business Park, B - 4101</street1>
+                <street2>41st Floor, NC Kelkar Marg, Shivaji Park</street2>
+                <city>Dadar West, Mumbai</city>
+                <stateOrCountry>K7</stateOrCountry>
+                <stateOrCountryDescription>INDIA</stateOrCountryDescription>
+                <zipCode>400028</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Director of Investment Manager</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Aniket</firstName>
+                <lastName>Dharamshi</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Quest 1073, Rajabhau Desai Marg</street1>
+                <street2>Behind Beau Monde Towers</street2>
+                <city>Prabhadevi, Mumbai</city>
+                <stateOrCountry>K7</stateOrCountry>
+                <stateOrCountryDescription>INDIA</stateOrCountryDescription>
+                <zipCode>400025</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Executive Director of Investment Manager</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Darius</firstName>
+                <middleName>Dinshaw</middleName>
+                <lastName>Pandole</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohinoor Square Business Park, B - 4101</street1>
+                <street2>41st Floor, NC Kelkar Marg, Shivaji Park</street2>
+                <city>Dadar West, Mumbai</city>
+                <stateOrCountry>IN</stateOrCountry>
+                <stateOrCountryDescription>INDIANA</stateOrCountryDescription>
+                <zipCode>400028</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Independent Director of Investment Manager</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Chirag</firstName>
+                <lastName>Shah</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Kohinoor Square Business Park, B - 4101</street1>
+                <street2>41st Floor, NC Kelkar Marg, Shivaji Park</street2>
+                <city>Dadar West, Mumbai</city>
+                <stateOrCountry>IN</stateOrCountry>
+                <stateOrCountryDescription>INDIANA</stateOrCountryDescription>
+                <zipCode>400028</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Independent Director of Investment Manager</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Other Investment Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <aggregateNetAssetValueRange>Decline to Disclose</aggregateNetAssetValueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>3C.1</item>
+            <item>06b</item>
+            <item>3C</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0000897069-25-000785</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2025-02-17</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>150000</minimumInvestmentAccepted>
+        <salesCompensationList>
+            <recipient>
+                <recipientName>Kotak Mahindra, INC</recipientName>
+                <recipientCRDNumber>47251</recipientCRDNumber>
+                <associatedBDName>None</associatedBDName>
+                <associatedBDCRDNumber>None</associatedBDCRDNumber>
+                <recipientAddress>
+                    <street1>Penn 1, 1 Pennsylvania Plaza</street1>
+                    <street2>Suite 1720</street2>
+                    <city>New York</city>
+                    <stateOrCountry>NY</stateOrCountry>
+                    <stateOrCountryDescription>NEW YORK</stateOrCountryDescription>
+                    <zipCode>10119</zipCode>
+                </recipientAddress>
+                <statesOfSolicitationList>
+                    <value>All States</value>
+                </statesOfSolicitationList>
+            </recipient>
+        </salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>2770100</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse>A total of 13 AI investors are onboarded till 31 March 2026.</clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>13</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>2859</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse>Total Brokerage of USD 2,859.29 is paid to Kotak Mahindra, Inc till 31st March 2026.</clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>ValueQuest India G.I.F.T. Fund</issuerName>
+                <signatureName>/s/ SShivani Panwar Sharma</signatureName>
+                <nameOfSigner>SShivani Panwar Sharma</nameOfSigner>
+                <signatureTitle>Principal Officer</signatureTitle>
+                <signatureDate>2026-04-07</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

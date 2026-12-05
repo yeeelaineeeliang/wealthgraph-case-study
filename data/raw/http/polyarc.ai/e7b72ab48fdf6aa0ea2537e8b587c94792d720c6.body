@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>polyarc.ai — someone watching your back on prediction markets</title>
+<meta name="description" content="A free, honest decision-support tool for prediction-market bettors. Flags the traps, shows the honest math, and never pretends an edge or a 'safe bet' exists when it doesn't.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head><body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="/">polyarc<span>.ai</span></a>
+  <input type="checkbox" id="navtoggle" class="nav-toggle" hidden><label for="navtoggle" class="nav-burger" aria-label="Menu">☰</label>
+  <nav class="site"><a href="/screener">Screener</a><a href="#try">Try it</a><a href="https://chromewebstore.google.com/detail/mjdlgnagempjhagfepclnedaibllnini" target="_blank" rel="noopener">Extension</a><a href="/learn">Learn</a><a href="/receipts">Receipts</a><a href="/premium">Premium</a></nav>
+</div></header>
+
+<main><div class="wrap">
+  <div class="hero">
+    <div class="hero-copy">
+      <h1>Someone watching your back.</h1>
+      <p class="lede">A free, honest check before you bet — one glanceable grade on any Polymarket
+      market, right on the page. It flags the traps, shows the honest math, and tells you plainly when
+      there's no edge.</p>
+      <div class="cta"><a class="btn" href="#try">Check a market — no install →</a>
+        <a class="btn ghost" href="https://chromewebstore.google.com/detail/mjdlgnagempjhagfepclnedaibllnini" target="_blank" rel="noopener">Add to Chrome</a>
+        <a class="btn ghost" href="/learn">Learn the traps</a>
+      </div>
+      <p><span class="tag">facts, not advice</span><span class="tag">no tips</span><span class="tag">no "safe bet" promises</span><span class="tag">free &amp; open source</span></p>
+    </div>
+    <div class="hero-art">
+      <div class="carousel" id="car">
+        <div class="carousel-stage">
+          <div class="mock active">
+            <div class="mock-head"><span class="status st-go">GO</span>
+              <div><div class="mock-brand">polyarc.ai</div>
+              <div class="mock-headline">Clean, fairly priced — no edge. Bet your own thesis.</div></div></div>
+            <div class="mock-slug">will-argentina-win-the-2026-fifa-world-cup</div>
+            <div class="mock-factor">✓ no manipulation or resolution flags detected</div>
+            <div class="mock-factor">🛡 cap your stake ~$290 (≈2% of liquidity, so you can exit)</div>
+            <div class="mock-factor">📊 similar markets resolved YES 1% (CI 0–3%, n=107) — fairly priced</div>
+            <div class="mock-foot">Facts, not advice · not a safety guarantee · Polymarket only</div>
+          </div>
+          <div class="mock">
+            <div class="mock-head"><span class="status st-stop">STOP</span>
+              <div><div class="mock-brand">polyarc.ai</div>
+              <div class="mock-headline">Trap risk — a cheap price here is a red flag, not a deal.</div></div></div>
+            <div class="mock-slug">suspiciously-cheap-longshot-market</div>
+            <div class="mock-factor">🚩 wash-trading pattern — reported volume may be inflated</div>
+            <div class="mock-factor">🚩 ambiguous resolution (clarity 2/10)</div>
+            <div class="mock-factor">⚠️ thin liquidity — you may not be able to exit at this price</div>
+            <div class="mock-foot">Facts, not advice · we never call anyone a scammer · Polymarket only</div>
+          </div>
+        </div>
+        <div class="dots">
+          <button class="dot on" data-lab="a clean market" aria-label="clean example"></button>
+          <button class="dot" data-lab="a flagged trap" aria-label="flagged example"></button>
+          <span class="clab" id="car-lab">a clean market</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="try">Try it — paste any Polymarket link</h2>
+  <p>Every one of ~24,000 active markets gets an honest card, refreshed every 6 hours: the grade,
+  the risk flags, the real base rate with a confidence interval, and what $100 nets after fees and
+  spread. No tips, no scores we can't back.</p>
+  <form id="try-form" class="cta" style="gap:8px;flex-wrap:wrap">
+    <input id="try-input" type="text" placeholder="https://polymarket.com/event/…  (or a market slug)"
+      style="flex:1;min-width:260px;padding:10px 12px;border:1px solid #2a3340;border-radius:8px;background:#0d1219;color:#dbe4ee">
+    <button class="btn" type="submit">Check it</button>
+  </form>
+  <p id="try-status" class="muted" aria-live="polite"></p>
+  <div id="try-out" style="max-width:680px"></div>
+
+  <div class="prefix-tip">
+    <b>Or skip this box entirely.</b> Put <code>polyarc.ai/</code> in front of any Polymarket
+    URL and you land straight on its card — nothing to install, works in any browser, and the
+    link is shareable as-is.
+    <div class="prefix-example"><span class="prefix-hl">polyarc.ai/</span>https://polymarket.com/event/…</div>
+  </div>
+
+  <h2>What the status means</h2>
+  <p>One word — <strong>GO</strong>, <strong>BE CAREFUL</strong>, or <strong>STOP</strong> — with the
+  reasons in plain English. The resting default is <strong>GO</strong>: we make you <em>earn</em> the
+  belief that something's dangerous, and never manufacture a green light or a scare. GO means "no traps
+  detected — your own call", never "good bet".</p>
+  <ul class="gradekey">
+    <li><span class="gk-badge st-stop" style="font-size:11px;background:var(--bad)">STOP</span><div class="gk-body"><b>Trap risk</b>The market <em>itself</em> may be unfair — manipulated volume, an ambiguous resolution, or a book you can't exit. A cheap price here is a red flag, not a deal.</div></li>
+    <li><span class="gk-badge st-care" style="font-size:9px;background:var(--warn)">BE CAREFUL</span><div class="gk-body"><b>Caution</b>Elevated risk in how the market is set up.</div></li>
+    <li><span class="gk-badge st-go" style="font-size:13px;background:var(--acc)">GO</span><div class="gk-body"><b>Clean</b>No traps detected, fairly priced — the honest, common case. Bet your own thesis, not ours. <span class="muted">(Not a promise you'll win, and never "safe to bet.")</span></div></li>
+    <li><span class="gk-badge st-na" style="font-size:9px;background:#36414f;color:#aab6c4">NO DATA</span><div class="gk-body"><b>Not graded</b>We don't have enough data, so we say so instead of guessing.</div></li>
+  </ul>
+  <h2>Why trust it — and why the score is ours</h2>
+  <p>The facts on every card are public and checkable: holder counts, the spread, the liquidity, and the
+  <a href="/learn/base-rate">base rate</a> of how similar markets actually resolved. <strong>You see the
+  factors; the formula that weighs them is proprietary.</strong> That's the same deal as a credit score —
+  and it's the right one here:</p>
+  <ul>
+    <li><strong>Built on real outcomes, not vibes.</strong> The weighting is calibrated against tens of
+    thousands of markets with authoritative (official-winner) outcomes, with honest <a href="/learn/confidence-interval">confidence intervals</a> and fee-adjusted <a href="/learn/expected-value">expected value</a> — and it's only kept if it survives that test out-of-sample. <a href="/learn/the-grade">How the status works →</a></li>
+    <li><strong>Independent.</strong> We take no cut from any venue and we never tell you what to bet.
+    Our incentive is your trust, not your volume.</li>
+    <li><strong>Honest about limits.</strong> "Clean" means <em>no flags detected</em> — never a
+    guarantee. We'd rather say "we don't know" than pretend.</li>
+  </ul>
+
+  <h2>Learn the games being played on you</h2>
+  <p>The market is full of tactics designed to separate retail from their money. We explain them in
+  plain language so you can spot them yourself:</p>
+  <ul class="card-list">
+    <li><a href="/learn/wash-trading">Wash trading →</a><span class="d">Fake volume that makes a market look hot and liquid when it isn't.</span></li>
+    <li><a href="/learn/resolution-risk">Resolution risk →</a><span class="d">Winning the bet but losing the money on a vague or disputable rule.</span></li>
+    <li><a href="/learn/rug-pulls">Rug pulls (crypto) →</a><span class="d">The classic exit-scam playbook — and how the warning signs look.</span></li>
+    <li><a href="/learn">The full library →</a><span class="d">Every term and trap, explained.</span></li>
+  </ul>
+
+  <h2>The receipts</h2>
+  <p>Here's the part nobody else will show you: we <strong>walk-forward tested</strong> our own
+  ability to call mispricings — trained on earlier resolutions, scored on later ones, after fees and
+  spread. <strong>Zero windows passed.</strong> That's why our cards never shout "EDGE": when a price
+  looks unusual we say so, and we also tell you that gaps like it have <em>not</em> been reliably
+  profitable. The full artifact — every bucket, every realized number — is public.
+  <a href="/receipts">See the receipts →</a></p>
+
+  <h2>Premium — the verdict on edge strategies</h2>
+  <p>Everyone sells you strategies; we sell you the <strong>truth about them</strong>. The paid tier is
+  a research library that tests the strategies people tout against real outcomes — and labels each one
+  <strong>validated</strong>, <strong>killed</strong>, or <strong>inconclusive</strong>, with the
+  retros, live shadows, and confidence intervals behind every verdict. Most "edges" die after fees;
+  few will show you which, and we're built to. <strong>Research, not tips.</strong>
+  <a href="/premium">See what's inside →</a></p>
+
+  <h2 id="wl">The extension — if you want it always on</h2>
+  <p>Optional. The paste trick above needs nothing installed; the extension just saves you the
+  paste by drawing the same card on the Polymarket page automatically.
+  <a href="https://chromewebstore.google.com/detail/mjdlgnagempjhagfepclnedaibllnini" target="_blank" rel="noopener">Add to Chrome — free</a>.</p>
+  <p class="muted">Two things you'll see on install, so they're not a surprise:
+  Chrome shows <em>"not trusted by Enhanced Safe Browsing"</em> on extensions from publishers
+  without a long track record — it clears with account age and isn't something we can expedite.
+  And the one permission it asks for is <strong>polymarket.com only</strong>, because drawing the
+  card on that page is literally what it does. No other sites, no tracking.</p>
+
+  <div class="disc">polyarc.ai is an information tool, not financial, investment, or betting advice. Prediction-market
+  participation is regulated and may be restricted or prohibited where you live — it's on you to check.
+  Bet only what you can afford to lose; if it stops being fun, step away
+  (US: <a href="https://www.1800gamblerhelp.org/" rel="noopener">1-800-GAMBLER</a>). See <a href="/terms">Terms</a>.</div>
+</div></main>
+
+<footer class="site"><div class="wrap">
+  <span>© HCI Labs LLC</span><a href="/learn">Learn</a><a href="/premium">Premium</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a>
+  <span class="muted">Facts, not advice. Never a "safe bet."</span>
+  <span class="muted">Independent — not affiliated with or endorsed by Polymarket or Kalshi.</span>
+</div></footer>
+<script>
+(function () {
+  var car = document.getElementById("car"); if (!car) return;
+  var slides = [].slice.call(car.querySelectorAll(".mock"));
+  var dots = [].slice.call(car.querySelectorAll(".dot"));
+  var lab = document.getElementById("car-lab");
+  var i = 0, t;
+  function go(n) {
+    slides[i].classList.remove("active"); if (dots[i]) dots[i].classList.remove("on");
+    i = (n + slides.length) % slides.length;
+    slides[i].classList.add("active");
+    if (dots[i]) { dots[i].classList.add("on"); if (lab) lab.textContent = dots[i].getAttribute("data-lab"); }
+  }
+  function start() { t = setInterval(function () { go(i + 1); }, 3800); }
+  function stop() { clearInterval(t); }
+  dots.forEach(function (d, n) { d.addEventListener("click", function () { stop(); go(n); start(); }); });
+  car.addEventListener("mouseenter", stop); car.addEventListener("mouseleave", start);
+  if (!window.matchMedia || !matchMedia("(prefers-reduced-motion: reduce)").matches) start();
+})();
+</script>
+<script src="/card.js"></script>
+<!-- The pre-launch waitlist form + its handler were removed 2026-08-04:
+     the extension shipped 2026-07-20, so "one email when it ships" was
+     stale copy. The /waitlist worker route stays (harmless, still tested)
+     in case a future pre-release wants it. -->
+</body></html>

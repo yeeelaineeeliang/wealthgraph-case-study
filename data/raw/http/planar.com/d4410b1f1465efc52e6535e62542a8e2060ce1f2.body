@@ -1,0 +1,16 @@
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Sitemap: https://www.planar.com/sitemap.xml
+Disallow: /umbraco
+Disallow: /search
+
+# Block selected AI training crawlers
+User-agent: Bytespider
+Disallow: /
+
+# Block high-volume low-value SEO/research crawlers
+User-agent: YandexBot
+Disallow: /
+
+User-agent: SeznamBot
+Disallow: /

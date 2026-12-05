@@ -1,0 +1,192 @@
+{
+  "classifier": {
+    "classify_py_blob": "d500a20ed37e6124cd1f93a3001123c6e5a69419",
+    "classifier_v1_blob": null,
+    "is_frozen_v1": null,
+    "tag_commit": null
+  },
+  "headline_note": "freeze not verifiable in this repo (tag classifier-v1 absent: history squashed for submission); verified in the development history, see DECISIONS.md D13 and A5",
+  "all_labels": {
+    "n": 50,
+    "accuracy": 0.78,
+    "per_class": {
+      "operating": {
+        "support_true": 8,
+        "predicted": 9,
+        "tp": 8,
+        "precision": 0.889,
+        "precision_ci95": [
+          0.565,
+          0.98
+        ],
+        "recall": 1.0,
+        "recall_ci95": [
+          0.676,
+          1.0
+        ]
+      },
+      "fund": {
+        "support_true": 29,
+        "predicted": 30,
+        "tp": 25,
+        "precision": 0.833,
+        "precision_ci95": [
+          0.664,
+          0.927
+        ],
+        "recall": 0.862,
+        "recall_ci95": [
+          0.694,
+          0.945
+        ]
+      },
+      "spv": {
+        "support_true": 10,
+        "predicted": 10,
+        "tp": 5,
+        "precision": 0.5,
+        "precision_ci95": [
+          0.237,
+          0.763
+        ],
+        "recall": 0.5,
+        "recall_ci95": [
+          0.237,
+          0.763
+        ]
+      },
+      "shell_holding": {
+        "support_true": 3,
+        "predicted": 1,
+        "tp": 1,
+        "precision": 1.0,
+        "precision_ci95": [
+          0.207,
+          1.0
+        ],
+        "recall": 0.333,
+        "recall_ci95": [
+          0.061,
+          0.792
+        ]
+      }
+    },
+    "confusion": {
+      "operating": {
+        "operating": 8,
+        "fund": 0,
+        "spv": 0,
+        "shell_holding": 1
+      },
+      "fund": {
+        "operating": 0,
+        "fund": 25,
+        "spv": 5,
+        "shell_holding": 0
+      },
+      "spv": {
+        "operating": 0,
+        "fund": 4,
+        "spv": 5,
+        "shell_holding": 1
+      },
+      "shell_holding": {
+        "operating": 0,
+        "fund": 0,
+        "spv": 0,
+        "shell_holding": 1
+      }
+    }
+  },
+  "clear_labels_only": {
+    "n": 36,
+    "accuracy": 0.917,
+    "per_class": {
+      "operating": {
+        "support_true": 6,
+        "predicted": 6,
+        "tp": 6,
+        "precision": 1.0,
+        "precision_ci95": [
+          0.61,
+          1.0
+        ],
+        "recall": 1.0,
+        "recall_ci95": [
+          0.61,
+          1.0
+        ]
+      },
+      "fund": {
+        "support_true": 25,
+        "predicted": 26,
+        "tp": 24,
+        "precision": 0.923,
+        "precision_ci95": [
+          0.759,
+          0.979
+        ],
+        "recall": 0.96,
+        "recall_ci95": [
+          0.805,
+          0.993
+        ]
+      },
+      "spv": {
+        "support_true": 5,
+        "predicted": 4,
+        "tp": 3,
+        "precision": 0.75,
+        "precision_ci95": [
+          0.301,
+          0.954
+        ],
+        "recall": 0.6,
+        "recall_ci95": [
+          0.231,
+          0.882
+        ]
+      },
+      "shell_holding": {
+        "support_true": 0,
+        "predicted": 0,
+        "tp": 0,
+        "precision": "undefined (0 predicted)",
+        "precision_ci95": null,
+        "recall": "undefined (0 true)",
+        "recall_ci95": null
+      }
+    },
+    "confusion": {
+      "operating": {
+        "operating": 6,
+        "fund": 0,
+        "spv": 0,
+        "shell_holding": 0
+      },
+      "fund": {
+        "operating": 0,
+        "fund": 24,
+        "spv": 2,
+        "shell_holding": 0
+      },
+      "spv": {
+        "operating": 0,
+        "fund": 1,
+        "spv": 3,
+        "shell_holding": 0
+      },
+      "shell_holding": {
+        "operating": 0,
+        "fund": 0,
+        "spv": 0,
+        "shell_holding": 0
+      }
+    }
+  },
+  "n_ambiguous_labels": 14,
+  "by_prediction_confidence": {
+    "high": 0.818,
+    "low": 0.5
+  }
+}

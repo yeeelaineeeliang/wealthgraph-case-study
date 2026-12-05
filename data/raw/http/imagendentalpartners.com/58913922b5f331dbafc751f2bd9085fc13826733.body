@@ -1,0 +1,30 @@
+# For domain: https://www.imagendentalpartners.com/			
+# All robots will spider the domain			
+# Allowing LLMs to crawl everything			
+User-agent: GPTBot			
+Allow: /			
+User-agent: ClaudeBot			
+Allow: /			
+User-agent: Claude-User			
+Allow: /			
+User-agent: Claude-SearchBot			
+Allow: /			
+User-agent: PerplexityBot			
+Allow: /			
+User-agent: Google-Gemini			
+Allow: /			
+# Default rules for all other crawlers			
+User-agent: *			
+Crawl-delay: 10			
+Disallow: /wp-admin/			
+Disallow: /wp-includes/			
+Disallow: /wp-content/plugins/			
+Disallow: /wp-login.php			
+Disallow: /search			
+Disallow: /?s=*			
+Disallow: /xmlrpc.php			
+Disallow: /feed/			
+Disallow: /wp-json/			
+Disallow: /embed/			
+Allow: /wp-admin/admin-ajax.php			
+Sitemap: https://www.imagendentalpartners.com/sitemap_index.xml

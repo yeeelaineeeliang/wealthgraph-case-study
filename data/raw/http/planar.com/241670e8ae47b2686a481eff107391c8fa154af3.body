@@ -1,0 +1,2462 @@
+
+
+<!DOCTYPE html>
+<html class="no-js" lang="">
+<head>
+    <title>
+Planar - Global Display Innovation | Planar    </title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@planarsystems" />
+<meta name="twitter:creator" content="@planarsystems" />
+    <meta name="twitter:description" content="Discover Planar&#x2019;s award-winning display solutions designed to enhance your visual experience. Explore our innovative technology for stunning clarity and precision in every application." />
+<meta property="og:title" content="Planar - Global Display Innovation" />
+<meta property="og:description" content="Discover Planar&#x2019;s award-winning display solutions designed to enhance your visual experience. Explore our innovative technology for stunning clarity and precision in every application." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="/" />
+<meta property="og:site_name" content="Planar" />
+
+    <meta property="og:image" content="https://www.planar.com/media/5jvgl0cw/hq-building-with-logo-no-arc.png" />
+    <meta name="thumbnail" content="https://www.planar.com/media/5jvgl0cw/hq-building-with-logo-no-arc.png" />
+
+
+    <meta name="description" content="Discover Planar&#x2019;s award-winning display solutions designed to enhance your visual experience. Explore our innovative technology for stunning clarity and precision in every application." />
+
+
+
+<link rel="canonical" href="https://www.planar.com/" />
+    <link rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css">
+    <link rel="shortcut icon" href="/images/favicons/favicon.ico?v=2019-10-25" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+
+
+    <style>
+        
+.mmenu{display:none}sup{position:relative;font-size:75%;line-height:0;vertical-align:baseline;top:-.5em}h1,h2,h3{font-family:inherit;line-height:1.1;color:inherit;margin-bottom:10px}.product-data_heading{width:100%}.accordion-button{background-color:#9f070c;padding:1px 18px}.accordion-button:not(.collapsed){background-color:#9f070c!important}.col-sm-4,.col-sm-8{position:relative;min-height:1px;padding-right:15px;padding-left:15px}@media (min-width:768px){.col-sm-4,.col-sm-8{float:left}.col-sm-8{width:66.66666667%}.col-sm-4{width:33.33333333%}}.nav>li,.nav>li>a{position:relative;display:block}.nav>li>a{padding:10px 15px}.nav-tabs{border-bottom:1px solid #ddd}.nav-tabs>li{float:left;margin-bottom:-1px}.nav-tabs>li>a{margin-right:2px;line-height:1.42857143;border:1px solid transparent;border-radius:4px 4px 0 0}.tab-content>.tab-pane{display:none}.tab-content>.active{display:block}body,div,fieldset,form,h1,h2,h3,li,p,ul{margin:0;padding:0;border:0}input,select{font-size:100%}@media only screen and (min-width:768px){h1{clear:none}[role=banner]{padding:0 5px}footer[role=contentinfo]{font-size:90%}}a,body,div,fieldset,footer,form,h1,h2,h3,header,i,img,label,li,nav,p,section,span,sup,ul{margin:0;padding:0;border:0;font-size:100%;font:inherit;vertical-align:baseline}body{font-family:sans-serif}h1,h2,h3{margin:0}#pl-mobileMenu.mm-menu .mm-panels .mm-panel.mm-hasnavbar ul.mm-submenu.mm-listview.level2>li>a,#pl-mobileMenu.mm-menu .mm-panels .mm-panel.mm-hasnavbar ul.mm-submenu.mm-listview.level3>li>a{text-transform:none}.row.flex-row{display:flex;flex-wrap:wrap}.home-marquee-content-area{box-shadow:-1px 4px 11px 0 rgba(0,0,0,.2)}#home-sequence{position:relative;width:100%;max-width:100%;max-height:1080px;overflow:hidden;margin:0 auto;padding:0}#home-sequence .seq-canvas{position:absolute;height:100%;width:100%;white-space:nowrap}#home-sequence .seq-canvas>*{position:absolute;width:100%;height:100%;white-space:normal}#home-sequence .seq-canvas .seq-item.seq-in .lp-home-hero-content-container,#home-sequence .seq-canvas .seq-item.seq-in .seq-item-image{opacity:1}#home-sequence .seq-canvas .seq-item.seq-out .lp-home-hero-content-container,#home-sequence .seq-canvas .seq-item.seq-out .seq-item-image{opacity:0}#home-sequence .seq-canvas .seq-item img.seq-item-image{opacity:0;width:100%}@media (max-width:991px){#home-sequence .seq-canvas .seq-item img.seq-item-image.show-desktop{display:none}}#home-sequence .seq-canvas .seq-item img.seq-item-image.show-tablet{display:none}@media (min-width:768px) and (max-width:991px){#home-sequence .seq-canvas .seq-item img.seq-item-image.show-tablet{display:block}}#home-sequence .seq-canvas .seq-item img.seq-item-image.show-mobile{display:none}@media (max-width:767px){#home-sequence .seq-canvas .seq-item img.seq-item-image.show-mobile{display:block}}#home-sequence .seq-canvas .seq-item .lp-home-hero-content-container{position:relative;top:50%;transform:translateY(-50%);opacity:0;position:absolute;margin:auto;max-width:1170px;left:0;right:0;z-index:2}#home-sequence fieldset.nav.container{position:absolute;left:0;right:0;height:59px;width:100%;border:none;margin:0 auto;padding:0;z-index:8}#home-sequence fieldset.nav.container .seq-next,#home-sequence fieldset.nav.container .seq-prev{padding:0;opacity:.9;background-repeat:no-repeat;background-color:transparent;border:0;width:44px;height:59px;position:absolute}#home-sequence fieldset.nav.container .seq-next:hover,#home-sequence fieldset.nav.container .seq-prev:hover{opacity:1}#home-sequence fieldset.nav.container .seq-next:focus,#home-sequence fieldset.nav.container .seq-prev:focus{border:0}#home-sequence fieldset.nav.container .seq-next{right:20px}#home-sequence fieldset.nav.container .seq-prev{left:20px}#home-sequence{margin-top:88px}#home-sequence fieldset.nav.container{position:relative;top:50%;transform:translateY(-50%)}@media (max-width:767px){#home-sequence fieldset.nav.container{top:34%;transform:translateY(-34%)}}@media (max-width:600px){#home-sequence fieldset.nav.container{top:27%;transform:translateY(-27%)}}#home-sequence .seq-canvas .seq-item img.seq-item-image{height:auto}#home-sequence .seq-canvas .seq-item .lp-home-hero-content{padding:20px 40px;background:rgba(0,0,0,.7);color:#fff;max-width:66.666666667%;display:inline-block}#home-sequence .seq-canvas .seq-item .lp-home-hero-content h1{font-size:3.5em;margin-bottom:15px}@media (max-width:991px){#home-sequence .seq-canvas .seq-item .lp-home-hero-content h1{font-size:calc(37.86667px + .66667vw)}}@media (max-width:767px){#home-sequence .seq-canvas .seq-item .lp-home-hero-content br{display:none}}#home-sequence .seq-canvas .seq-item .lp-home-hero-content p{font-size:1.2em;margin-bottom:30px}#home-sequence .seq-canvas .seq-item .lp-home-hero-content .lp-callout{font-size:1.2em;margin-right:15px}@media (max-width:767px){#home-sequence .seq-canvas .seq-item .lp-home-hero-content{width:100%;padding:10px 30px;max-width:100%;display:block;overflow:hidden}#home-sequence .seq-canvas .seq-item .lp-home-hero-content h1{font-size:2.5em;margin-bottom:10px;overflow:hidden}#home-sequence .seq-canvas .seq-item .lp-home-hero-content p{font-size:1em;margin-bottom:10px}#home-sequence .seq-canvas .seq-item .lp-home-hero-content .lp-callout{padding:2px 13px;font-size:.8em}}@media (max-width:480px){#home-sequence .seq-canvas .seq-item .lp-home-hero-content{width:100%;padding:5px 30px;font-size:.8em}}#home-sequence .seq-canvas .seq-item .lp-home-hero-content-container.container.Right{text-align:right}@media (max-width:767px){#home-sequence .seq-canvas .seq-item .lp-home-hero-content-container.container{text-align:left!important;position:relative;transform:none;top:unset;margin:0 auto;padding-right:0;padding-left:0}}.home-marquee-area{position:relative;z-index:5}.home-marquee-content-area{position:relative;width:100%;z-index:4}.home-marquee-content-area .home-marquee-description{position:relative}.home-marquee-content-area .home-marquee-description .marquee-description-text-container{padding-right:0}@media (max-width:767px){.home-marquee-content-area .home-marquee-description .marquee-description-text-container{padding-left:0}}@media (max-width:767px){.home-marquee-content-area .home-marquee-description .flex-row{flex-direction:column}}.home-marquee-content-area .home-marquee-description .marquee-description-text{background-color:#f2f4f7;padding:30px 20px 0;height:100%}.home-marquee-content-area .home-marquee-description .marquee-description-text>h2{border-left:5px solid #c10505;padding-left:30px;margin-left:-30px}@media (max-width:767px){.home-marquee-content-area .home-marquee-description .marquee-description-text>h2{margin-left:0}}@media (max-width:991px){.home-marquee-content-area .home-marquee-description .marquee-description-text{padding:15px}}@media (max-width:767px){.home-marquee-content-area .home-marquee-description .marquee-description-text{padding:15px 40px 40px 30px}}.home-marquee-content-area .home-marquee-description .marquee-description-text a.lp-small-callout{color:#000}.home-marquee-content-area .home-marquee-description .home-marquee-description-color{background-color:#f2f4f7;position:absolute;left:0;top:0;z-index:1;width:50%;height:100%}.home-marquee-content-area .home-marquee-description .home-marquee-news-color{background-color:#3f4346;height:100%;position:absolute;top:0;right:0;z-index:1;width:50%}.home-marquee-content-area .home-marquee-description .home-marquee-news-color .home-marquee-news-dots{opacity:.5;height:100%;position:absolute;top:0;right:0;width:50%}@media (max-width:991px){.home-marquee-content-area .home-marquee-description .home-marquee-news-color .home-marquee-news-dots{display:none}}.home-marquee-content-area .home-marquee-description .container{position:relative;z-index:2}.home-marquee-content-area .home-marquee-description .home-news-container{margin-top:0;padding-left:0;padding-right:0}@media (max-width:991px){.home-marquee-content-area .home-marquee-description .home-news-container{margin-top:0}}@media (max-width:991px){.home-marquee-content-area .home-marquee-description .marquee-news-and-events{background-color:#3f4346}}@media (max-width:991px){.home-marquee-content-area{position:relative;height:auto}}@media (max-width:767px){.home-marquee-content-area{box-shadow:none}}#home-news-tabs .nav-tabs{border-bottom:0}#home-news-tabs .nav-tabs>li>a{color:#000;height:42px;padding:8px 40px;font-size:.8em;text-transform:uppercase;background-color:#fff;border:0;border-top:4px solid #fff;border-radius:0;margin:0;position:relative;text-align:center}#home-news-tabs .nav-tabs>li>a span.nav-tab-label{text-transform:uppercase}#home-news-tabs .nav-tabs>li.active>a,#home-news-tabs .nav-tabs>li:hover>a{background-color:transparent;color:#fff;border-top:none}#home-news-tabs .nav-tabs>li:last-child>a{border-right:0}#home-news-tabs .tab-content .tab-pane{background-color:transparent;padding:0}#home-news-tabs .tab-content .tab-pane .tab-item{padding:15px 0 10px;color:#fff;border-bottom:1px solid #5d5959}#home-news-tabs .tab-content .tab-pane .tab-item .tab-item-left{float:left;width:28%;padding-right:2%;padding-left:2%}@media (min-width:768px) and (max-width:991px){#home-news-tabs .tab-content .tab-pane .tab-item .tab-item-left{width:38%}}@media (max-width:767px){#home-news-tabs .tab-content .tab-pane .tab-item .tab-item-left{width:20%}#home-news-tabs .tab-content .tab-pane .tab-item .tab-item-left .datenum{margin:0 auto 8px;width:70px}#home-news-tabs .tab-content .tab-pane .tab-item .tab-item-left .datemonth{margin:0 auto;width:70px}}@media (max-width:600px){#home-news-tabs .tab-content .tab-pane .tab-item .tab-item-left{width:28%}}#home-news-tabs .tab-content .tab-pane .tab-item .tab-item-right{float:right;width:70%}#home-news-tabs .tab-content .tab-pane .tab-item .tab-item-right h3{margin-bottom:15px;font-size:1.2em;color:#fff;line-height:1.1em}#home-news-tabs .tab-content .tab-pane .tab-item .tab-item-right h3 a{color:#fff}@media (max-width:480px){#home-news-tabs .tab-content .tab-pane .tab-item .tab-item-right h3{padding-right:10px}}@media (min-width:768px) and (max-width:991px){#home-news-tabs .tab-content .tab-pane .tab-item .tab-item-right{width:60%}}@media (max-width:767px){#home-news-tabs .tab-content .tab-pane .tab-item .tab-item-right{width:80%}}@media (max-width:600px){#home-news-tabs .tab-content .tab-pane .tab-item .tab-item-right{width:70%}}#home-news-tabs .tab-content .tab-pane .tab-item span.datenum{display:block;font-size:1.2em;white-space:nowrap;text-align:center;padding-bottom:10px;margin-bottom:8px}#home-news-tabs .tab-content .tab-pane .tab-item span.datenum sup{font-size:.7em}#home-news-tabs .tab-content .tab-pane .tab-item span.datemonth{display:block;font-size:1em;text-align:center;text-transform:uppercase}#home-news-tabs .tab-content .tab-pane#news h3{margin-bottom:0}#home-news-tabs .tab-content a.news-all{margin-left:40px;padding:10px 0;color:#fff}.mm-menu,.mm-panels,.mm-panels>.mm-panel{margin:0;left:0;right:0;top:0;z-index:0;box-sizing:border-box}.mm-btn,.mm-menu{box-sizing:border-box}.mm-listview a,.mm-listview a:hover,.mm-navbar a,.mm-navbar a:hover{text-decoration:none}.mm-listview .mm-next:before,.mm-listview>li:not(.mm-divider):after,.mm-next:after,.mm-prev:before{content:"";bottom:0}.mm-hidden{display:none!important}.mm-menu,.mm-panels>.mm-panel:not(.mm-hidden){display:block}.mm-menu{padding:0;position:absolute;bottom:0}.mm-panels,.mm-panels>.mm-panel{background:inherit;border-color:inherit;position:absolute;bottom:0}.mm-btn{z-index:1}.mm-panels{overflow:hidden}.mm-panel{transform:translate(100%);transform:translate3d(100%,0,0)}.mm-panel.mm-opened{transform:translate(0);transform:translateZ(0)}.mm-panels>.mm-panel{overflow:scroll;overflow-x:hidden;overflow-y:auto;padding:0 20px}.mm-listview>li>a,.mm-navbar .mm-title{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.mm-panels>.mm-panel.mm-hasnavbar{padding-top:40px}.mm-panels>.mm-panel:after,.mm-panels>.mm-panel:before{content:"";display:block;height:20px}.mm-btn{width:40px;height:40px;position:absolute;top:0}.mm-next:after,.mm-prev:before{border-top:2px solid transparent;border-left:2px solid transparent;display:block;width:8px;height:8px;margin:auto;position:absolute;top:0}.mm-prev:before{transform:rotate(-45deg);left:23px;right:auto}.mm-next:after{transform:rotate(135deg);right:23px;left:auto}.mm-navbar{border-bottom:1px solid;border-color:inherit;text-align:center;line-height:20px;height:40px;padding:0 40px;margin:0;position:absolute;top:0;left:0;right:0}.mm-navbar>*{display:block;padding:10px 0}.mm-navbar .mm-btn:first-child{left:0}.mm-panel .mm-navbar{display:none}.mm-panel.mm-hasnavbar .mm-navbar{display:block}.mm-listview,.mm-listview>li{list-style:none;display:block;padding:0;margin:0}.mm-listview{font:inherit;font-size:14px;line-height:20px}.mm-listview>li{position:relative}.mm-listview>li,.mm-listview>li .mm-next,.mm-listview>li .mm-next:before,.mm-listview>li:after{border-color:inherit}.mm-listview>li>a{color:inherit;display:block;padding:10px 10px 10px 20px;margin:0}.mm-listview>li:not(.mm-divider):after{border-bottom-width:1px;border-bottom-style:solid;display:block;position:absolute;right:0;left:20px}.mm-listview .mm-next{background:rgba(3,2,1,0);width:50px;padding:0;position:absolute;right:0;top:0;bottom:0;z-index:2}.mm-listview .mm-next:before{border-left-width:1px;border-left-style:solid;display:block;position:absolute;top:0;left:0}.mm-listview .mm-next+a{margin-right:50px}.mm-panels>.mm-panel>.mm-listview{margin:20px -20px}.mm-panels>.mm-panel>.mm-listview:first-child,.mm-panels>.mm-panel>.mm-navbar+.mm-listview{margin-top:-20px}.mm-menu{background:#f3f3f3;border-color:rgba(0,0,0,.1);color:rgba(0,0,0,.75)}.mm-menu .mm-navbar>*,.mm-menu .mm-navbar a{color:rgba(0,0,0,.3)}.mm-menu .mm-btn:after,.mm-menu .mm-btn:before{border-color:rgba(0,0,0,.3)}.mm-menu .mm-listview{border-color:rgba(0,0,0,.1)}.mm-menu .mm-listview>li .mm-next:after{border-color:rgba(0,0,0,.3)}.mm-menu .mm-listview>li a:not(.mm-next){tap-highlight-color:hsla(0,0%,100%,.5)}.mm-page{box-sizing:border-box;position:relative}.mm-slideout{z-index:1}#mm-blocker{background:rgba(3,2,1,0);display:none;width:100%;height:100%;position:fixed;top:0;left:0;z-index:2}.mm-menu.mm-offcanvas{z-index:0;display:none;position:fixed;width:80%;min-width:140px;max-width:440px}.mm-menu>.mm-navbar{background:inherit;padding:0;z-index:3;transform:translate(0);transform:translateZ(0)}.mm-navbar-top-1{top:0}.mm-hasnavbar-top-1 .mm-panels{top:40px}.mm-menu.mm-border-full .mm-listview>li:after{left:0!important}.mm-menu.mm-offcanvas.mm-front{transform:translate(-100%);transform:translate3d(-100%,0,0)}.mm-menu.mm-offcanvas.mm-top{transform:translateY(-100%);transform:translate3d(0,-100%,0);width:100%;min-width:100%;max-width:100%;height:80%;min-height:140px;max-height:880px}.hamburger{padding:15px;display:inline-block;cursor:pointer;font:inherit;color:inherit;text-transform:none;background-color:transparent;border:0;margin:0;overflow:visible}.hamburger:hover{opacity:.7}.hamburger-box{width:40px;height:24px;display:inline-block;position:relative}.hamburger-inner{display:block;top:50%;margin-top:-2px}.hamburger-inner,.hamburger-inner:after,.hamburger-inner:before{width:40px;height:4px;background-color:#000;border-radius:4px;position:absolute;transition-timing-function:ease}.hamburger-inner:after,.hamburger-inner:before{content:"";display:block}.hamburger-inner:before{top:-10px}.hamburger-inner:after{bottom:-10px}.hamburger--slider .hamburger-inner{top:2px}.hamburger--slider .hamburger-inner:before{top:10px;transition-duration:.15s}.hamburger--slider .hamburger-inner:after{top:20px}html{font-family:sans-serif}body{margin:0}a{background-color:transparent}a:active,a:hover{outline:0}h1{margin:.67em 0;font-size:2em}img{border:0}button,input,select{margin:0;font:inherit;color:inherit}button{overflow:visible}button,select{text-transform:none}input{line-height:normal}fieldset{padding:.35em .625em .75em;margin:0 2px;border:1px solid silver}@media print{*,:after,:before{color:#000!important;text-shadow:none!important;background:0 0!important;box-shadow:none!important}a,a:visited{text-decoration:underline}a[href]:after{content:" (" attr(href) ")"}a[href^="#"]:after,a[href^="javascript:"]:after{content:""}img{page-break-inside:avoid;max-width:100%!important}h2,h3,p{orphans:3;widows:3}h2,h3{page-break-after:avoid}}*,:after,:before{box-sizing:border-box}html{font-size:10px}body{font-family:Helvetica Neue,Helvetica,Arial,sans-serif;font-size:14px;line-height:1.42857143;color:#333;background-color:#fff}button,input,select{font-family:inherit;font-size:inherit;line-height:inherit}a{color:#337ab7}a:focus,a:hover{color:#23527c;text-decoration:underline}a:focus{outline:5px auto -webkit-focus-ring-color;outline-offset:-2px}img{vertical-align:middle}h1,h2,h3,h4,h5{font-family:inherit;font-weight:500;line-height:1.1;color:inherit}h1,h2,h3{margin-top:20px}h1,h2,h3,h4,h5{margin-bottom:10px}h4,h5{margin-top:10px}h1{font-size:36px}h2{font-size:30px}h3{font-size:24px}h4{font-size:18px}h5{font-size:14px}p{margin:0 0 10px}ul{margin-top:0;margin-bottom:10px}ul ul{margin-bottom:0}.container{padding-right:15px;padding-left:15px;margin-right:auto;margin-left:auto}@media (min-width:768px){.container{width:750px}}@media (min-width:992px){.container{width:970px}}@media (min-width:1200px){.container{width:1170px}}.row{margin-right:-15px;margin-left:-15px}.col-md-4,.col-md-8,.col-md-12,.col-sm-6{position:relative;min-height:1px;padding-right:15px;padding-left:15px}@media (min-width:768px){.col-sm-6{float:left;width:50%}}@media (min-width:992px){.col-md-4,.col-md-8,.col-md-12{float:left}.col-md-12{width:100%}.col-md-8{width:66.66666667%}.col-md-4{width:33.33333333%}}fieldset{min-width:0;padding:0;margin:0;border:0}label{display:inline-block;max-width:100%;margin-bottom:5px;font-weight:700}.pl-topNav{display:none}.nav{padding-left:0;margin-bottom:0;list-style:none}.panel-heading{padding:10px 15px;border-bottom:1px solid transparent;border-top-left-radius:3px;border-top-right-radius:3px}.container:after,.container:before,.nav:after,.nav:before,.row:after,.row:before{display:table;content:" "}.container:after,.nav:after,.row:after{clear:both}body,div,fieldset,form,h1,h2,h3,h4,h5,li,p,ul{margin:0;padding:0;border:0}html,input,select{font-size:100%}footer{margin:0 auto}p{margin-bottom:1em}ul{margin:0 0 1em 1.2em}a{color:#2e54ff;text-decoration:none}a:focus,a:hover{color:#9f070c}a img{border:0!important}img{max-width:100%;height:auto}button{cursor:pointer}.contact a:last-child{margin-bottom:0}button:disabled{box-shadow:none;pointer-events:none;cursor:default}[role=banner]{background-color:#b4191e}footer[role=contentinfo]{clear:both;font-size:.8125em;padding:15px 5px 3em;position:relative}footer{padding:0 5px}.wrapper{margin:0 auto;overflow:hidden;position:relative}.red{color:red}[role=banner]:after,[role=banner]:before{clear:both;content:".";display:block;height:0;visibility:hidden}::-webkit-selection{background:#272e36;color:#fafafa;text-shadow:none}::selection{background:#272e36;color:#fafafa;text-shadow:none}button::-moz-focus-inner,input::-moz-focus-inner{border:0;padding:0}input:-moz-placeholder{padding:10px;font-size:.875em;line-height:1.4}div,input{box-sizing:border-box}@media print{*{background:transparent!important;color:#000!important;text-shadow:none!important;filter:none!important}fieldset,footer,header{display:none}a,a:visited{color:#444!important;text-decoration:underline}a[href]:after{content:" (" attr(href) ")"}a[href^="#"]:after,a[href^="javascript:"]:after{content:""}img{page-break-inside:avoid}h2,h3,p{orphans:3;widows:3}h2,h3{page-break-after:avoid}}@media only screen and (min-width:768px){h1{clear:none}.contact{position:inherit}[role=banner]{padding:0 5px}footer[role=contentinfo]{font-size:90%}}@media only screen and (min-width:960px){[role=banner]{padding:0}}a,body,div,fieldset,footer,form,h1,h2,h3,h4,h5,header,html,i,iframe,img,label,li,nav,p,section,span,ul{margin:0;padding:0;border:0;font-size:100%;font:inherit;vertical-align:baseline}footer,header,nav,section{display:block}body{line-height:1}ul{list-style:none}body{font-family:Planar Sans,sans-serif;font-size:1rem;font-style:normal;font-weight:300;line-height:1.4rem;color:#000;background-color:#f2f4f7}#lp-header:not(.header-simple),.wrapper:not(.simple){opacity:0;visibility:hidden;transition:opacity .25s ease-out,visibility .25s ease-out}.wf-active #lp-header:not(.header-simple),.wf-active .wrapper:not(.simple){opacity:1;visibility:visible;transition:opacity .25s ease-out,visibility .25s ease-out}a.lp-button{background-color:#c10505;color:#fff;white-space:nowrap;border-radius:20px;padding:10px 28px;text-align:center;font-weight:600;font-size:1em;display:inline-block;border:none;text-transform:none}a{transition:all .1s ease-in}a,a.lp-small-callout,a:hover{text-decoration:none}.lp-callout,.lp-small-callout{border:1px solid #c10505;color:#c10505;white-space:nowrap;border-radius:20px;padding:10px 28px;text-align:center;font-weight:600;font-size:1em;display:inline-block;text-transform:none}a.lp-small-callout{font-size:.8em}.clear{clear:both}@media (max-width:767px){.no-pad-mobile{padding-left:0;padding-right:0}}@media (min-width:768px){.no-pad{padding-left:0;padding-right:0}}.content-panel.pl-page{padding:30px 0;margin-bottom:0}@media (max-width:991px){.content-panel.pl-page{padding-top:0}}.pl-page-inner-content{padding:30px 30px 0}.side-panel{padding:20px}.side-panel h3{margin-bottom:15px}.side-color-strip{border-left:5px solid #c10505;padding-left:10px}.right-column-feature-box{margin-top:30px}h2.panel-heading{padding:26px 0 0;margin-bottom:7px}.content-panel{background-color:#fff;padding:30px;margin:0 0 40px}.content-panel h2.panel-heading{color:#c10505}.breadcrumbs-wrapper{padding:0 30px}@media (max-width:991px){.breadcrumbs-wrapper{display:none}}.breadcrumbs-wrapper ul.breadcrumbs{padding:0 0 20px}@media (max-width:991px){.breadcrumbs-wrapper ul.breadcrumbs{padding:20px 0}}.breadcrumbs-wrapper ul.breadcrumbs li{display:inline-block}.breadcrumbs-wrapper ul.breadcrumbs li.current,.breadcrumbs-wrapper ul.breadcrumbs li a{position:relative;letter-spacing:.06em;text-transform:uppercase;color:#7c7e80;display:inline-block;font-style:normal;font-size:.8em;padding:0 20px 0 10px}.breadcrumbs-wrapper ul.breadcrumbs li.home a{text-indent:-999em;opacity:.8}.breadcrumbs-wrapper ul.breadcrumbs li.home a:hover{opacity:1}.breadcrumbs-wrapper ul.breadcrumbs li.home a:after{text-indent:0}@media (max-width:991px){.breadcrumbs-wrapper+.dotted-top{background-image:none}}.linkLaunchWrapper.contact{display:inline-block}h1,h2,h3,h4,h5{margin:0}p{margin-bottom:15px;font-size:1em;line-height:1.6em}h1,p{letter-spacing:.02em}h1{font-size:2.5em}h1,h2{font-style:normal;font-weight:300;line-height:1.2em}h2{font-size:2.1em;margin-bottom:26px;letter-spacing:.03em}h2.red-accent{border-left:5px solid #c10505;padding-left:6px}h3{font-style:italic;font-weight:700;font-size:1.1em;line-height:1.2em}h4{font-style:normal}h4,h5{font-weight:400;letter-spacing:.02em;font-size:.9em;line-height:1.6em}h5{font-style:italic}.category-top-left-content h3{margin-bottom:2px}.section-title{font-size:2.3em}.section-heading{line-height:1em;font-size:2.3em;margin:60px 0 50px;padding:10px 0 0}@media (max-width:767px){.section-heading{font-size:1.9em;margin-right:30px}}.section-heading.left-indent{margin-left:30px}.section-heading span{background-color:#f2f4f7;padding:12px 120px 20px 0;position:relative}.section-heading span:before{position:absolute;height:4px;width:75%;top:0;left:0;background-color:#c10505;content:""}@media (max-width:767px){.section-heading span{width:100%;display:block}}footer.pl-footer{padding:40px 0 20px;background-color:#181f22;color:#9b9b9b;font-size:.8em}footer.pl-footer a{color:#9b9b9b}footer.pl-footer p{margin:0 0 15px}footer.pl-footer .pl-footer-content{display:flex;justify-content:space-between}@media (max-width:991px){footer.pl-footer .pl-footer-content{flex-wrap:wrap}}footer.pl-footer .pl-footer-cols-wrap{display:flex}@media (max-width:991px){footer.pl-footer .pl-footer-cols-wrap{width:100%}}@media (max-width:480px){footer.pl-footer .pl-footer-cols-wrap{flex-wrap:wrap}}footer.pl-footer .pl-footer-extras-wrap{width:26%}@media (max-width:991px){footer.pl-footer .pl-footer-extras-wrap{width:100%}}footer.pl-footer h2{color:#fff;margin:0 0 14px;padding-top:8px;text-transform:none;font-family:Planar Sans,sans-serif;font-style:normal;font-weight:600;font-size:1.8em}footer.pl-footer ul.footer-list{margin:0 0 24px;padding:0}footer.pl-footer ul.footer-list li{list-style-type:none}footer.pl-footer ul.footer-list li a{display:block;padding:5px 0;font-size:1.2em;line-height:1.4em}footer.pl-footer .footer-col{width:195px;margin-left:33px}footer.pl-footer .footer-col.first{margin-left:0}footer.pl-footer .footer-col.footer-social{width:100%;margin-left:0}footer.pl-footer .footer-col.footer-social p{margin:30px 0 5px}@media (max-width:991px){footer.pl-footer .footer-col.footer-social{width:100%;text-align:center;min-height:0;padding-bottom:30px}}@media (max-width:991px){footer.pl-footer .footer-col{width:100%;margin-left:0}footer.pl-footer .footer-col:nth-child(2n){margin:0 6%}}@media (max-width:991px) and (max-width:480px){footer.pl-footer .footer-col:nth-child(2n){margin:0}}footer.pl-footer ul.pl-social{margin:0 0 30px}footer.pl-footer ul.pl-social li{list-style-type:none;display:inline-block}footer.pl-footer ul.pl-social li a{display:block;width:33px;height:33px;margin:0 6px 8px 0}footer.pl-footer img.footer-logo{display:block}.pl-copyright{background-color:#2e54ff;color:#fff;padding:12px 0}.pl-copyright .copy-lang{display:block}.pl-copyright .copy-lang label.langLabel{display:block;color:#fff;font-size:1.8em;font-weight:600;margin:0 0 14px}.pl-copyright .copy-lang .lang-dropdown{display:inline-block;background-color:#f2f4f8;border-radius:4px;padding:2px 10px;margin-bottom:20px}.pl-copyright .copy-lang .lang-dropdown select.lang-select{color:#2e54ff;border:none;background-color:transparent;padding:0 .3em .3em}.pl-copyright .copy-text{display:block}#pl-nav ul.pl-topNav{position:absolute;bottom:0;right:0;width:100%;text-align:right;height:36px;display:block}#pl-nav ul.pl-topNav>li{list-style-type:none;display:inline-block}#pl-nav ul.pl-topNav>li a{height:36px;color:#fff;font-size:.9em;font-weight:400;padding:6px 15px;letter-spacing:1px;display:inline-block;line-height:1em;white-space:normal}#pl-nav ul.pl-topNav>li ul h2,#pl-nav ul.pl-topNav>li ul li,a.hamburger{display:none}a.hamburger{position:absolute;right:30px;top:30px}a.backToTop{display:none}header#lp-header{background-color:#000;height:88px;position:fixed;top:0;width:100%;z-index:6}@media (max-width:767px){header#lp-header.mm-slideout{z-index:2}}header#lp-header .header-container{height:88px;position:relative}header#lp-header .header-container a.header-logo{width:167px;display:block;float:left;z-index:1;position:absolute;top:50%;transform:translateY(-50%)}header#lp-header .header-container a.header-logo img{max-width:100%;display:block}header#lp-header .header-container .header-top{position:absolute;top:0;right:0}@media (max-width:1200px){header#lp-header .header-container .header-top{display:none}}header#lp-header .header-container .header-top .top-link{color:#959595;text-align:center;font-size:.7em;padding:8px 0;text-transform:uppercase;margin:0 20px;float:right}header#lp-header .header-container .header-top .top-link:hover{color:#fff}header#lp-header .header-container .header-top .top-link:hover img.top-link-icon{filter:brightness(3)}header#lp-header .header-container .header-top .top-link img.top-link-icon{display:block;margin:2px 9px 0 0;float:left;transition:all .1s ease-in}#nav-search{padding:7px;float:right}#nav-search input.mag-open,#nav-search input.mag-submit{width:14px;height:14px;vertical-align:middle}#nav-search input.mag-open:hover,#nav-search input.mag-submit:hover{cursor:pointer}#nav-search input.mag-open:focus,#nav-search input.mag-submit:focus{border:none;box-shadow:none;outline:none}#nav-search .searchAction{display:inline-block;margin-left:10px}#nav-search:hover{cursor:pointer}form.searchBox{overflow:hidden;width:0;height:0;position:relative;right:0;background-color:#3a3a3a;box-sizing:border-box}form.searchBox input.search-block-header{background:#939393;color:#d7d7d7;text-transform:uppercase;font-size:.9em;border:none;display:block;padding:5px 5px 5px 35px;width:100%}form.searchBox input.search-block-header:focus{border:none;box-shadow:none}form.searchBox input.mag-submit{position:absolute;left:11px;top:9px}.header-marquee{position:relative;overflow:hidden}.header-marquee #sequence{margin-top:88px;overflow:hidden;height:575px}.header-marquee #sequence .seq-item{background-size:cover;background-position:50%}@media (max-width:991px){.header-marquee #sequence{height:360px}}@media (max-width:767px){.header-marquee #sequence{height:260px}}.header-marquee .category-marquee-area{position:relative}@media (max-width:767px){.header-marquee .category-marquee-area{padding-top:130px}}.header-marquee .category-marquee-area .category-marquee-content-area{position:absolute;bottom:0;width:100%;height:130px;z-index:3}.header-marquee .category-marquee-area .category-marquee-content-area .category-marquee-title{box-sizing:border-box;padding:0 30px;background-color:rgba(36,162,243,.9);height:130px;display:flex;flex-direction:row;justify-content:space-between;align-items:center}.header-marquee .category-marquee-area .category-marquee-content-area .category-marquee-title .category-marquee-title-wrap{flex-grow:1}@media (max-width:991px){.header-marquee .category-marquee-area .category-marquee-content-area .category-marquee-title .category-marquee-title-wrap{width:100%;float:none;font-size:calc(.7vw + .6rem)}}@media (max-width:600px){.header-marquee .category-marquee-area .category-marquee-content-area .category-marquee-title .category-marquee-title-wrap{font-size:calc(.2vw + .6rem)}}.header-marquee .category-marquee-area .category-marquee-content-area .category-marquee-title h1{color:#fff}@media (max-width:991px){.header-marquee .category-marquee-area .category-marquee-content-area .category-marquee-title .marquee-buttons-desktop{display:none}}@media (max-width:991px){.header-marquee .category-marquee-area .category-marquee-content-area{pointer-events:none}}.header-marquee .marquee-button-mobile{display:none}@media (max-width:991px){.header-marquee .marquee-button-mobile{display:block}}@media (max-width:991px){.header-marquee .marquee-button-mobile .linkLaunchWrapper{display:block;text-align:center}.header-marquee .marquee-button-mobile .linkLaunchWrapper a.linkLaunchForm{width:100%}}.content-panel{box-shadow:-1px 4px 11px 0 rgba(0,0,0,.2)}.side-panel{box-shadow:1px 0 9px 0 rgba(0,0,0,.2)}.fa{display:inline-block;font:normal normal normal 14px/1 FontAwesome;font-size:inherit;text-rendering:auto}.fa-angle-up:before{content:"\f106"}.product-tools .tool{box-shadow:1px 0 9px 0 rgba(0,0,0,.2)}#sequence{position:relative;width:100%;max-width:100%;max-height:1080px;overflow:hidden;margin:0 auto;padding:0;transition-property:opacity}#sequence .seq-canvas{position:absolute;height:100%;width:100%;white-space:nowrap}#sequence .seq-canvas>*{position:absolute;width:100%;height:100%;white-space:normal}#sequence fieldset.nav.container{position:absolute;left:0;right:0;height:59px;width:100%;border:none;margin:0 auto;padding:0;z-index:8}#sequence fieldset.nav.container .seq-next,#sequence fieldset.nav.container .seq-prev{padding:0;opacity:.9;background-repeat:no-repeat;background-color:transparent;border:0;width:44px;height:59px;position:absolute}#sequence fieldset.nav.container .seq-next:hover,#sequence fieldset.nav.container .seq-prev:hover{opacity:1}#sequence fieldset.nav.container .seq-next:focus,#sequence fieldset.nav.container .seq-prev:focus{border:0}#sequence fieldset.nav.container .seq-next{right:20px}#sequence fieldset.nav.container .seq-prev{left:20px}#sequence fieldset.nav.container{top:calc(50% - 30px)}.dark-section{padding-top:40px;position:relative;background-image:linear-gradient(0deg,#4d4d4d,#2d3336 35%)}.dark-section h2{color:#fff}.product-tile{background:#fff;margin:0 0 30px;padding:20px;height:240px}@media (max-width:767px){.product-tile{height:auto}}@media (max-width:767px){.product-tile.bg-dots{display:none}}.product-tile .product-tile-left{width:50%;float:left;padding-right:20px;height:100%;position:relative}.product-tile .product-tile-left a{display:block;position:relative;top:50%;transform:translateY(-50%)}@media (max-width:767px){.product-tile .product-tile-left a{transform:none;top:0}}@media (max-width:480px){.product-tile .product-tile-left{width:100%;float:none;padding:0;margin-bottom:30px}}.product-tile .product-tile-left img{width:100%}.product-tile .product-tile-info{width:50%;float:right;padding-top:10px}@media (max-width:480px){.product-tile .product-tile-info{width:100%;float:none}}.product-tile .product-tile-info h3{color:#c10505}.product-tile .product-tile-info h4{color:#9b9b9b;font-style:italic;font-weight:600}.product-tile .product-tile-info h5{padding-bottom:10px;padding-top:10px}.product-tile .product-tile-info .view-product{padding-top:10px}@media (max-width:767px){.product-tools{padding-left:15px;padding-right:15px}}.product-tools .tool{position:relative}.product-tools .tool .panel-heading{color:#000;padding-bottom:50px}@media (min-width:991px){.product-tools .tool-description{padding-top:30px}}.product-case-studies{padding-bottom:40px}
+    </style>
+
+ 
+    <link media="print" rel="preload" href="/css/vendor/cssanimation.css">
+    <link rel="stylesheet" href="/css/planarMaster.min.css">
+
+    <script crossorigin="anonymous" src="https://kit.fontawesome.com/57f622f379.js"></script>
+
+    <script>
+        window.addEventListener("DOMContentLoaded", function () {
+            var links = window.document.getElementsByTagName("link");
+            for (var i = 0; i < links.length; i++) {
+                var link = links[i];
+                if (link.media === "print" && link.rel === "preload") {
+                    link.setAttribute("rel", "stylesheet");
+                    link.setAttribute("media", "all");
+                }
+            }
+        });
+    </script>
+
+        <script src="/scripts/jquery-3.5.1.min.js"></script>
+        <script defer src="/scripts/vendor/jquery-ui-1.12.1.min.js"></script>
+        <script defer type="text/javascript" src="/scripts/vendor/jquery.validate.1.11.0.min.js"></script>
+        <script defer type="text/javascript" src="/scripts/vendor/jquery.validate.unobtrusive.min.js"></script>
+        <script defer src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+        <script defer type="text/javascript" src="/scripts/vendor/scrolly.js"></script>
+
+    <!-- Custom Fonts -->
+    <!-- Fav Icons -->
+    <link rel="apple-touch-icon" sizes="57x57" href="/images/favicons/apple-touch-icon-57x57.png" />
+    <link rel="apple-touch-icon" sizes="60x60" href="/images/favicons/apple-touch-icon-60x60.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="/images/favicons/apple-touch-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="76x76" href="/images/favicons/apple-touch-icon-76x76.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="/images/favicons/apple-touch-icon-114x114.png" />
+    <link rel="apple-touch-icon" sizes="120x120" href="/images/favicons/apple-touch-icon-120x120.png" />
+    <link rel="apple-touch-icon" sizes="144x144" href="/images/favicons/apple-touch-icon-144x144.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="/images/favicons/apple-touch-icon-152x152.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicons/apple-touch-icon-180x180.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicons/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="194x194" href="/images/favicons/favicon-194x194.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/images/favicons/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/favicons/android-chrome-192x192.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicons/favicon-16x16.png" />
+    <link rel="manifest" href="/images/favicons/manifest.json" />
+    <link rel="mask-icon" color="#5bbad5" href="/images/favicons/safari-pinned-tab.svg" />
+    <meta name="msapplication-TileColor" content="#e1e1e1" />
+    <meta name="msapplication-TileImage" content="/images/favicons/mstile-144x144.png" />
+    <meta name="theme-color" content="#ffffff" />
+
+
+
+
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    '//www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-N8KT');</script>
+    <!-- End Google Tag Manager -->
+
+    <style type="text/css">
+        .fouc {
+            display: none;
+        }
+    </style>
+    <script>
+       window.onload = function() {
+          scrolly();
+       }; 
+    </script>
+    
+    
+    <link rel="stylesheet" href="/css/homepage-HPR.min.css" />
+    <link rel="stylesheet" href="/scripts/vendor/fancybox/jquery.fancybox.min.css" />
+
+</head>
+    <body class="gtm-pn_home page-home dt-home HomeLandingHPR" id="pageTop">
+
+
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N8KT" height="0" width="0" style="display: none; visibility: hidden"></iframe>
+    </noscript>
+
+    <div class="wrapper">
+        <div class="fouc">
+            
+
+    <div id="pl-mobileMenu" class="mmenu">
+        <ul>
+            <li class="mm-contact-parent">
+                <a class="mm-contact-trigger" href="#">Contact</a>
+
+                    <ul class="mm-submenu level2 mm-contact-panel" id="mm-contact-panel">
+            <li>
+                <a href="#mm-leadform-211e1589a65b4acf8f244f21a0c402be" class="mm-contact-link-arrow">
+                    Sales Inquiries
+                        <span class="mm-contact-desc">For sales inquiries and product information, please complete the form and a Planar Sales Representative will get back to you.</span>
+                    <i class="fa-sharp fa-light fa-arrow-right mm-contact-link-icon" aria-hidden="true"></i>
+                </a>
+            </li>
+            <li>
+                <a href="/support/request-technical-support/" class="mm-contact-link-arrow">
+                    Request Post-Sales Technical Support
+                    <i class="fa-sharp fa-light fa-arrow-right mm-contact-link-icon" aria-hidden="true"></i>
+                </a>
+            </li>
+                    </ul>
+            </li>
+
+            <li>
+            <a target="_self" href="/products/">
+                Products
+            </a>
+
+                <ul class="mm-submenu level2">
+            <li>
+            <a target="_self" href="/products/led-video-walls/">
+                LED Video Walls
+            </a>
+
+                <ul class="mm-submenu level3">
+            <li>
+            <a target="_self" href="">
+                Indoor
+            </a>
+
+                <ul class="mm-nopanel mm-submenu level4">
+            <li>
+            <a target="_self" href="/products/led-video-walls/planar-cobra-series/">
+                Cobra Series
+                    <span class="nav-badge-new">New</span>
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/planar-komodo-series/">
+                Komodo Series
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/planar-directlight-ultra/">
+                DirectLight Ultra Series
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/planar-directlight-slim/">
+                DirectLight Slim Series
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/planar-directlight-pro/">
+                DirectLight Pro Series
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/planar-directlight-essential-series/">
+                DirectLight Essential Series
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/mg-2cob-series/">
+                MG-2COB Series
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/mg-2-series/">
+                MG-2 Series
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/vds-series/">
+                VDS Series
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/carbonlight/">
+                CarbonLight Displays
+            </a>
+            </li>
+                </ul>
+
+            </li>
+            <li>
+            <a target="_self" href="">
+                All-In-One
+            </a>
+
+                <ul class="mm-nopanel mm-submenu level4">
+            <li>
+            <a target="_self" href="/products/led-video-walls/planar-ultrares-l/">
+                UltraRes L Series
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/m135/">
+                M135
+            </a>
+            </li>
+                </ul>
+
+            </li>
+            <li>
+            <a target="_self" href="/products/outdoor-led-solutions/">
+                Outdoor | Rental &amp; Staging
+            </a>
+
+                <ul class="mm-nopanel mm-submenu level4">
+            <li>
+            <a target="_self" href="/products/led-video-walls/planar-luminate-ultra-w/">
+                Luminate Ultra W Series
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/planar-mantis-series/">
+                Mantis Series
+                    <span class="nav-badge-new">New</span>
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/ln-series/">
+                LN Series
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/carbonlight/">
+                CarbonLight Displays
+            </a>
+            </li>
+                </ul>
+
+            </li>
+            <li>
+            <a target="_self" href="/products/custom-led-solutions/">
+                Custom &amp; Creative
+            </a>
+
+                <ul class="mm-nopanel mm-submenu level4">
+            <li>
+            <a target="_self" href="/products/led-video-walls/carbonlight/">
+                CarbonLight Displays
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/tile-series/">
+                Tile Series
+                    <span class="nav-badge-new">New</span>
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/mosaic-series/">
+                Mosaic Series
+                    <span class="nav-badge-new">New</span>
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/chameleon-series/">
+                Chameleon Series
+                    <span class="nav-badge-new">New</span>
+            </a>
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-walls/alf-series/">
+                ALF Series
+            </a>
+            </li>
+                </ul>
+
+            </li>
+                </ul>
+
+            </li>
+            <li>
+            <a target="_self" href="/products/lcd-video-walls/">
+                LCD Video Walls
+            </a>
+
+                <ul class="mm-submenu level3">
+            <li>
+            <a target="_self" href="/products/lcd-video-walls/clarity-matrix-lcd/">
+                Clarity Matrix G3
+            </a>
+
+
+            </li>
+                </ul>
+
+            </li>
+            <li>
+            <a target="_self" href="/products/large-format-lcd-displays/">
+                Large Format LCD Displays
+            </a>
+
+                <ul class="mm-submenu level3">
+            <li>
+            <a target="_self" href="/products/large-format-lcd-displays/21by9-series/">
+                21by9 Series
+                    <span class="nav-badge-new">New</span>
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/products/large-format-lcd-displays/ultrares-p/">
+                UltraRes P Series
+                    <span class="nav-badge-new">New</span>
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/products/large-format-lcd-displays/simplicity-e/">
+                Simplicity E Series
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/products/large-format-lcd-displays/simplicity-p/">
+                Simplicity P Series
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/products/accessories/large-format/">
+                Accessories
+            </a>
+
+
+            </li>
+                </ul>
+
+            </li>
+            <li>
+            <a target="_self" href="/products/desktop-touch-screen-monitors/">
+                Desktop &amp; Touch Screen Monitors
+            </a>
+
+                <ul class="mm-submenu level3">
+            <li>
+            <a target="_self" href="/products/desktop-touch-screen-monitors/desktop-monitors/">
+                Desktop Monitors
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_blank" href="/products/desktop-touch-screen-monitors/portable-desktop-monitor/planar-pm16-s/">
+                Portable Desktop Monitor
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_blank" href="/products/desktop-touch-screen-monitors/touch-monitors/">
+                Touch Screen Monitors
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/products/accessories/desktop/">
+                Accessories
+            </a>
+
+
+            </li>
+                </ul>
+
+            </li>
+            <li>
+            <a target="_self" href="/products/planar-walldirector/">
+                Display Management &amp; Control
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/support/professional-services-support/">
+                Professional Services
+            </a>
+
+
+            </li>
+                </ul>
+
+            </li>
+            <li>
+            <a target="_self" href="/design-tools/">
+                Design Tools
+            </a>
+
+                <ul class="mm-submenu level2">
+            <li>
+            <a target="_self" href="/products/led-video-walls/led-video-wall-selector/">
+                LED Video Wall Selector
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/products/led-video-wall-calculator/">
+                LED Video Wall Calculator
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/products/lcd-video-wall-calculator/">
+                LCD Video Wall Calculator
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/display-selector/">
+                Large Format LCD Display Selector
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/monitor-selector/">
+                Desktop &amp; Touch Screen Monitor Selector
+            </a>
+
+
+            </li>
+                </ul>
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/">
+                Markets
+            </a>
+
+                <ul class="mm-submenu level2">
+            <li>
+            <a target="_self" href="/markets/broadcast/">
+                Broadcast
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/control-rooms/">
+                Control Rooms
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/digital-art/">
+                Digital Art
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/digital-signage/">
+                Digital Signage
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/education/">
+                Education
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/government/">
+                Government
+            </a>
+
+                <ul class="mm-submenu level3">
+            <li>
+            <a target="_self" href="/markets/government/us-federal-government/">
+                US Federal Government
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/government/us-state-local-government/">
+                US State &amp; Local Government
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/government/public-safety/">
+                Public Safety
+            </a>
+
+
+            </li>
+                </ul>
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/healthcare/">
+                Healthcare
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/hospitality/">
+                Hospitality
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/house-of-worship/">
+                House of Worship
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/luxury-living/">
+                Luxury Living
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/museums/">
+                Museums
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/rental-staging/">
+                Rental &amp; Staging
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/retail/">
+                Retail
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/sports-entertainment/">
+                Sports &amp; Entertainment
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/transportation/">
+                Transportation
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/virtual-production/">
+                Virtual Production
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/markets/workplaces/">
+                Workplaces
+            </a>
+
+
+            </li>
+                </ul>
+
+            </li>
+            <li>
+            <a target="_self" href="/case-studies/">
+                Case Studies
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/about/showrooms/">
+                Showrooms
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/support/">
+                Support
+            </a>
+
+                <ul class="mm-submenu level2">
+            <li>
+            <a target="_self" href="/support/tracking-tools/">
+                Tracking Tools
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/support/drivers-and-software/">
+                Drivers and Software
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/support/discontinued-products/">
+                Discontinued Products
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/support/standard-warranties/">
+                Standard Warranties
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/support/extended-warranties-and-service-plans/">
+                Service Plans &amp; Extended Warranties
+            </a>
+
+
+            </li>
+            <li>
+            <a target="_self" href="/support/professional-services-support/">
+                Professional Services
+            </a>
+
+
+            </li>
+                </ul>
+
+            </li>
+        </ul>
+
+        <div id="mm-leadform-211e1589a65b4acf8f244f21a0c402be" class="mm-contact-form-panel">
+            <div class="mm-navbar">
+                <a class="mm-btn mm-prev" href="#mm-contact-panel" aria-label="Back"></a>
+                <a class="mm-title">Sales Inquiries</a>
+            </div>
+            <div class="mm-contact-form-item">
+                
+
+
+<div class='quote-form renderFormInLine fouc'>
+    <iframe class="lazyload" src="about:blank" data-src="https://go.planar.com/l/696123/2021-06-30/kh4rf?MKTG_Project=Planar+Website&MKTG_Referring_URL=https%3a%2f%2fwww.planar.com%2f&Record_Type_ID_=01250000000QmZM" width="100%" height="1450" type="text/html" frameborder="0" allowTransparency="true" style="border: 0"></iframe>
+</div>
+            </div>
+        </div>
+    </div>
+
+
+        </div>
+
+        <header role="banner" class="mm-fixed with-banner header-HPR active" id="lp-header">
+    <div class="no-pad header-container">
+            <a href="#pl-mobileMenu" class="hamburger hamburger--slider no-print">
+                <span class="hamburger-box">
+                    <span class="hamburger-inner"></span>
+                </span>
+            </a>
+        
+
+        <a href="/" class="header-logo logo-HPR">
+            <img src="/media/h1vhruey/planar-nav-footer-white-logo.png" class="no-print" alt="Planar -- When image experience matters." />
+            <img src="/images/new-planar-logo-400x100-blue.png" class="print-logo print-only" alt="print-logo" />
+        </a>
+        <nav id="pl-nav" class="no-print">
+            <ul class="pl-topNav">
+
+        <li class="dropdown menuListItemForFocusEvent" data-featureparentid="15637">
+
+                <a href="javascript:;">Products</a>
+                <ul class="dropdown-menu fatNav products">
+                    <li class="menuListItemForFocusEvent" data-featureparentid="15637">
+                        <div class="fatNav-wrap">
+                            <div class="navCol navCol-25">
+                                <div class="navCol-content">
+        <h2><a target="_self" href="/products/">Products</a></h2>
+        <ul class="fatNavSubmenu dropdown-menu">
+<li class="dropdown-submenu multicolumnSubmenuForFocusEvent" data-multicolumnsubmenuparentid="15637">            <a target="_self" href="/products/led-video-walls/">
+                LED Video Walls
+            </a>
+<ul class="dropdown-menu multi-col-flyout fatNavFlyout parent-name-is-led-video-walls" style="display: none;">                    <li class="multi-col-flyout-col">
+                                <h2>
+                                    <span class="nav-flyout-heading-text">Indoor</span>
+
+                                </h2>
+
+                            <ul>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/planar-cobra-series/">
+                                            Cobra Series
+                                                <span class="nav-badge-new">New</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/planar-komodo-series/">
+                                            Komodo Series
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/planar-directlight-ultra/">
+                                            DirectLight Ultra Series
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/planar-directlight-slim/">
+                                            DirectLight Slim Series
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/planar-directlight-pro/">
+                                            DirectLight Pro Series
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/planar-directlight-essential-series/">
+                                            DirectLight Essential Series
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/mg-2cob-series/">
+                                            MG-2COB Series
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/mg-2-series/">
+                                            MG-2 Series
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/vds-series/">
+                                            VDS Series
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/carbonlight/">
+                                            CarbonLight Displays
+                                        </a>
+                                    </li>
+                            </ul>
+                    </li>
+                    <li class="multi-col-flyout-col">
+                                <h2>
+                                    <span class="nav-flyout-heading-text">All-In-One</span>
+
+                                </h2>
+
+                            <ul>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/planar-ultrares-l/">
+                                            UltraRes L Series
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/m135/">
+                                            M135
+                                        </a>
+                                    </li>
+                            </ul>
+                    </li>
+                    <li class="multi-col-flyout-col">
+                                <h2><a href="/products/outdoor-led-solutions/">Outdoor | Rental & Staging</a></h2>
+
+                            <ul>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/planar-luminate-ultra-w/">
+                                            Luminate Ultra W Series
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/planar-mantis-series/">
+                                            Mantis Series
+                                                <span class="nav-badge-new">New</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/ln-series/">
+                                            LN Series
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/carbonlight/">
+                                            CarbonLight Displays
+                                        </a>
+                                    </li>
+                            </ul>
+                    </li>
+                    <li class="multi-col-flyout-col">
+                                <h2><a href="/products/custom-led-solutions/">Custom & Creative</a></h2>
+
+                            <ul>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/carbonlight/">
+                                            CarbonLight Displays
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/tile-series/">
+                                            Tile Series
+                                                <span class="nav-badge-new">New</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/mosaic-series/">
+                                            Mosaic Series
+                                                <span class="nav-badge-new">New</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/chameleon-series/">
+                                            Chameleon Series
+                                                <span class="nav-badge-new">New</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a target="_self" href="/products/led-video-walls/alf-series/">
+                                            ALF Series
+                                        </a>
+                                    </li>
+                            </ul>
+                    </li>
+</ul></li><li class="dropdown-submenu menuListItemForFocusEvent" data-featureparentid="15638" >            <a target="_self" href="/products/lcd-video-walls/">
+                LCD Video Walls
+            </a>
+<ul class="dropdown-menu fatNavFlyout" style="display: none;"><li class="menuListItemForFocusEvent" data-featureparentid="25767">            <a target="_self" href="/products/lcd-video-walls/clarity-matrix-lcd/">
+                Clarity Matrix G3
+            </a>
+</li></ul></li><li class="dropdown-submenu menuListItemForFocusEvent" data-featureparentid="15701" >            <a target="_self" href="/products/large-format-lcd-displays/">
+                Large Format LCD Displays
+            </a>
+<ul class="dropdown-menu fatNavFlyout" style="display: none;"><li class="menuListItemForFocusEvent" data-featureparentid="41236">            <a target="_self" href="/products/large-format-lcd-displays/21by9-series/">
+                21by9 Series
+                    <span class="nav-badge-new">New</span>
+            </a>
+</li><li class="menuListItemForFocusEvent" data-featureparentid="25661">            <a target="_self" href="/products/large-format-lcd-displays/ultrares-p/">
+                UltraRes P Series
+                    <span class="nav-badge-new">New</span>
+            </a>
+</li><li class="menuListItemForFocusEvent" data-featureparentid="41237">            <a target="_self" href="/products/large-format-lcd-displays/simplicity-e/">
+                Simplicity E Series
+            </a>
+</li><li class="menuListItemForFocusEvent" data-featureparentid="41238">            <a target="_self" href="/products/large-format-lcd-displays/simplicity-p/">
+                Simplicity P Series
+            </a>
+</li><li class="menuListItemForFocusEvent" data-featureparentid="36215">            <a target="_self" href="/products/accessories/large-format/">
+                Accessories
+            </a>
+</li></ul></li><li class="dropdown-submenu menuListItemForFocusEvent" data-featureparentid="15709" >            <a target="_self" href="/products/desktop-touch-screen-monitors/">
+                Desktop &amp; Touch Screen Monitors
+            </a>
+<ul class="dropdown-menu fatNavFlyout" style="display: none;"><li class="menuListItemForFocusEvent" data-featureparentid="21921">            <a target="_self" href="/products/desktop-touch-screen-monitors/desktop-monitors/">
+                Desktop Monitors
+            </a>
+</li><li class="menuListItemForFocusEvent" data-featureparentid="34498">            <a target="_blank" href="/products/desktop-touch-screen-monitors/portable-desktop-monitor/planar-pm16-s/">
+                Portable Desktop Monitor
+            </a>
+</li><li class="menuListItemForFocusEvent" data-featureparentid="21922">            <a target="_blank" href="/products/desktop-touch-screen-monitors/touch-monitors/">
+                Touch Screen Monitors
+            </a>
+</li><li class="menuListItemForFocusEvent" data-featureparentid="36216">            <a target="_self" href="/products/accessories/desktop/">
+                Accessories
+            </a>
+</li></ul></li><li class="dropdown-submenu menuListItemForFocusEvent" data-featureparentid="32780" >            <a target="_self" href="/products/planar-walldirector/">
+                Display Management &amp; Control
+            </a>
+</li><li class="dropdown-submenu menuListItemForFocusEvent" data-featureparentid="22615" >            <a target="_self" href="/support/professional-services-support/">
+                Professional Services
+            </a>
+</li>        </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+        </li>
+        <li class="dropdown designtools">
+                <a href="javascript:;">Design Tools</a>
+        <div class="dropdown-menu nonFatNav split-panel">
+            <div class="split-panel-wrap">
+                <div class="split-panel-left">
+                    <h2><a target="_self" href="/design-tools/">Design Tools</a></h2>
+                </div>
+                <div class="split-panel-right singleCol">
+                    <ul>
+        <li>
+                <a target="_self" href="/products/led-video-walls/led-video-wall-selector/">
+                    LED Video Wall Selector
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/products/led-video-wall-calculator/">
+                    LED Video Wall Calculator
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/products/lcd-video-wall-calculator/">
+                    LCD Video Wall Calculator
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/display-selector/">
+                    Large Format LCD Display Selector
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/monitor-selector/">
+                    Desktop &amp; Touch Screen Monitor Selector
+                </a>
+
+        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        </li>
+        <li class="dropdown markets">
+                <a href="javascript:;">Markets</a>
+        <div class="dropdown-menu nonFatNav split-panel">
+            <div class="split-panel-wrap">
+                <div class="split-panel-left">
+                    <h2><a target="_self" href="/markets/">Markets</a></h2>
+                </div>
+                <div class="split-panel-right">
+                    <ul>
+        <li>
+                <a target="_self" href="/markets/broadcast/">
+                    Broadcast
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/control-rooms/">
+                    Control Rooms
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/digital-art/">
+                    Digital Art
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/digital-signage/">
+                    Digital Signage
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/education/">
+                    Education
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/government/">
+                    Government
+                </a>
+
+                <ul class="split-panel-sublist">
+        <li>
+                <a target="_self" href="/markets/government/us-federal-government/">
+                    US Federal Government
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/government/us-state-local-government/">
+                    US State &amp; Local Government
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/government/public-safety/">
+                    Public Safety
+                </a>
+
+        </li>
+                </ul>
+        </li>
+        <li>
+                <a target="_self" href="/markets/healthcare/">
+                    Healthcare
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/hospitality/">
+                    Hospitality
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/house-of-worship/">
+                    House of Worship
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/luxury-living/">
+                    Luxury Living
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/museums/">
+                    Museums
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/rental-staging/">
+                    Rental &amp; Staging
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/retail/">
+                    Retail
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/sports-entertainment/">
+                    Sports &amp; Entertainment
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/transportation/">
+                    Transportation
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/virtual-production/">
+                    Virtual Production
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/markets/workplaces/">
+                    Workplaces
+                </a>
+
+        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        </li>
+        <li class="dropdown menuListItemForFocusEvent" data-featureparentid="15769">
+
+                <a target="_self" href="/case-studies/">Case Studies</a>
+        </li>
+        <li class="dropdown menuListItemForFocusEvent" data-featureparentid="28710">
+
+                <a target="_self" href="/about/showrooms/">Showrooms</a>
+        </li>
+        <li class="dropdown support">
+                <a href="javascript:;">Support</a>
+        <div class="dropdown-menu nonFatNav split-panel">
+            <div class="split-panel-wrap">
+                <div class="split-panel-left">
+                    <h2><a target="_self" href="/support/">Support</a></h2>
+                </div>
+                <div class="split-panel-right singleCol">
+                    <ul>
+        <li>
+                <a target="_self" href="/support/tracking-tools/">
+                    Tracking Tools
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/support/drivers-and-software/">
+                    Drivers and Software
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/support/discontinued-products/">
+                    Discontinued Products
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/support/standard-warranties/">
+                    Standard Warranties
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/support/extended-warranties-and-service-plans/">
+                    Service Plans &amp; Extended Warranties
+                </a>
+
+        </li>
+        <li>
+                <a target="_self" href="/support/professional-services-support/">
+                    Professional Services
+                </a>
+
+        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        </li>
+
+            </ul>
+            <div class="HPR-nav-right no-print">
+                <a href="#" class="pl-pill header-contact">
+                    <svg class="header-contact-outline" width="116" height="46" viewBox="0 0 116 46" aria-hidden="true">
+                        <path d="M 116 6 A 6 6 0 0 0 110 0 L 6 0 A 6 6 0 0 0 0 6 L 0 23.51472 A 6 6 0 0 0 1.75736 27.75736 L 18.24264 44.24264 A 6 6 0 0 0 22.48528 46 L 110 46 A 6 6 0 0 0 116 40 Z" />
+                    </svg>
+                    <svg class="header-contact-outline header-contact-outline--active" width="143" height="46" viewBox="0 0 143 46" aria-hidden="true">
+                        <path d="M 143 6 A 6 6 0 0 0 137 0 L 6 0 A 6 6 0 0 0 0 6 L 0 23.51472 A 6 6 0 0 0 1.75736 27.75736 L 18.24264 44.24264 A 6 6 0 0 0 22.48528 46 L 137 46 A 6 6 0 0 0 143 40 Z" />
+                    </svg>
+                    <span class="header-contact-text">Contact Us</span>
+                    <i class="fa-solid fa-xmark header-contact-close" aria-hidden="true"></i>
+                </a>
+                <div id="nav-search">
+                    <div class="searchAction">
+                        <button type="button" class="mag-open" aria-label="Search Planar Site" title="Search Planar Site">
+                            <i class="fa-sharp fa-light fa-magnifying-glass" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </nav>
+
+
+    </div>
+</header>
+
+<div class="search-modal">
+    <form class="searchBox" role="search" method="get" action="/search-results">
+        <div class="search-input-wrapper">
+            <input placeholder="What can we help you find?" type="text" name="s" value="" size="15" maxlength="128" class="header-input search-block-header">
+            <button type="submit" class="search-go-btn">Go</button>
+        </div>
+    </form>
+</div>
+
+        <div class="contact-modal fouc">
+            <div class="contact-modal-inner">
+                <div class="contact-modal-left">
+                        <h3 class="contact-modal-heading">Sales Inquiries</h3>
+                            <p class="contact-modal-desc">For sales inquiries and product information, please complete the form and a Planar Sales Representative will get back to you.</p>
+                        <div class="contact-modal-tech-support">
+                                <a href="/support/request-technical-support/" class="contact-modal-tech-link">
+                                    <span class="contact-modal-tech-link-text">Request Post-Sales Technical Support</span>
+                                    <i class="fa-sharp fa-light fa-arrow-right contact-modal-tech-link-icon" aria-hidden="true"></i>
+                                </a>
+                        </div>
+                </div>
+                <div class="contact-modal-right">
+                        <div class="contact-method-form active">
+                            
+
+
+<div class='quote-form renderFormInLine fouc'>
+    <iframe class="lazyload" src="about:blank" data-src="https://go.planar.com/l/696123/2021-06-30/kh4rf?MKTG_Project=Planar+Website&MKTG_Referring_URL=https%3a%2f%2fwww.planar.com%2f&Record_Type_ID_=01250000000QmZM" width="100%" height="1450" type="text/html" frameborder="0" allowTransparency="true" style="border: 0"></iframe>
+</div>
+                        </div>
+                </div>
+            </div>
+        </div>
+
+
+<script>
+    jQuery(document).ready(function ($) {
+        $('.mag-open').on('click', function (e) {
+            e.preventDefault();
+            $('.mag-open').toggleClass('active');
+            $('.contact-modal, .header-contact').removeClass('active');
+            $('body').removeClass('scrolllock');
+            $('.search-modal').toggleClass('active');
+            $('.search-modal .header-input').focus();
+
+        });
+
+        $(document.body).on('click', function (e) {
+            if (!$(e.target).closest('.search-modal, .mag-open').length && !$(e.target).is('.header-contact')) {
+                $('.mag-open').removeClass('active');
+                $('.search-modal').removeClass('active');
+            }
+            if (!$(e.target).closest('.contact-modal, .header-contact').length) {
+                $('.header-contact, .header-contact-proxy').removeClass('active');
+                $('.contact-modal').removeClass('active');
+            }
+        });
+
+        $('.header-contact, .header-contact-proxy').on('click', function (e) {
+            e.preventDefault();
+            // close any open modals
+            $('.search-modal').removeClass('active');
+            $('.mag-open').removeClass('active');
+            // load the lead form iframe on first open
+            $('.contact-method-form iframe').each(function () {
+                var iframe = $(this);
+                if (iframe.hasClass('lazyload')) {
+                    iframe.removeClass('lazyload');
+                    iframe.attr('src', iframe.data('src'));
+                }
+            });
+            // toggle button styling + the popup itself
+            $('.header-contact, .header-contact-proxy').toggleClass('active');
+            $('.contact-modal').toggleClass('active');
+        });
+    });
+</script>
+
+        
+
+
+
+
+
+
+ <div class="umb-block-list">
+            <div  >
+                <div>
+                    
+
+    <section class="hero-slider" id="hero-slider-3e5696c3">
+        <div class="hero-slider-track"
+             data-autoplay="true"
+             data-autoplay-speed="12000">
+
+                    <div class="hero-slide">
+            <video class="hero-slide-bg-video" autoplay="autoplay" muted loop playsinline data-hero-poster="/media/qvdpwzel/thumbnail-homepage-corner-curved-mantis.png?width=1920&amp;format=webp&amp;quality=80&amp;v=1dd8303ea8d9230" data-hero-poster-phone="/media/qvdpwzel/thumbnail-homepage-corner-curved-mantis.png?width=600&amp;height=1200&amp;format=webp&amp;quality=80&amp;v=1dd8303ea8d9230">
+                <source src="/media/ftgjyhp0/video-background-homepage-mantis-curved-corner.mp4" data-hero-src="" type="video/mp4" />
+            </video>
+                <script>
+                    (function (video) {
+                        video.poster = window.matchMedia("(max-width: 767px)").matches ? video.dataset.heroPosterPhone : video.dataset.heroPoster;
+                    })(document.currentScript.previousElementSibling);
+                </script>
+
+
+                        <div class="container-lg">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6 hero-slide-content-col noanimation" data-noanimations="true">
+                                    <div class="hero-slide-content">
+                                            <h1>Creative Curves.<br> Bold Corners.</h1>
+                                            <p class="hero-slide-summary">Expand Mantis design possibilities with new curve and beveled corner models, enabling seamless curves, 90-degree corners and dimensional video wall designs.</p>
+                                            <div class="hero-slide-ctas">
+                                                    <a class="pl-pill white" href="/products/led-video-walls/planar-mantis-series/">View Product</a>
+                                                    <a class="pl-pill outlined" href="/news/2026/planar-mantis-series-rental-led-video-walls-now-with-curve-and-corner-models/">Read Announcement</a>
+                                            </div>
+                                    </div>
+                                </div>
+                                    <div class="col-lg-6 hero-slide-image-col noanimation" data-noanimations="true">
+                                        <div class="hero-slide-image">
+            <picture>
+                <source type="image/webp" srcset="/media/tekb4e5d/homepage-foreground-1.png?width=640&amp;format=webp&amp;v=1dd8303eb61ab10" data-srcset="" />
+                <img class="" src="/media/tekb4e5d/homepage-foreground-1.png?width=640&amp;v=1dd8303eb61ab10" data-src="" width="640" height="435" alt="Homepage Forground Corner Curved Mantis" />
+            </picture>
+                                        </div>
+                                    </div>
+                            </div>
+                        </div>
+                </div>
+                    <div class="hero-slide">
+            <picture>
+                <source media="(max-width: 767px)" type="image/webp" data-srcset="/media/kc2bseqe/4k-inventory-static-warehouse-background.png?width=400&amp;height=800&amp;format=webp&amp;quality=80&amp;v=1dd702360327a30 400w, /media/kc2bseqe/4k-inventory-static-warehouse-background.png?width=800&amp;height=1600&amp;format=webp&amp;quality=80&amp;v=1dd702360327a30 800w" sizes="100vw" />
+                <source media="(max-width: 767px)" data-srcset="/media/kc2bseqe/4k-inventory-static-warehouse-background.png?width=400&amp;height=800&amp;format=jpg&amp;quality=85&amp;v=1dd702360327a30 400w, /media/kc2bseqe/4k-inventory-static-warehouse-background.png?width=800&amp;height=1600&amp;format=jpg&amp;quality=85&amp;v=1dd702360327a30 800w" sizes="100vw" />
+                <source media="(max-width: 1199px)" type="image/webp" data-srcset="/media/kc2bseqe/4k-inventory-static-warehouse-background.png?width=800&amp;height=800&amp;format=webp&amp;quality=80&amp;v=1dd702360327a30 800w, /media/kc2bseqe/4k-inventory-static-warehouse-background.png?width=1600&amp;height=1600&amp;format=webp&amp;quality=80&amp;v=1dd702360327a30 1600w" sizes="100vw" />
+                <source media="(max-width: 1199px)" data-srcset="/media/kc2bseqe/4k-inventory-static-warehouse-background.png?width=800&amp;height=800&amp;format=jpg&amp;quality=85&amp;v=1dd702360327a30 800w, /media/kc2bseqe/4k-inventory-static-warehouse-background.png?width=1600&amp;height=1600&amp;format=jpg&amp;quality=85&amp;v=1dd702360327a30 1600w" sizes="100vw" />
+                <source type="image/webp" data-srcset="/media/kc2bseqe/4k-inventory-static-warehouse-background.png?width=1920&amp;height=1067&amp;format=webp&amp;quality=80&amp;v=1dd702360327a30 1920w, /media/kc2bseqe/4k-inventory-static-warehouse-background.png?width=2880&amp;height=1600&amp;format=webp&amp;quality=80&amp;v=1dd702360327a30 2880w" sizes="100vw" />
+                <img class="hero-slide-bg hero-lazy" src="/images/blank.gif" data-src="/media/kc2bseqe/4k-inventory-static-warehouse-background.png?width=1920&amp;height=1067&amp;format=jpg&amp;quality=85&amp;v=1dd702360327a30" data-srcset="/media/kc2bseqe/4k-inventory-static-warehouse-background.png?width=1920&amp;height=1067&amp;format=jpg&amp;quality=85&amp;v=1dd702360327a30 1920w, /media/kc2bseqe/4k-inventory-static-warehouse-background.png?width=2880&amp;height=1600&amp;format=jpg&amp;quality=85&amp;v=1dd702360327a30 2880w" sizes="100vw" alt="" />
+            </picture>
+
+                            <div class="hero-slide-gradient"></div>
+
+                        <div class="container-lg">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6 hero-slide-content-col noanimation" data-noanimations="true">
+                                    <div class="hero-slide-content">
+                                            <h1>Year-End Deadlines? 4K Displays Ready!</h1>
+                                            <p class="hero-slide-summary">4K LCD display in-stock in North America,<br>ready to ship before year-end.</p>
+                                            <div class="hero-slide-ctas">
+                                                    <a class="pl-pill white" href="/products/large-format-lcd-displays/">Learn More</a>
+                                            </div>
+                                    </div>
+                                </div>
+                                    <div class="col-lg-6 hero-slide-image-col noanimation" data-noanimations="true">
+                                        <div class="hero-slide-image">
+            <picture>
+                <source type="image/webp" data-srcset="/media/r5ypqcqd/4k-inventory-display-foreground.png?width=640&amp;format=webp&amp;v=1dd702360950c90" />
+                <img class="hero-lazy" src="/images/blank.gif" data-src="/media/r5ypqcqd/4k-inventory-display-foreground.png?width=640&amp;v=1dd702360950c90" width="640" height="435" alt="4K Inventory Display Foreground" />
+            </picture>
+                                        </div>
+                                    </div>
+                            </div>
+                        </div>
+                </div>
+                    <div class="hero-slide hero-slide--no-photo">
+            <video class="hero-slide-bg-video hero-lazy" muted loop playsinline preload="none" data-hero-poster="" data-hero-poster-phone="">
+                <source data-hero-src="/media/ld4dppwp/flag-upres-1.mp4" type="video/mp4" />
+            </video>
+
+                            <div class="hero-slide-gradient"></div>
+
+                        <div class="container-lg">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6 hero-slide-content-col noanimation" data-noanimations="true">
+                                    <div class="hero-slide-content">
+                                            <h1>Made in Europe.<br>Made by Planar.</h1>
+                                            <p class="hero-slide-summary">Advanced Manufacturing.<br>TAA-Compliant Commitment.</p>
+                                            <div class="hero-slide-ctas">
+                                                    <a class="pl-pill white" href="/about/manufacturing/">Learn More</a>
+                                            </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                </div>
+                    <div class="hero-slide">
+            <video class="hero-slide-bg-video hero-lazy" muted loop playsinline preload="none" data-hero-poster="" data-hero-poster-phone="">
+                <source data-hero-src="/media/l1ggwudy/ldi-mantis-2026.mp4" type="video/mp4" />
+            </video>
+
+
+                        <div class="container-lg">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6 hero-slide-content-col noanimation" data-noanimations="true">
+                                    <div class="hero-slide-content">
+                                            <h1>MADE FOR<br>THE MOMENT.</h1>
+                                            <p class="hero-slide-summary">Experience Planar Mantis Series at LDI 2026</p>
+                                            <div class="hero-slide-ctas">
+                                                    <a class="pl-pill white" href="https://www.ldishow.com/" target="_blank">Register</a>
+                                            </div>
+                                    </div>
+                                </div>
+                                    <div class="col-lg-6 hero-slide-image-col noanimation" data-noanimations="true">
+                                        <div class="hero-slide-image">
+            <picture>
+                <source type="image/webp" data-srcset="/media/0olpx3rj/ldi-color-white.png?width=640&amp;format=webp&amp;v=1dd66aa87172f60" />
+                <img class="hero-lazy" src="/images/blank.gif" data-src="/media/0olpx3rj/ldi-color-white.png?width=640&amp;v=1dd66aa87172f60" width="640" height="257" alt="LDI Color White" />
+            </picture>
+                                        </div>
+                                    </div>
+                            </div>
+                        </div>
+                </div>
+
+        </div>
+    </section>
+    <script>
+        jQuery(document).ready(function ($) {
+            var $track = $("#hero-slider-3e5696c3 .hero-slider-track");
+            $track.slick({
+                slidesToShow: 1,
+                slidesToScroll: 1,
+                fade: true,
+                arrows: false,
+                dots: true,
+                autoplay: $track.data("autoplay"),
+                autoplaySpeed: $track.data("autoplay-speed"),
+                adaptiveHeight: false,
+                cssEase: "ease-in-out"
+            });
+
+            var slideCount = $track.slick("getSlick").slideCount;
+
+            function loadSlide(index, includeVideo) {
+                $track.find('.slick-slide[data-slick-index="' + (index % slideCount) + '"]').find(".hero-lazy").each(function () {
+                    var el = this;
+
+                    if (el.tagName === "VIDEO") {
+                        if (el.dataset.heroPoster && !el.poster) {
+                            el.poster = window.matchMedia("(max-width: 767px)").matches ? el.dataset.heroPosterPhone : el.dataset.heroPoster;
+                        }
+                        if (!includeVideo) {
+                            return;
+                        }
+                        var source = el.querySelector("source[data-hero-src]");
+                        source.src = source.dataset.heroSrc;
+                        el.load();
+                    } else {
+                        $(el).closest("picture").find("source[data-srcset]").each(function () {
+                            this.srcset = this.dataset.srcset;
+                        });
+                        if (el.dataset.srcset) {
+                            el.srcset = el.dataset.srcset;
+                        }
+                        el.src = el.dataset.src;
+                    }
+
+                    el.classList.remove("hero-lazy");
+                });
+            }
+
+            function playSlideVideo(index) {
+                $track.find("video").each(function () {
+                    if ($(this).closest('.slick-slide[data-slick-index="' + index + '"]').length) {
+                        var playing = this.play();
+                        if (playing) {
+                            playing.catch(function () { });
+                        }
+                    } else {
+                        this.pause();
+                    }
+                });
+            }
+
+            if (document.readyState === "complete") {
+                loadSlide(1, false);
+            } else {
+                $(window).on("load", function () {
+                    loadSlide(1, false);
+                });
+            }
+
+            $track.on("beforeChange", function (event, slick, currentSlide, nextSlide) {
+                loadSlide(nextSlide, true);
+            }).on("afterChange", function (event, slick, currentSlide) {
+                playSlideVideo(currentSlide);
+                loadSlide(currentSlide + 1, false);
+            });
+
+            $track.on("focusin mouseenter", function () {
+                $track.slick("slickPause");
+            }).on("focusout mouseleave", function () {
+                if ($track.data("autoplay") === true || $track.data("autoplay") === "true") {
+                    $track.slick("slickPlay");
+                }
+            });
+        });
+    </script>
+
+                </div>
+            </div>
+            <div  >
+                <div>
+                    
+<section class="mission-statement impact-text-component">
+    <div class="container-lg">
+        <div class="mission-statement-text impact-text">
+            <p>Planar powers the world's most <strong class="scrolly"  data-scrolly-characters="delay:20" data-scrolly-top="mission-statement-flip">captivating visualization</strong> <strong class="scrolly"  data-scrolly-characters="delay:20" data-scrolly-top="mission-statement-flip">experiences</strong> by focusing on one thing—fulfilling your display needs.</p>
+<p><strong class="scrolly"  data-scrolly-characters="delay:20" data-scrolly-top="mission-statement-flip">Planar brings your vision to life.&nbsp;</strong></p>
+        </div>
+    </div>
+</section>
+
+<script>
+    (function () {
+        if (window.__impactTextSequentialAnimationInitialized) {
+            return;
+        }
+        window.__impactTextSequentialAnimationInitialized = true;
+
+        var CHARACTER_ANIMATION_DURATION_MS = 350;
+
+        var SEQUENCE_GAP_MS = 0;
+
+        function offsetLetterDelay(span, offsetMs) {
+            var current = parseFloat(span.style.webkitAnimationDelay || span.style.animationDelay) || 0;
+            var updated = current + offsetMs;
+            span.style.webkitAnimationDelay = updated + "ms";
+            span.style.animationDelay = updated + "ms";
+            return current;
+        }
+
+        function cloneLetterForBackdrop(letterSpan) {
+            var clone = letterSpan.cloneNode(true);
+            clone.style.webkitAnimationDelay = "";
+            clone.style.animationDelay = "";
+            clone.style.webkitAnimationDuration = "";
+            clone.style.animationDuration = "";
+            clone.style.animationFillMode = "";
+            return clone;
+        }
+
+        function regroupIntoWordsAndSpaces(strongEl) {
+            var originalNodes = Array.prototype.slice.call(strongEl.childNodes);
+            var regrouped = document.createDocumentFragment();
+            var currentWord = null;
+            var currentWordBackdrop = null;
+            var lastLetterSpan = null;
+
+            originalNodes.forEach(function (node) {
+                var isSpace = node.nodeType === Node.TEXT_NODE && /^\s+$/.test(node.textContent);
+
+                if (isSpace) {
+                    currentWord = null;
+                    currentWordBackdrop = null;
+
+                    var spaceSpan = document.createElement("span");
+                    spaceSpan.className = "mission-statement-space";
+                    spaceSpan.appendChild(node);
+                    if (lastLetterSpan) {
+                        var lastStyle = lastLetterSpan.getAttribute("style");
+                        if (lastStyle) {
+                            spaceSpan.setAttribute("style", lastStyle);
+                        }
+                    }
+                    regrouped.appendChild(spaceSpan);
+                } else {
+                    if (!currentWord) {
+                        currentWord = document.createElement("span");
+                        currentWord.className = "mission-statement-word";
+
+                        currentWordBackdrop = document.createElement("span");
+                        currentWordBackdrop.className = "mission-statement-word-backdrop";
+                        currentWordBackdrop.setAttribute("aria-hidden", "true");
+
+                        var wordStack = document.createElement("span");
+                        wordStack.className = "mission-statement-word-stack";
+                        wordStack.appendChild(currentWordBackdrop);
+                        wordStack.appendChild(currentWord);
+
+                        regrouped.appendChild(wordStack);
+                    }
+
+                    if (node.nodeType === Node.ELEMENT_NODE) {
+                        currentWordBackdrop.appendChild(cloneLetterForBackdrop(node));
+                        lastLetterSpan = node;
+                    }
+
+                    currentWord.appendChild(node);
+                }
+            });
+
+            strongEl.appendChild(regrouped);
+        }
+
+        window.addEventListener("load", function () {
+            var containers = document.querySelectorAll(".impact-text");
+
+            containers.forEach(function (container) {
+                var strongEls = container.querySelectorAll("strong.scrolly");
+                var cumulativeOffsetMs = 0;
+
+                strongEls.forEach(function (strongEl) {
+                    if (strongEl.classList.contains("mission-statement-flip-ready")) {
+                        return;
+                    }
+                    strongEl.classList.add("mission-statement-flip-ready");
+
+                    var letterSpans = Array.prototype.filter.call(strongEl.childNodes, function (node) {
+                        return node.nodeType === Node.ELEMENT_NODE;
+                    });
+
+                    var maxOriginalDelayMs = 0;
+                    letterSpans.forEach(function (span) {
+                        var originalDelay = offsetLetterDelay(span, cumulativeOffsetMs);
+                        if (originalDelay > maxOriginalDelayMs) {
+                            maxOriginalDelayMs = originalDelay;
+                        }
+                    });
+
+                    cumulativeOffsetMs += maxOriginalDelayMs + CHARACTER_ANIMATION_DURATION_MS + SEQUENCE_GAP_MS;
+
+                    regroupIntoWordsAndSpaces(strongEl);
+                });
+            });
+        });
+    })();
+</script>
+
+                </div>
+            </div>
+            <div  >
+                <div>
+                    
+
+<section class="spotlight spotlight--video spotlight--video-top spotlight--bg theme-none" >
+    <div class="container-lg">
+        <div class="row align-items-center">
+        <div class="col-12 spotlight-video-col " data-noanimations="true">
+            <div class="spotlight-video" data-video-embed-src="https://player.vimeo.com/video/1248788648?app_id=122963" data-video-embed-iframe-class="spotlight-video-iframe" data-video-embed-autoplay="true">
+                    <iframe class="spotlight-video-iframe" src="https://player.vimeo.com/video/1248788648?app_id=122963" data-video-embed-iframe allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+        <div class="col-12 spotlight-content-col " data-noanimations="true">
+            <div class="spotlight-content">
+                    <h2>Red Rocks Visitor Center</h2>
+                    <div class="spotlight-ctas">
+                            <a class="pl-pill outlined" href="/case-studies/project/red-rocks-visitor-center/" target="_blank">View Case Study</a>
+                    </div>
+            </div>
+        </div>
+        </div>
+    </div>
+</section>
+
+                </div>
+            </div>
+            <div  >
+                <div>
+                    
+
+    <section class="news-tiles">
+        <div class="container-lg">
+            <h2 class="home-section-title">Planar News</h2>
+
+            <div class="row gx-4 gy-4">
+                    <div class="col-12 col-md-6 col-lg-5 noanimation" data-noanimations="true">
+                        <div class="news-tile">
+                                <picture>
+                                    <source type="image/webp" data-srcset="/media/ipaggrnu/news-curve-corner-mantis.png?width=956&amp;height=716&amp;format=webp&amp;quality=70&amp;v=1dd8302ae3512f0" />
+                                    <img class="lazyload lazypreload" src="/images/blank.gif" data-src="/media/ipaggrnu/news-curve-corner-mantis.png?width=956&amp;height=716&amp;format=jpg&amp;quality=85&amp;v=1dd8302ae3512f0" alt="News Curve Corner Mantis Image" onerror="handleNewsTileImageError(this)" />
+                                </picture>
+                            <h3>Planar Mantis Series Rental LED Video Walls Now with Curve and Corner Models</h3>
+                            <a class="news-tile-readmore" href="/news/2026/planar-mantis-series-rental-led-video-walls-now-with-curve-and-corner-models/">Read More</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-5 noanimation" data-noanimations="true">
+                        <div class="news-tile">
+                                <picture>
+                                    <source type="image/webp" data-srcset="/media/bqkjcyhf/urp-etsi-news.png?width=956&amp;height=716&amp;format=webp&amp;quality=70&amp;v=1dd6b70b1380290" />
+                                    <img class="lazyload lazypreload" src="/images/blank.gif" data-src="/media/bqkjcyhf/urp-etsi-news.png?width=956&amp;height=716&amp;format=jpg&amp;quality=85&amp;v=1dd6b70b1380290" alt="Urp Etsi News Image" onerror="handleNewsTileImageError(this)" />
+                                </picture>
+                            <h3>Planar Enhances LCD Series with Cybersecurity Certification and Cloud Monitoring</h3>
+                            <a class="news-tile-readmore" href="/news/2026/planar-enhances-lcd-series-with-cybersecurity-certification-and-cloud-monitoring/">Read More</a>
+                        </div>
+                    </div>
+
+                <div class="col-12 col-lg-2">
+                    <div class="row gx-4 gy-4">
+                            <div class="col-12 col-md-6 col-lg-12 noanimation" data-noanimations="true">
+                                <div class="news-tile news-tile-small">
+                                    <h3>Planar Opens New Showroom in Nashville</h3>
+                                    <a class="news-tile-readmore" href="/news/2026/planar-opens-new-showroom-in-nashville/">Read More</a>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-12 noanimation" data-noanimations="true">
+                                <div class="news-tile news-tile-small">
+                                    <h3>Planar Expands Creative LED Portfolio with New Tile Series</h3>
+                                    <a class="news-tile-readmore" href="/news/2026/planar-expands-creative-led-portfolio-with-new-tile-series/">Read More</a>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+        <script>
+            function handleNewsTileImageError(img) {
+                img.onerror = null;
+
+                var picture = img.closest('picture');
+                if (picture) {
+                    picture.querySelectorAll('source').forEach(function (source) {
+                        source.removeAttribute('srcset');
+                    });
+                }
+
+                img.removeAttribute('srcset');
+                img.src = '/images/new-planar-logo-400x100-blue.png';
+                img.alt = 'Planar';
+                img.classList.add('news-tile-image-fallback');
+            }
+        </script>
+
+                </div>
+            </div>
+            <div  >
+                <div>
+                    
+<section class="mission-statement impact-text-component">
+    <div class="container-lg">
+        <div class="mission-statement-text impact-text">
+            <p><strong class="scrolly"  data-scrolly-characters="delay:20" data-scrolly-top="mission-statement-flip">Global display innovation.</strong> <strong class="scrolly"  data-scrolly-characters="delay:20" data-scrolly-top="mission-statement-flip">Local expertise.</strong>&nbsp;<strong class="scrolly"  data-scrolly-characters="delay:20" data-scrolly-top="mission-statement-flip"><br></strong>Planar is close by with experts and showrooms across North America.<br><strong class="scrolly"  data-scrolly-characters="delay:20" data-scrolly-top="mission-statement-flip">Planar is here.</strong></p>
+        </div>
+    </div>
+</section>
+
+
+                </div>
+            </div>
+            <div  >
+                <div>
+                    
+<section class="spotlight theme-violet spotlight--cut-corner" >
+    <div class="container-lg">
+        <div class="spotlight-frame">
+            <div class="row align-items-center">
+                <div class="col-lg-6 spotlight-content-col " data-noanimations="true">
+                    <div class="spotlight-content">
+                            <h2>Designed to Captivate</h2>
+                            <div class="spotlight-summary"><div class="spotlight-summary">
+<p>The Planar 21by9 Series is a family of ultra-wide 5K LCD displays designed to deliver more immersive visual experiences across collaboration and cinematic environments.&nbsp;</p>
+</div></div>
+                            <div class="spotlight-ctas">
+                                    <a class="pl-pill outlined" href="/products/large-format-lcd-displays/21by9-series/">Learn More</a>
+                            </div>
+                    </div>
+                </div>
+                    <div class="col-lg-6 spotlight-image-col " data-noanimations="true">
+                        <div class="spotlight-image">
+                            <picture>
+                                <source type="image/webp" data-srcset="/media/ekhjb0in/21by9-new-adaptive-frame-badge.png?width=639&amp;format=webp&amp;quality=70&amp;v=1dd7cda99303110" />
+                                <img class="lazyload lazypreload" src="/images/blank.gif" data-src="/media/ekhjb0in/21by9-new-adaptive-frame-badge.png?width=639&amp;quality=85&amp;v=1dd7cda99303110" width="639" height="528" style="aspect-ratio: 639 / 528" alt="21By9 New Adaptive Frame Badge Image" />
+                            </picture>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+                </div>
+            </div>
+            <div  style="margin-bottom: 50px">
+                <div>
+                    <section class="highlight-slider">
+    <div class="container-lg">
+            <h2 class="home-section-title">Built for Everyone</h2>
+
+        <div class="row gx-4 gy-4 highlight-slider-row" data-card-count="8"
+             data-autoplay="false"
+             data-autoplay-speed="3000">
+                        <div class="col-12 col-md-6 col-lg-3 highlight-tile-col" data-flip-delay="0.0">
+                                <a class="highlight-tile theme-purple" href="/markets/control-rooms/">
+                                    
+                                    <picture>
+                                        <source type="image/webp" data-srcset="/media/t5jfx00m/control-rooms.png?width=712&amp;height=756&amp;format=webp&amp;quality=70&amp;v=1dd565c51120ba0" />
+                                        <img class="highlight-tile-image lazyload lazypreload" src="/images/blank.gif" data-src="/media/t5jfx00m/control-rooms.png?width=712&amp;height=756&amp;quality=85&amp;v=1dd565c51120ba0" width="712" height="756" alt="Control Rooms Image" />
+                                    </picture>
+                            
+                                    <div class="highlight-tile-gradient"></div>
+                                    <div class="highlight-tile-gradient-hover"></div>
+                                    <span class="highlight-tile-label">Control Rooms</span>
+                                </a>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-3 highlight-tile-col" data-flip-delay="0.2">
+                                <a class="highlight-tile theme-aqua" href="/markets/digital-signage/">
+                                    
+                                    <picture>
+                                        <source type="image/webp" data-srcset="/media/xcsarzlb/digital-signage.png?width=712&amp;height=756&amp;format=webp&amp;quality=70&amp;v=1dd565c506d4020" />
+                                        <img class="highlight-tile-image lazyload" src="/images/blank.gif" data-src="/media/xcsarzlb/digital-signage.png?width=712&amp;height=756&amp;quality=85&amp;v=1dd565c506d4020" width="712" height="756" alt="Digital Signage Image" />
+                                    </picture>
+                            
+                                    <div class="highlight-tile-gradient"></div>
+                                    <div class="highlight-tile-gradient-hover"></div>
+                                    <span class="highlight-tile-label">Digital Signage</span>
+                                </a>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-3 highlight-tile-col" data-flip-delay="0.4">
+                                <a class="highlight-tile theme-blue" href="/markets/government/">
+                                    
+                                    <picture>
+                                        <source type="image/webp" data-srcset="/media/1tsdjnm3/government.png?width=712&amp;height=756&amp;format=webp&amp;quality=70&amp;v=1dd565c4f6ce720" />
+                                        <img class="highlight-tile-image lazyload" src="/images/blank.gif" data-src="/media/1tsdjnm3/government.png?width=712&amp;height=756&amp;quality=85&amp;v=1dd565c4f6ce720" width="712" height="756" alt="Government Image" />
+                                    </picture>
+                            
+                                    <div class="highlight-tile-gradient"></div>
+                                    <div class="highlight-tile-gradient-hover"></div>
+                                    <span class="highlight-tile-label">Government</span>
+                                </a>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-3 highlight-tile-col" data-flip-delay="0.6">
+                                <a class="highlight-tile theme-red" href="/markets/digital-art/">
+                                    
+                                    <picture>
+                                        <source type="image/webp" data-srcset="/media/xjfc0d5e/digital-art.png?width=712&amp;height=756&amp;format=webp&amp;quality=70&amp;v=1dd565c50bfa5e0" />
+                                        <img class="highlight-tile-image lazyload" src="/images/blank.gif" data-src="/media/xjfc0d5e/digital-art.png?width=712&amp;height=756&amp;quality=85&amp;v=1dd565c50bfa5e0" width="712" height="756" alt="Digital Art Image" />
+                                    </picture>
+                            
+                                    <div class="highlight-tile-gradient"></div>
+                                    <div class="highlight-tile-gradient-hover"></div>
+                                    <span class="highlight-tile-label">Digital Art</span>
+                                </a>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-3 highlight-tile-col" data-flip-delay="0.8">
+                                <a class="highlight-tile theme-indigo" href="/markets/healthcare/">
+                                    
+                                    <picture>
+                                        <source type="image/webp" data-srcset="/media/yiafcoh5/healthcare.png?width=712&amp;height=756&amp;format=webp&amp;quality=70&amp;v=1dd565c51647160" />
+                                        <img class="highlight-tile-image lazyload" src="/images/blank.gif" data-src="/media/yiafcoh5/healthcare.png?width=712&amp;height=756&amp;quality=85&amp;v=1dd565c51647160" width="712" height="756" alt="Healthcare Image" />
+                                    </picture>
+                            
+                                    <div class="highlight-tile-gradient"></div>
+                                    <div class="highlight-tile-gradient-hover"></div>
+                                    <span class="highlight-tile-label">Healthcare</span>
+                                </a>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-3 highlight-tile-col" data-flip-delay="1.0">
+                                <a class="highlight-tile theme-green" href="/markets/hospitality/">
+                                    
+                                    <picture>
+                                        <source type="image/webp" data-srcset="/media/qs3ddqn3/hospitality.png?width=712&amp;height=756&amp;format=webp&amp;quality=70&amp;v=1dd566302c3f290" />
+                                        <img class="highlight-tile-image lazyload" src="/images/blank.gif" data-src="/media/qs3ddqn3/hospitality.png?width=712&amp;height=756&amp;quality=85&amp;v=1dd566302c3f290" width="712" height="756" alt="Hospitality Image" />
+                                    </picture>
+                            
+                                    <div class="highlight-tile-gradient"></div>
+                                    <div class="highlight-tile-gradient-hover"></div>
+                                    <span class="highlight-tile-label">Hospitality</span>
+                                </a>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-3 highlight-tile-col" data-flip-delay="1.2">
+                                <a class="highlight-tile theme-purple" href="/markets/education/">
+                                    
+                                    <picture>
+                                        <source type="image/webp" data-srcset="/media/mazjwgw4/education.png?width=712&amp;height=756&amp;format=webp&amp;quality=70&amp;v=1dd565c51b74c50" />
+                                        <img class="highlight-tile-image lazyload" src="/images/blank.gif" data-src="/media/mazjwgw4/education.png?width=712&amp;height=756&amp;quality=85&amp;v=1dd565c51b74c50" width="712" height="756" alt="Education Image" />
+                                    </picture>
+                            
+                                    <div class="highlight-tile-gradient"></div>
+                                    <div class="highlight-tile-gradient-hover"></div>
+                                    <span class="highlight-tile-label">Education</span>
+                                </a>
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-3 highlight-tile-col" data-flip-delay="1.4">
+                                <a class="highlight-tile theme-aqua" href="/markets/workplaces/">
+                                    
+                                    <picture>
+                                        <source type="image/webp" data-srcset="/media/ctiidy4s/workplaces.png?width=712&amp;height=756&amp;format=webp&amp;quality=70&amp;v=1dd565c501ada60" />
+                                        <img class="highlight-tile-image lazyload" src="/images/blank.gif" data-src="/media/ctiidy4s/workplaces.png?width=712&amp;height=756&amp;quality=85&amp;v=1dd565c501ada60" width="712" height="756" alt="Workplaces Image" />
+                                    </picture>
+                            
+                                    <div class="highlight-tile-gradient"></div>
+                                    <div class="highlight-tile-gradient-hover"></div>
+                                    <span class="highlight-tile-label">Workplaces</span>
+                                </a>
+                        </div>
+        </div>
+
+            <a href="/markets/" class="highlight-slider-cta">View All <i class="fa fa-arrow-right"></i></a>
+    </div>
+</section>
+
+<script>
+    jQuery(document).ready(function ($) {
+        var $track = $(".highlight-slider-row");
+        var mobileBreakpoint = 767;
+        var tabletBreakpoint = 991;
+        var cardCount = parseInt($track.data("card-count"), 10) || 0;
+        var currentMode = null;
+        // Auto-rotate only applies when the cards are a carousel; skipped for users who prefer reduced motion.
+        var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var autoplay = ($track.data("autoplay") === true || $track.data("autoplay") === "true") && !reduceMotion;
+        var autoplaySpeed = parseInt($track.data("autoplay-speed"), 10) || 3000;
+
+        if ("IntersectionObserver" in window) {
+            // Only the first screenful of cards -- the ones loaded on the page before any
+            // interaction -- should ever flip in. Everything revealed later by clicking the
+            // carousel arrows should just slide in with Slick's own transition.
+            var $tiles = $track.children(".highlight-tile-col");
+            var initialFlipCount = Math.min(4, $tiles.length);
+
+            $tiles.each(function (index) {
+                if (index >= initialFlipCount) {
+                    $(this).addClass("no-flip");
+                }
+            });
+
+            // Play the flip-in once per eligible card, on its first scroll into view, then
+            // stop watching it -- otherwise navigating the carousel (arrows/dots) moves cards
+            // in and out of the viewport and replays the animation on every slide change.
+            var flipObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationDelay = entry.target.getAttribute("data-flip-delay") + "s";
+                        entry.target.classList.add("is-visible");
+                        flipObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.2 });
+
+            $tiles.each(function (index) {
+                if (index < initialFlipCount) {
+                    flipObserver.observe(this);
+                }
+            });
+        } else {
+            $track.children(".highlight-tile-col").addClass("is-visible");
+        }
+
+        function checkHighlightSlider() {
+            var width = $(window).width();
+            var targetMode;
+
+            if (width <= mobileBreakpoint) {
+                targetMode = "mobile";
+            } else if (width <= tabletBreakpoint) {
+                targetMode = "tablet";
+            } else {
+                targetMode = cardCount > 4 ? "desktop-carousel" : "desktop-static";
+            }
+
+            if (targetMode === currentMode) {
+                return;
+            }
+
+            if ($track.hasClass("slick-initialized")) {
+                $track.slick("unslick");
+            }
+
+            if (targetMode === "mobile") {
+                $track.slick({
+                    slidesToShow: 1,
+                    slidesToScroll: 1,
+                    infinite: true,
+                    dots: true,
+                    arrows: false,
+                    autoplay: autoplay,
+                    autoplaySpeed: autoplaySpeed
+                });
+            } else if (targetMode === "tablet") {
+                // infinite:true combined with a fractional slidesToShow is a known Slick bug --
+                // on load it miscalculates the initial track position and renders the peek of
+                // the wrapped-around last slide on the left (behind) instead of the next slide
+                // peeking in on the right (ahead). Non-infinite avoids it; with only a handful
+                // of cards, not looping back to the start isn't a loss.
+                $track.slick({
+                    slidesToShow: 1.5,
+                    slidesToScroll: 1,
+                    infinite: false,
+                    dots: true,
+                    arrows: false,
+                    autoplay: autoplay,
+                    autoplaySpeed: autoplaySpeed
+                });
+            } else if (targetMode === "desktop-carousel") {
+                $track.slick({
+                    slidesToShow: 4,
+                    slidesToScroll: autoplay ? 1 : 4,
+                    infinite: true,
+                    dots: false,
+                    arrows: true,
+                    autoplay: autoplay,
+                    autoplaySpeed: autoplaySpeed,
+                    prevArrow: '<button type="button" class="highlight-slider-arrow highlight-slider-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>',
+                    nextArrow: '<button type="button" class="highlight-slider-arrow highlight-slider-next" aria-label="Next"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>'
+                });
+            }
+
+            // Looping makes Slick clone slides. Clones are copied before the flip-in runs, so they'd stay hidden
+            // on desktop (or replay the flip after a resize) -- show them as plain cards instead.
+            $track.find(".slick-cloned").addClass("no-flip").removeClass("is-visible");
+
+            currentMode = targetMode;
+        }
+
+        checkHighlightSlider();
+        $(window).on("resize", checkHighlightSlider);
+
+        // Pause while the user is hovering or tabbing through the cards, same as the hero slider.
+        if (autoplay) {
+            $track.on("focusin mouseenter", function () {
+                if ($track.hasClass("slick-initialized")) {
+                    $track.slick("slickPause");
+                }
+            }).on("focusout mouseleave", function () {
+                if ($track.hasClass("slick-initialized")) {
+                    $track.slick("slickPlay");
+                }
+            });
+        }
+    });
+</script>
+
+                </div>
+            </div>
+</div>
+
+
+
+
+            <a class="backToTop" href="#pageTop"><i class="fa fa-angle-up"></i></a>
+
+        <!-- /#content -->
+        
+
+    <footer role="contentinfo" class="pl-footer leyard no-print">
+        
+        <div class="container-lg">
+            <div class="pl-footer-content">
+                <div class="pl-footer-cols-wrap">
+                        <div class="footer-col first">
+                            <h2>
+About Planar                            </h2>
+                            <ul class="footer-list">
+<li><a href="/about/" title="About">About</a></li>
+<li><a data-id="1990" href="/about/careers/" title="Careers">Careers</a></li>
+<li><a data-id="1392" href="/legal/" title="Legal">Legal</a></li>
+<li><a href="/legal/accessibility/" title="Accessibility">Accessibility</a></li>
+<li><a data-id="1948" href="/about/media-room/" title="Media Room">Media Room</a></li>
+<li><a href="/about/showrooms/" title="Showrooms">Showrooms</a></li>
+</ul>
+                        </div>
+                        <div class="footer-col ">
+                            <h2>
+Reseller Partners                            </h2>
+                            <ul class="footer-list">
+<li><a rel="noopener noreferrer" data-id="10125" href="https://partners.planar.com" target="_blank" title="Partner Portal">Partner Portal</a></li>
+<li><a href="/reseller-partner-deal-registration/" title="Partner Deal Registration">Partner Deal Registration</a></li>
+<li><a href="/products/large-format-lcd-displays/modules-drivers/" title="Modules &amp; Drivers">Modules &amp; Drivers</a></li>
+<li><a href="/training/" title="Training">Training &amp; Education</a></li>
+</ul>
+                        </div>
+                        <div class="footer-col ">
+                            <h2>
+Updates                            </h2>
+                            <ul class="footer-list">
+<li><a href="/news/events/" title="Tradeshows &amp; Events">Tradeshows &amp; Events</a></li>
+<li><a href="/news/" title="News">News</a></li>
+</ul>
+<p>&nbsp;</p>
+                        </div>
+                </div>
+                <div class="pl-footer-extras-wrap">
+                    <div class="footer-col footer-social">
+
+                        <h2>Stay Connected<a href="/news/events/" title="Tradeshows &amp; Events"></a></h2>
+<ul class="pl-social">
+<li><a rel="noopener" href="http://www.linkedin.com/company/planar-systems" target="_blank" title="LinkedIn" class="new-linkedin" data-gtm-event="socialView" data-gtm-info="LinkedIn"><img src="/media/lvchhkpk/linkedin.svg?rmode=max&amp;width=33&amp;height=33" alt="LinkedIn" width="33" height="33"></a></li>
+<li><a rel="noopener" href="http://twitter.com/planarsystems" target="_blank" title="Twitter" class="new-twitter" data-gtm-event="socialView" data-gtm-info="Twitter"><img src="/media/gtaf5ui3/x.svg?rmode=max&amp;width=33&amp;height=33" alt="X" width="33" height="33"></a></li>
+<li><a rel="noopener" href="https://www.facebook.com/PlanarSystems/" target="_blank" title="Facebook" class="new-fb" data-gtm-event="socialView" data-gtm-info="Facebook"><img src="/media/ie3iwulb/facebook.svg?rmode=max&amp;width=33&amp;height=33" alt="Facebook" width="33" height="33"></a></li>
+<li><a rel="noopener" href="https://www.instagram.com/planarsystemsinc/" target="_blank"><img src="/media/zlbex45w/instagram.svg?rmode=max&amp;width=33&amp;height=33" alt="Instagram" width="33" height="33"></a></li>
+<li><a rel="noopener" href="https://vimeo.com/planarsystems" target="_blank" title="Vimeo" class="new-vimeo" data-gtm-event="socialView" data-gtm-info="Vimeo"><img src="/media/lwsiylq2/vimeo.svg?rmode=max&amp;width=33&amp;height=33" alt="Vimeo" width="33" height="33"></a></li>
+<li><a rel="noopener" href="http://www.youtube.com/planarsystems" target="_blank" title="YouTube" class="new-youtube" data-gtm-event="socialView" data-gtm-info="Google"><img src="/media/2hqbeeli/youtube.svg?rmode=max&amp;width=33&amp;height=33" alt="YouTube" width="33" height="33"></a></li>
+</ul>
+                        
+                    </div>
+                    <div class="pl-copyright">
+                            <div class="copy-lang no-print">
+                                <label for="langSelect" class="langLabel">Region:</label>
+                                <div class="lang-dropdown">
+                                    <form>
+                                        <select id="langSelect" class="lang-select">
+
+                                            <option value="">-Select a Region-</option>
+
+                                                <option value="https://www.leyardeurope.eu/en/home" data-openinnewtab="true">Europe</option>
+                                                <option value="http://www.leyard.com.br" data-openinnewtab="true">Latin America</option>
+
+                                        </select>
+                                    </form>
+
+                                </div>
+
+                                <div class="clear"></div>
+                            </div>
+                        <div class="clear"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-lg">
+            <div class="footer-logo-row">
+                <div class="footer-logo">
+                        <img src="/media/h1vhruey/planar-nav-footer-white-logo.png" class="footer-logo" alt="Planar Footer Logo Image" />
+                </div>
+                <div class="copy-text">
+                    Copyright &copy; 2026 &nbsp;&nbsp;All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+        
+<div class="alertBannerWrapper">
+
+</div>
+    </div>
+    <!-- /.wrapper -->
+    <script type="application/ld+json">
+        {
+        "@context": "http://schema.org",
+        "@type": "Organization",
+        "url": "http://www.planar.com",
+        "logo": "http://www.planar.com/media/435184/planar-leyard-fullcolor-transparent.png",
+        "name": "Planar",
+        "sameAs": [
+        "http://en.wikipedia.org/wiki/Planar_Systems",
+        "http://www.facebook.com/PlanarSystemsInc",
+        "http://twitter.com/planarsystems",
+        "http://www.linkedin.com/company/planar-systems",
+        "http://www.youtube.com/planarsystems",
+        "https://vimeo.com/planarsystems",
+        "http://pinterest.com/planarsystems/",
+        "https://plus.google.com/b/105326533079344905412"
+        ]
+        }
+</script>
+
+
+<!-- OneTrust Cookies Consent Notice start for planar.com -->
+<script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"  type="text/javascript" charset="UTF-8" data-domain-script="d69c09f5-3d8a-4c6d-9a0c-baa2cc607c8a" ></script>
+<script type="text/javascript">
+function OptanonWrapper() { }
+</script>
+<!-- OneTrust Cookies Consent Notice end for planar.com -->
+
+
+<!-- Contact Us Thank You landing page -->
+<script>
+$('.gobackbtn').on('click', function(e){
+    e.preventDefault();
+    window.history.back(-1);
+});
+</script>
+<!-- Contact Us Thank You landing page -->
+
+
+<!-- Adding an Anchor to the Video Component on Product pages-->
+<script>
+$('.PRD-full-width-video').attr('id', 'video-section');
+</script>
+<!-- Adding an Anchor to the Video Component on Product pages-->
+    <script>
+        (function () {
+            var config = {
+                kitId: 'mgy1xxz'
+            };
+            var d = false;
+            var tk = document.createElement('script');
+            tk.src = '//use.typekit.net/' + config.kitId + '.js';
+            tk.type = 'text/javascript';
+            tk.async = 'true';
+            tk.onload = tk.onreadystatechange = function () {
+                var rs = this.readyState;
+                if (d || rs && rs != 'complete' && rs != 'loaded') return;
+                d = true;
+                try { Typekit.load(config); } catch (e) { }
+            };
+            var s = document.getElementsByTagName('script')[0];
+            s.parentNode.insertBefore(tk, s);
+        })();
+    </script>
+    <script>
+        (function () {
+            var d = false;
+            var tk = document.createElement('script');
+            tk.src = '/scripts/vendor/modernizr.js';
+            tk.async = 'true';
+            tk.onload = tk.onreadystatechange = function () {
+                var rs = this.readyState;
+                if (d || rs && rs != 'complete' && rs != 'loaded') return;
+                d = true;
+                Modernizr.on('webp', function (webpSupport) {
+                    var allbgimages = document.getElementsByClassName('b-lazy-bg');
+                    for (var i = 0; i < allbgimages.length; i++) {
+                        if (allbgimages[i].getAttribute('data-background-src')) {
+                            bgSrc = allbgimages[i].getAttribute('data-background-src');
+                            //If the bgSrc string ends with a file extension, use ? instead of &
+                            startChar = ((new RegExp("\\.[A-z]{3,4}$").test(bgSrc)) ? "?" : "&");
+                            if (webpSupport) { // If webp support is detected, serve webp
+                                allbgimages[i].setAttribute('style', "background-image:url(" + bgSrc + startChar + "format=webp&quality=70);");
+                            } else {
+                                allbgimages[i].setAttribute('style', "background-image:url(" + bgSrc + startChar + "format=jpg&quality=85);");
+                            }
+                        }
+                    }
+                });
+            };
+            var s = document.getElementsByTagName('script')[0];
+            s.parentNode.insertBefore(tk, s);
+        })();
+    </script>
+    <script defer type="text/javascript" src="/scripts/vendor/underscore-min.js"></script>
+    <script defer type="text/javascript" src="/scripts/vendor/modernizr.js"></script>
+    <script defer type="text/javascript" src="/scripts/vendor/respond.js"></script>
+    <script defer type="text/javascript" src="/scripts/vendor/lazysizes.min.js"></script>
+
+    <!-- Used for local forms validation (as well as legacy Umbraco use) -->
+    <script defer type="text/javascript" src="/scripts/validatePhoneNumberForForm.min.js"></script>
+    <script defer type="text/javascript" src="/scripts/vendor/mmenu/jquery.mmenu.all.min.js"></script>
+
+    
+    <script defer="defer" src="/scripts/vendor/sequence/imagesloaded.pkgd.min.js"></script>
+    <script defer="defer" src="/scripts/vendor/sequence/hammer.min.js"></script>
+    <script defer="defer" src="/scripts/vendor/sequence/sequence.min.js"></script>
+
+
+    <script defer type="text/javascript" src="/scripts/common.min.js"></script>
+    <script defer type="text/javascript" src="/scripts/alertBanners.js"></script>
+    <script defer type="text/javascript" src="/scripts/vendor/jquery.liquid-slider-0.1.min.js"></script>
+    <script defer type="text/javascript" src="/scripts/vendor/jquery-youtube.analytics.min.js"></script>
+    <script defer type="text/javascript" src="/scripts/vendor/responsive-tables.min.js"></script>
+    <script defer type="text/javascript" src="/scripts/smoothScroll.js"></script>
+
+       <script defer integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    
+    <script defer="defer" src="/scripts/vendor/fancybox/jquery.fancybox.min.js"></script>
+    <script defer="defer" src="/scripts/homepage.min.js"></script>
+
+
+    <!-- Since videos can be embedded in content, handlebars, moment, the hb template(s) AND the video-popup.js
+         must be included here globally. PW:RB -->
+    <script defer type="text/javascript" src="/scripts/vendor/handlebars-v2.0.0.min.js"></script>
+    <script defer type="text/javascript" src="/scripts/vendor/moment.min.js"></script>
+    <script defer type="text/javascript" src="/scripts/video-popup.min.js"></script>
+
+    <script type="text/x-handlebars-template" id="video-content-modal-template">
+        <div class="videoContentDisplayWrapper">
+            <a href="{{Url}}" class="video-content-modal" id="id-{{Id}}">
+                <img src="{{ThumbnailUrl}}" alt="{{Title}}" />
+                <span class="title">{{Title}}</span>
+                <span class="duration">{{Duration}}</span>
+            </a>
+            <div class="video-modal id-{{Id}}">
+                <iframe width="{{PopupWidth}}" height="{{PopupHeight}}" src="{{EmbedUrl}}" title="{{Title}}" data-progress="true" data-seek="true" />
+                {{{EmbedText}}}
+            </div>
+        </div>
+    </script>
+    <script type="text/x-handlebars-template" id="video-modal-template">
+        <ul class="media-list">
+            {{#each .}}
+            <li>
+                <a href="{{Url}}" id="id-{{Id}}" class="modal">
+                    <img src="{{ThumbnailUrl}}" alt="{{Title}}" />
+                    <span class="title">{{Title}}</span>
+                    <span class="duration">{{formatTimeSpan Duration "mm:ss"}}</span>
+                </a>
+                <div class="video-modal id-{{Id}}">
+                    <iframe width="560" height="315" src="{{EmbedUrl}}" title="{{Title}}" data-progress="true" data-seek="true"></iframe>
+                    {{{EmbedText}}}
+                </div>
+            </li>
+            {{/each}}
+        </ul>
+    </script>
+    
+
+    <script>
+        // Lazy load images, bg images, and video
+        var allimages = document.getElementsByClassName('b-lazy');
+        for (var i = 0; i < allimages.length; i++) {
+            if (allimages[i].getAttribute('data-src')) {
+                allimages[i].setAttribute('src', allimages[i].getAttribute('data-src'));
+            }
+        }
+
+        // Robust solution for loading iframes with lazysizes, basically just using intersection observer
+        var iframes = document.querySelectorAll('iframe[data-src]');
+        for (var i = 0; i < iframes.length; i++) {
+            iframes[i].addEventListener("lazybeforeunveil", function (e) {
+                e.preventDefault();
+                e.target.setAttribute('src', e.target.getAttribute('data-src'));
+            });
+        }
+
+        $(function () {
+
+            function lazyLoadResponsiveImages() {
+                var smallMediaQuery = window.matchMedia("(max-width: 767px)");
+                var tabletMediaQuery = window.matchMedia("(min-width: 767px) and (max-width: 991px)");
+                var desktopMediaQuery = window.matchMedia("(min-width: 991px) and (max-width: 10000px)");
+
+                if (tabletMediaQuery.matches) {
+                    var allimages = document.getElementsByClassName('b-lazy-tablet');
+                    for (var i = 0; i < allimages.length; i++) {
+                        if (allimages[i].getAttribute('data-src')) {
+                            allimages[i].setAttribute('src', allimages[i].getAttribute('data-src'));
+                        }
+                    }
+                }
+
+                if (smallMediaQuery.matches) {
+                    var allimages = document.getElementsByClassName('b-lazy-mobile');
+                    for (var i = 0; i < allimages.length; i++) {
+                        if (allimages[i].getAttribute('data-src')) {
+                            allimages[i].setAttribute('src', allimages[i].getAttribute('data-src'));
+                        }
+                    }
+                }
+
+                if (desktopMediaQuery.matches) {
+                    var allimages = document.getElementsByClassName('b-lazy-desktop');
+                    for (var i = 0; i < allimages.length; i++) {
+                        if (allimages[i].getAttribute('data-src')) {
+                            allimages[i].setAttribute('src', allimages[i].getAttribute('data-src'));
+                        }
+                    }
+
+                    var allvideosource = document.getElementsByTagName('source');
+                    for (var i = 0; i < allvideosource.length; i++) {
+                        if (allvideosource[i].getAttribute('data-src')) {
+                            allvideosource[i].setAttribute('src', allvideosource[i].getAttribute('data-src'));
+                            var video = allvideosource[i].parentElement;
+                            video.load();
+                        }
+                    }
+                }
+
+            }
+
+            lazyLoadResponsiveImages();
+            window.addEventListener("resize", lazyLoadResponsiveImages);
+
+        });
+    </script>
+
+    <script>
+        $(document).ready(function () {
+
+        function getCardsPerRow() {
+            if (window.innerWidth >= 1200) return 3; // Desktop (3 columns)
+            if (window.innerWidth >= 768) return 2; // Tablet (2 columns)
+            return 1; // Mobile (1 column)
+        }
+
+        function updateRowData() {
+            var cardsPerRow = getCardsPerRow();
+            $('.general-card-section').each(function () {
+                var $section = $(this);
+                $section.find('.card-item').each(function (index) {
+                    $(this).attr("data-row-index", Math.floor(index / cardsPerRow));
+                });
+            });
+        }
+
+        function resetAllFields() {
+            $(".collapse").each(function () {
+                var collapseInstance = new bootstrap.Collapse(this, { toggle: false });
+                collapseInstance.hide();
+            });
+
+            $(".toggle-link").each(function () {
+                $(this).find("span").text("See More");
+                $(this).find("i").removeClass("bi-chevron-up").addClass("bi-chevron-down");
+                $(this).attr("aria-expanded", "false");
+            });
+        }
+
+        function toggleShowMoreLessBtn(event) {
+            event.preventDefault(); // Prevent page jump on anchor click
+            var $cardItem = $(this).closest(".card-item");
+            var rowIndex = $cardItem.attr("data-row-index");
+
+            // Scope to the containing general-card-section
+            var $section = $cardItem.closest(".general-card-section");
+
+            var $rowItems = $section.find(`[data-row-index="${rowIndex}"]`);
+            var $rowButtons = $rowItems.find(".toggle-link");
+            var $rowFields = $rowItems.find(".collapse");
+            // Determine if the row is currently expanded by checking the first item
+            var isRowExpanded = $rowFields.first().hasClass("show");
+            console.info("Row is expanded", isRowExpanded);
+
+            // Toggle visibility of extra card fields for the entire row
+            $rowFields.each(function () {
+                var collapseInstance = new bootstrap.Collapse(this, { toggle: false });
+                if (isRowExpanded) {
+                    collapseInstance.hide();
+                } else {
+                    collapseInstance.show();
+                }
+            });
+
+            // Update button text and icon for all buttons in the row
+            $rowButtons.each(function () {
+                var $button = $(this);
+                if (isRowExpanded) {
+                    console.info("Box is open")
+                    $button.find("span").text("See More");
+                    $button.find("i").removeClass("bi-chevron-up").addClass("bi-chevron-down");
+                    $button.attr("aria-expanded", "false");
+                } else {
+                    console.info("Box is closed")
+                    $button.find("span").text("See Less");
+                    $button.find("i").removeClass("bi-chevron-down").addClass("bi-chevron-up");
+                    $button.attr("aria-expanded", "true");
+                }
+            });
+        }
+
+        updateRowData();
+        $(window).resize(function () {
+            updateRowData();
+            resetAllFields(); // Reset all fields on resize
+        });
+
+        $(".general-card-section .toggle-link").click(toggleShowMoreLessBtn);
+    });
+    </script>
+
+    <script type="text/javascript">
+        piAId = '697123';
+        piCId = '1989';
+        piHostname = 'pi.pardot.com';
+
+        (function () {
+            function async_load() {
+                var s = document.createElement('script'); s.type = 'text/javascript';
+                s.src = ('https:' == document.location.protocol ? 'https://pi' : 'http://cdn') + '.pardot.com/pd.js';
+                var c = document.getElementsByTagName('script')[0]; c.parentNode.insertBefore(s, c);
+            }
+            if (window.attachEvent) { window.attachEvent('onload', async_load); }
+            else { window.addEventListener('load', async_load, false); }
+        })();
+    </script>
+    <script defer async="async" src="/scripts/vendor/picturefill.min.js"></script>
+    
+    </body>
+
+</html>

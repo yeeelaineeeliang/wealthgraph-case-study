@@ -1,0 +1,762 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<title>Confident, independent frontline work · PATROL6</title><link rel="canonical" href="https://patrol6.com/"><meta name="description" content="Wearable AI assistance for frontline teams. Give your team clear guidance, help supervisors see the work, and reduce reporting time with Patrol6 and Report6."><meta property="og:type" content="website"><meta property="og:site_name" content="PATROL6"><meta property="og:locale" content="en_US"><meta property="og:title" content="Confident, independent frontline work · PATROL6"><meta property="og:description" content="Wearable AI assistance for frontline teams. Give your team clear guidance, help supervisors see the work, and reduce reporting time with Patrol6 and Report6."><meta property="og:url" content="https://patrol6.com/"><meta property="og:image" content="https://patrol6.com/assets/products/product-system-patrol6-v3.jpg"><meta property="og:image:width" content="1536"><meta property="og:image:height" content="1024"><meta property="og:image:alt" content="P1 body camera and BC1 Badge Cam on a pale desk in window light, in front of a monitor showing the Patrol6 live dashboard."><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://patrol6.com/#webpage","url":"https://patrol6.com/","name":"Confident, independent frontline work · PATROL6","description":"Wearable AI assistance for frontline teams. Give your team clear guidance, help supervisors see the work, and reduce reporting time with Patrol6 and Report6.","inLanguage":"en","isPartOf":{"@type":"WebSite","@id":"https://patrol6.com/#website","name":"PATROL6","url":"https://patrol6.com/"},"about":{"@id":"https://patrol6.com/#organization"}},{"@type":"Organization","@id":"https://patrol6.com/#organization","name":"PATROL6","url":"https://patrol6.com/","logo":{"@type":"ImageObject","url":"https://patrol6.com/assets/media-kit/patrol6-logo.png","width":1636,"height":364},"legalName":"PATROL6, Inc.","alternateName":["Patrol 6"],"email":"info@patrol6.com","description":"Wearable AI assistance for frontline teams. Give your team clear guidance, help supervisors see the work, and reduce reporting time with Patrol6 and Report6."},{"@type":"WebSite","@id":"https://patrol6.com/#website","name":"PATROL6","url":"https://patrol6.com/","alternateName":["Patrol 6"],"inLanguage":"en","publisher":{"@id":"https://patrol6.com/#organization"}}]}</script><link rel="icon" href="assets/brand/favicon-jakarta-6-v1.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-jakarta-6-v1-32.png"><link rel="stylesheet" href="typography.css?v=f4b50c8414"><link rel="stylesheet" href="base.css?v=9658b9a24b"><link rel="stylesheet" href="site.css?v=a17b85c23d"><link rel="stylesheet" href="layout-grid.css?v=f20cd6ed94"><link rel="stylesheet" href="baseline-type.css?v=f20cd6ed94"><script src="navigation.js?v=1dda71f2f1" defer></script><script src="analytics.js?v=bcac1753da" defer data-measurement-id="G-E7WC78TKD2" data-host="patrol6.com"></script>
+<link rel="stylesheet" href="homepage-assistance.css?v=4da92e842a"><link rel="stylesheet" href="shared-scene.css?v=5c9c47573b"><link rel="stylesheet" href="supervisor-slideshow.css?v=13c8af4a80"><script src="supervisor-slideshow.js?v=13c8af4a80" defer></script><script src="product-carousel.js?v=7a48895ae4" defer></script><script src="world-patrol.js?v=16033be9b8" defer></script><script src="world-callouts.js?v=2212f79c16" defer></script><link rel="stylesheet" href="how-diagram.css?v=dc66432883"><script src="how-diagram.js?v=dc66432883" defer></script><link rel="stylesheet" href="solutions-cards.css?v=d9e2497602"><link rel="stylesheet" href="testimonial-banner.css?v=cad0ae7ef7"><link rel="stylesheet" href="demo-request.css?v=0552c3ef0a"><script src="demo-request.js?v=0552c3ef0a" defer></script></head><body id="top">
+<header class="site-header home-header" data-responsive-header><div class="wrap header-inner">
+  <a class="brand brand-logo" href="index.html#top" aria-label="PATROL6 home"><span class="brand-mark"><span class="brand-word">PATROL</span><span class="brand-digit">6</span></span></a>
+  <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+    <a href="#top">Overview</a><a href="#wearables">Wearables</a><a href="#how">How it works</a>
+    <a href="#products">Products</a>
+    <a href="#solutions">Solutions</a>
+    <details class="login-menu" data-nav-dropdown>
+      <summary>Login <span class="login-chevron" aria-hidden="true"></span></summary>
+      <div class="login-menu__links"><a href="https://prod.patrol6.app/">Patrol6</a><a href="https://enterprise.report6.ai/auth/login/">Report6</a></div>
+    </details>
+  </nav>
+  <button class="button nav-contact" type="button" data-open-demo="navigation">Let’s talk</button>
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+</div></header><main><section class="hero home-hero"><div class="hero-stage">
+<figure class="hero-backdrop hero-photograph" data-imagery-plan="hero">
+<img class="hero-photo" src="assets/hero/hero-workers-polo-badge-original-faces-v1.webp?v=54d3ec00ea" width="1896" height="830" alt="A guard in a blue-and-black security polo with a chest-mounted P1 body camera talks with Maya wearing a horizontal BC1 Badge Cam in a sunlit lobby." fetchpriority="high" decoding="async">
+</figure><div class="wrap hero-layout"><div class="hero-copy">
+<p class="hero-category">Wearable AI assistance<span class="hero-category-break"> </span>for the work in front of you.</p>
+<div class="hero-copy-main">
+<h1>A frontline team<br>you can count on,<br><span class="soft-text">every shift.</span></h1>
+<p class="hero-lead">Give your team a clear understanding of the world they work in and the knowledge to act. Help team members get the job done right, give supervisors visibility, and cut reporting time.</p>
+<div class="actions"><a class="button" href="#why">See how it helps</a><a class="button secondary" href="#products">Explore the products</a></div>
+</div></div></div></div></section>
+<section class="benefits-section" aria-label="Key benefits"><div class="wrap">
+<nav class="outcome-strip" id="key-benefits" aria-label="Explore the benefits"><a href="#why"><span class="tiny-number" aria-hidden="true">01</span><span class="outcome-copy">See what’s happening</span></a><a href="#reporting"><span class="tiny-number" aria-hidden="true">02</span><span class="outcome-copy">Write reports faster</span></a><a href="#employee-support"><span class="tiny-number" aria-hidden="true">03</span><span class="outcome-copy">Speed up onboarding</span></a></nav>
+</div></section>
+<section class="section wearables-section" id="wearables"><div class="wrap">
+  <div class="section-heading">
+    <div><p class="eyebrow">Cameras + app</p><h2>Wear it.<br>Or use your phone.</h2><p class="wearables-introduction">Bring the team’s knowledge into the work and bring what you discover back to the team.</p></div>
+  </div>
+  <div class="product-scroll-scene" data-product-scroll>
+  <div class="product-scroll-pin">
+  <div class="wearable-grid" data-product-carousel role="group" aria-label="Cameras and app">
+    <figure class="wearable-card product-hero-card" id="wearable-p1">
+      <div class="product-hero-frame">
+        <img class="product-hero-image" src="assets/products/product-hero-bodycam-white-v2.png" width="1122" height="1402" alt="P1 body camera standing upright, showing its lens, recording button, PATROL logo and red controls." loading="lazy" decoding="async">
+      </div>
+      <figcaption><h3>P1 body camera</h3>
+        <ul class="product-specs" role="list" aria-label="P1 body camera specifications">
+          <li>HD video + infrared night vision</li>
+          <li>IP67-rated protection</li>
+          <li>GPS, Wi-Fi + LTE</li>
+          <li>10+ hour replaceable battery</li>
+          <li>7 days of recall video</li>
+        </ul>
+      </figcaption>
+    </figure>
+    <figure class="wearable-card product-hero-card" id="wearable-badge">
+      <div class="product-hero-frame">
+        <img class="product-hero-image product-hero-image--badge" src="assets/products/product-hero-badge-white-v1.png" width="1122" height="1402" alt="BC1 Badge Cam in a three-quarter view, showing its name display, camera lens and top controls." loading="lazy" decoding="async">
+      </div>
+      <figcaption><h3>BC1 Badge Cam</h3>
+        <ul class="product-specs" role="list" aria-label="BC1 Badge Cam specifications">
+          <li>HD video recording</li>
+          <li>Clip-on name-badge design</li>
+          <li>GPS, Wi-Fi + LTE</li>
+          <li>Up to 10 hours of battery life</li>
+          <li>7 days of audio + snapshot recall</li>
+          <li>Weight: 63 g</li>
+        </ul>
+      </figcaption>
+    </figure>
+    <figure class="wearable-card product-hero-card" id="wearable-report6">
+      <div class="product-hero-frame">
+        <img class="product-hero-image product-hero-image--phone" src="assets/products/product-hero-report6-phone-architecture-v2.png" width="1122" height="1402" alt="A generic phone showing Report6 ready to capture an observation of a sunlit stone atrium with a sculptural curved staircase." loading="lazy" decoding="async">
+      </div>
+      <figcaption><h3>Report6 phone app</h3>
+        <ul class="product-specs" role="list" aria-label="Report6 phone app specifications">
+          <li>iPhone + Android</li>
+          <li>Voice, photos, video + GPS capture</li>
+          <li>Automatic report generation</li>
+          <li>Capture offline, sync later</li>
+          <li>PDF, DOCX + share links</li>
+        </ul>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="product-carousel-markers" role="group" aria-label="Choose a product" hidden>
+    <button type="button" aria-label="Show P1 body camera" aria-controls="wearable-p1" aria-current="true"><span aria-hidden="true"></span></button>
+    <button type="button" aria-label="Show BC1 Badge Cam" aria-controls="wearable-badge"><span aria-hidden="true"></span></button>
+    <button type="button" aria-label="Show Report6 phone app" aria-controls="wearable-report6"><span aria-hidden="true"></span></button>
+  </div>
+  </div>
+  </div>
+</div></section>
+
+<section class="section soft-section supervisor-support" id="why"><div class="wrap">
+  <div class="section-heading">
+    <div><p class="eyebrow">See what’s happening</p>
+      <h2>Your team is out there.<br>You need to know what’s happening.</h2>
+      <p class="supervisor-summary">See what’s been done, where help is needed, and who’s following through.</p>
+    </div>
+  </div>
+  <div class="supervisor-slideshow" data-supervisor-slideshow role="region" aria-roledescription="carousel" aria-label="Your team at work">
+<div class="supervisor-slideshow__viewport">
+<figure class="shared-scene supervisor-slideshow__slide" id="team-scene-a" data-scene-slide data-label="Shopping centre" role="group" aria-roledescription="slide" aria-label="1 of 3: Shopping centre">
+<div class="shared-scene__stage"><div class="shared-scene__photograph"><img src="assets/assistance/supervisor-comparison-a-scuffs.png" width="1774" height="887" loading="lazy" decoding="async" alt="An elevated view outside homeware shops: a lone guard walks her route with a visible body camera, a retail worker presses her wearable beside a seated customer through an open doorway, and another worker holds his phone upright to photograph scuff marks on the vertical panel of a closed wooden display cabinet.">
+<svg class="shared-scene__leaders" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true"><path d="M280 50H310V130L186 170.8"/><path d="M480 250V130L525.4 82.3"/><path d="M850 350V240L907.6 151.05"/></svg>
+<span class="shared-scene__marker" style="left:18.6%;top:34.16%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:52.54%;top:16.46%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:90.76%;top:30.21%" aria-hidden="true"></span>
+</div><svg class="supervisor-slideshow__mobile-leader" aria-hidden="true"><path/><circle r="4"/></svg><ol class="shared-scene__callouts" aria-label="What is happening">
+<li class="shared-scene__cue is-active-callout" data-scene-callout data-target-x="18.6" data-target-y="34.16" data-line-side="right" data-label="Guard on route" data-focus="0%" style="--cue-left:2%;--cue-top:2%">
+<div class="shared-scene__context"><span>East entrance</span><span class="shared-scene__time">Here now</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><strong>Checkpoint verified</strong></div>
+<div class="shared-scene__detail">Time at checkpoint · 1m 24s</div>
+</li>
+<li class="shared-scene__cue" data-scene-callout data-target-x="52.54" data-target-y="16.46" data-line-side="left" data-label="Retail assistance" data-focus="55%" style="--cue-left:39%;--cue-top:50%">
+<div class="shared-scene__context"><span>Homeware aisle</span><span class="shared-scene__time">Help requested</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 7v6" stroke-width="2.6"/><circle cx="12" cy="17" r="1.3" fill="#087c75" stroke="none"/></svg><strong>Assistance requested</strong></div>
+<div class="shared-scene__detail">Customer needs help</div>
+<div class="shared-scene__detail">First-aid responder assigned</div>
+</li>
+<li class="shared-scene__cue" data-scene-callout data-target-x="90.76" data-target-y="30.21" data-line-side="left" data-label="Maintenance repair assigned" data-focus="100%" style="--cue-left:72%;--cue-bottom:72px">
+<div class="shared-scene__context"><span>Homeware display</span><span class="shared-scene__time">Retail colleague</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4"/></svg><strong>“Ask maintenance to refinish this panel after closing.”</strong></div>
+<div class="shared-scene__detail">Assigned to maintenance</div>
+</li>
+</ol></div></figure>
+<figure class="shared-scene supervisor-slideshow__slide" id="team-scene-b" data-scene-slide data-label="Pop-up event" role="group" aria-roledescription="slide" aria-label="2 of 3: Pop-up event" hidden>
+<div class="shared-scene__stage"><div class="shared-scene__photograph"><img src="assets/assistance/supervisor-comparison-b-sign-frame.png" width="1774" height="887" loading="lazy" decoding="async" alt="An elevated view of a pop-up event courtyard: an event worker checks a visitor&#x27;s ticket, a single guard crouches to speak calmly with a lost child, and an event colleague photographs a sign holder with a clearly defined empty rectangular sign frame above two support legs.">
+<svg class="shared-scene__leaders" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true"><path d="M290 385H270V260L135.3 155"/><path d="M610 70H650V230H580L535.5 200.7"/><path d="M850 330V200L861.3 126.25"/></svg>
+<span class="shared-scene__marker" style="left:13.53%;top:31%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:53.55%;top:40.14%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:86.13%;top:25.25%" aria-hidden="true"></span>
+</div><svg class="supervisor-slideshow__mobile-leader" aria-hidden="true"><path/><circle r="4"/></svg><ol class="shared-scene__callouts" aria-label="What is happening">
+<li class="shared-scene__cue is-active-callout" data-scene-callout data-target-x="13.53" data-target-y="31" data-line-side="left" data-label="Event worker on shift" data-focus="0%" style="--cue-left:28%;--cue-bottom:72px">
+<div class="shared-scene__context"><span>Pop-up entrance</span><span class="shared-scene__time">Jordan</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><strong>On shift · 1h 15m</strong></div>
+<div class="shared-scene__detail">Started 09:00</div>
+</li>
+<li class="shared-scene__cue" data-scene-callout data-target-x="53.55" data-target-y="40.14" data-line-side="right" data-label="Lost-child incident" data-focus="55%" style="--cue-left:35%;--cue-top:3%">
+<div class="shared-scene__context"><span>Information point</span><span class="shared-scene__time">In progress</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></svg><strong>Lost-child incident</strong></div>
+<div class="shared-scene__detail">Guardian search underway</div>
+</li>
+<li class="shared-scene__cue" data-scene-callout data-target-x="86.13" data-target-y="25.25" data-line-side="left" data-label="Missing signage assigned" data-focus="100%" style="--cue-left:72%;--cue-bottom:104px">
+<div class="shared-scene__context"><span>Entrance junction</span><span class="shared-scene__time">Event colleague</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4"/></svg><strong>“Ask the event crew to replace this sign.”</strong></div>
+<div class="shared-scene__detail">Assigned to event crew</div>
+</li>
+</ol></div></figure>
+<figure class="shared-scene supervisor-slideshow__slide" id="team-scene-c" data-scene-slide data-label="Mixed-use building" role="group" aria-roledescription="slide" aria-label="3 of 3: Mixed-use building" hidden>
+<div class="shared-scene__stage"><div class="shared-scene__photograph"><img src="assets/assistance/supervisor-comparison-c-conversation.png" width="1774" height="887" loading="lazy" decoding="async" alt="An elevated view of a mixed-use building: a property manager and colleague inspect a door, an event worker requests assistance for a long queue where companions casually chat and some check phones, and a cleaner photographs a separate completed entrance-cleaning job.">
+<svg class="shared-scene__leaders" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true"><path d="M100 80V140L125.1 170.25"/><path d="M480 290V185L488.2 139.8"/><path d="M850 350V300L900.8 246.9"/></svg>
+<span class="shared-scene__marker" style="left:12.51%;top:34.05%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:48.82%;top:27.96%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:90.08%;top:49.38%" aria-hidden="true"></span>
+</div><svg class="supervisor-slideshow__mobile-leader" aria-hidden="true"><path/><circle r="4"/></svg><ol class="shared-scene__callouts" aria-label="What is happening">
+<li class="shared-scene__cue is-active-callout" data-scene-callout data-target-x="12.51" data-target-y="34.05" data-line-side="left" data-label="Inspection progress" data-focus="0%" style="--cue-left:2%;--cue-top:2%">
+<div class="shared-scene__context"><span>Building inspection</span><span class="shared-scene__time">In progress</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><strong>64 of 80 items checked</strong></div>
+<div class="shared-scene__detail">Report updating</div>
+</li>
+<li class="shared-scene__cue" data-scene-callout data-target-x="48.82" data-target-y="27.96" data-line-side="left" data-label="A queue around the corner" data-focus="55%" style="--cue-left:34%;--cue-top:56%">
+<div class="shared-scene__context"><span>Entrance queue</span><span class="shared-scene__time">Help requested</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 7v6" stroke-width="2.6"/><circle cx="12" cy="17" r="1.3" fill="#087c75" stroke="none"/></svg><strong>Queue around the corner</strong></div>
+<div class="shared-scene__detail">Sam · On the way</div>
+</li>
+<li class="shared-scene__cue" data-scene-callout data-target-x="90.08" data-target-y="49.38" data-line-side="left" data-label="Completed cleaning" data-focus="100%" style="--cue-left:68%;--cue-bottom:72px">
+<div class="shared-scene__context"><span>Entrance cleaning</span><span class="shared-scene__time">Charlie</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4v13H3Z"/><circle cx="12" cy="13" r="4"/></svg><strong>Entrance cleaned</strong></div>
+<div class="shared-scene__detail">Completion photo added</div>
+<div class="shared-scene__detail">Ready for verification</div>
+</li>
+</ol></div></figure>
+<div class="supervisor-slideshow__controls"><div class="supervisor-slideshow__markers" role="group" aria-label="Choose a slideshow step"></div></div>
+</div><span class="supervisor-slideshow__sr" data-slideshow-status aria-live="polite" aria-atomic="true"></span></div>
+
+  <div class="employee-support-grid">
+    <article class="employee-support-card" id="supervisor-coverage">
+      
+      <h3>See the checks<br>behind “done.”</h3>
+      <p>Verify completed work with routes and captured evidence, so you can answer the client without chasing the guard.</p>
+    </article>
+    <article class="employee-support-card" id="supervisor-response">
+      
+      <h3>Know where<br>help is needed.</h3>
+      <p>Use location and available footage to make informed decisions and direct help from the control room.</p>
+    </article>
+    <article class="employee-support-card" id="supervisor-followup">
+      
+      <h3>Know who’s on it.<br>See it through.</h3>
+      <p>Give findings an owner and track the follow-through. See what is open, what was done, and what still needs checking.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="section reporting-section" id="reporting"><div class="wrap">
+  <div class="section-heading">
+    <div><p class="eyebrow">Write reports faster</p>
+      <h2>The report shouldn’t become a second job.</h2>
+      <p class="reporting-summary">Turn captured work into detailed reports, ready to review and share.</p>
+    </div>
+  </div>
+  <div class="supervisor-slideshow reporting-slideshow" data-supervisor-slideshow data-auto-leaders role="region" aria-roledescription="carousel" aria-label="Reports from everyday work">
+<div class="supervisor-slideshow__viewport">
+<figure class="shared-scene supervisor-slideshow__slide" id="report-scene-b" data-scene-slide data-label="Office lobby" role="group" aria-roledescription="slide" aria-label="1 of 3: Office lobby">
+<div class="shared-scene__stage"><div class="shared-scene__photograph"><img src="assets/assistance/reporting-scene-b-office-lobby-v1.png" width="1774" height="887" loading="lazy" decoding="async" alt="In a public office lobby, a guard helps a visitor at reception, a property manager records observations during a door inspection with a facilities colleague, and two colleagues review a management summary. Passing visitors have subtle motion blur.">
+<svg class="shared-scene__leaders" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true"><path/><path/><path/></svg>
+<span class="shared-scene__marker" style="left:10.82%;top:39.12%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:56.43%;top:29.2%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:89.6%;top:41.6%" aria-hidden="true"></span>
+</div><svg class="supervisor-slideshow__mobile-leader" aria-hidden="true"><path/><circle r="4"/></svg><ol class="shared-scene__callouts" aria-label="Reports generated from this work">
+<li class="shared-scene__cue is-active-callout" data-scene-callout data-scene-id="R4" data-target-x="10.82" data-target-y="39.12" data-line-side="left" data-label="Reception incident report" data-focus="0%" style="--cue-left:2%;--cue-width:22%;--cue-top:2%">
+<div class="shared-scene__context"><span>Reception incident</span><span class="shared-scene__time">Generated</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8ZM14 3v5h5M8 12h8M8 16h6"/></svg><strong>Full incident report ready</strong></div>
+<div class="shared-scene__detail">Recorded details + timeline</div></li>
+<li class="shared-scene__cue" data-scene-callout data-scene-id="R5" data-target-x="56.43" data-target-y="29.2" data-line-side="left" data-label="Inspection report in progress" data-focus="60%" style="--cue-left:38%;--cue-width:24%;--cue-bottom:72px">
+<div class="shared-scene__context"><span>Building inspection</span><span class="shared-scene__time">In progress</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8ZM14 3v5h5M12 11v6m-3-3 3 3 3-3"/></svg><strong>PDF ready when you return</strong></div>
+<div class="shared-scene__detail">Observations + photos added as you walk</div></li>
+<li class="shared-scene__cue" data-scene-callout data-scene-id="R6" data-target-x="89.6" data-target-y="41.6" data-line-side="left" data-label="Property management summary" data-focus="100%" style="--cue-left:74%;--cue-width:24%;--cue-bottom:72px">
+<div class="shared-scene__context"><span>Management summary</span><span class="shared-scene__time">Ready to share</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8ZM14 3v5h5M8 12h8M8 16h6"/></svg><strong>Key findings, summarised</strong></div>
+<div class="shared-scene__detail">Overview + full inspection PDF</div></li>
+</ol></div></figure>
+<figure class="shared-scene supervisor-slideshow__slide" id="report-scene-a" data-scene-slide data-label="Clothing store" role="group" aria-roledescription="slide" aria-label="2 of 3: Clothing store" hidden>
+<div class="shared-scene__stage"><div class="shared-scene__photograph"><img src="assets/assistance/reporting-scene-a-clothing-store-v2.png" width="1774" height="887" loading="lazy" decoding="async" alt="Inside a clothing store, a guard and colleague speak calmly with a customer, two colleagues review a walkthrough report at a desk, and a manager reviews a summary at the service counter. A blurred pedestrian passes outside the window.">
+<svg class="shared-scene__leaders" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true"><path/><path/><path/></svg>
+<span class="shared-scene__marker" style="left:12.29%;top:31.79%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:63.98%;top:30.89%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:87.2%;top:35.51%" aria-hidden="true"></span>
+</div><svg class="supervisor-slideshow__mobile-leader" aria-hidden="true"><path/><circle r="4"/></svg><ol class="shared-scene__callouts" aria-label="Reports generated from this work">
+<li class="shared-scene__cue is-active-callout" data-scene-callout data-scene-id="R1" data-target-x="12.29" data-target-y="31.79" data-line-side="left" data-label="Security incident report" data-focus="0%" style="--cue-left:31%;--cue-width:22%;--cue-top:2%">
+<div class="shared-scene__context"><span>Incident report</span><span class="shared-scene__time">Generated</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8ZM14 3v5h5M8 12h8M8 16h6"/></svg><strong>Detailed report ready for review</strong></div>
+<div class="shared-scene__detail">Timeline + captured details</div></li>
+<li class="shared-scene__cue" data-scene-callout data-scene-id="R2" data-target-x="63.98" data-target-y="30.89" data-line-side="left" data-label="Walkthrough PDF" data-focus="68%" style="--cue-left:39%;--cue-width:24%;--cue-bottom:72px">
+<div class="shared-scene__context"><span>Store walkthrough</span><span class="shared-scene__time">PDF ready</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8ZM14 3v5h5M12 11v6m-3-3 3 3 3-3"/></svg><strong>Your observations, written up</strong></div>
+<div class="shared-scene__detail">Findings + photos · Ready to review</div></li>
+<li class="shared-scene__cue" data-scene-callout data-scene-id="R3" data-target-x="87.2" data-target-y="35.51" data-line-side="left" data-label="Store management summary" data-focus="100%" style="--cue-left:74%;--cue-width:24%;--cue-bottom:72px">
+<div class="shared-scene__context"><span>Store checks</span><span class="shared-scene__time">Summary ready</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8ZM14 3v5h5M8 12h8M8 16h6"/></svg><strong>Today’s checks, summarised</strong></div>
+<div class="shared-scene__detail">Key findings + full report</div></li>
+</ol></div></figure>
+<figure class="shared-scene supervisor-slideshow__slide" id="report-scene-c" data-scene-slide data-label="Mixed-use courtyard" role="group" aria-roledescription="slide" aria-label="3 of 3: Mixed-use courtyard" hidden>
+<div class="shared-scene__stage"><div class="shared-scene__photograph"><img src="assets/assistance/reporting-scene-c-courtyard-v2.png" width="1774" height="887" loading="lazy" decoding="async" alt="In a mixed-use courtyard, a guard returns a misplaced bag, a retail colleague photographs damaged books with a delivery driver who wears no body camera, and event colleagues review open issues beside an empty sign frame. One blurred passerby crosses the foreground.">
+<svg class="shared-scene__leaders" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true"><path/><path/><path/></svg>
+<span class="shared-scene__marker" style="left:19.62%;top:34.84%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:49.15%;top:23.34%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:86.81%;top:43.4%" aria-hidden="true"></span>
+</div><svg class="supervisor-slideshow__mobile-leader" aria-hidden="true"><path/><circle r="4"/></svg><ol class="shared-scene__callouts" aria-label="Reports generated from this work">
+<li class="shared-scene__cue is-active-callout" data-scene-callout data-scene-id="R7" data-target-x="19.62" data-target-y="34.84" data-line-side="left" data-label="Lost-property incident report" data-focus="0%" style="--cue-left:2%;--cue-width:24%;--cue-top:2%">
+<div class="shared-scene__context"><span>Lost property</span><span class="shared-scene__time">Generated</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8ZM14 3v5h5M8 12h8M8 16h6"/></svg><strong>Incident report ready</strong></div>
+<div class="shared-scene__detail">Recorded details + timeline</div></li>
+<li class="shared-scene__cue" data-scene-callout data-scene-id="R8" data-target-x="49.15" data-target-y="23.34" data-line-side="left" data-label="Damaged-delivery report" data-focus="50%" style="--cue-left:38%;--cue-width:24%;--cue-bottom:72px">
+<div class="shared-scene__context"><span>Damaged delivery</span><span class="shared-scene__time">Generated</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8ZM14 3v5h5M8 12h8M8 16h6"/></svg><strong>Detailed incident report ready</strong></div>
+<div class="shared-scene__detail">Photos + delivery observations</div></li>
+<li class="shared-scene__cue" data-scene-callout data-scene-id="R9" data-target-x="86.81" data-target-y="43.4" data-line-side="left" data-label="Event open issues" data-focus="100%" style="--cue-left:74%;--cue-width:24%;--cue-top:2%">
+<div class="shared-scene__context"><span>Event report</span><span class="shared-scene__time">Open issues</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg><strong>3 outstanding issues</strong></div>
+<div class="shared-scene__detail">Observations + supporting photos</div></li>
+</ol></div></figure>
+<div class="supervisor-slideshow__controls"><div class="supervisor-slideshow__markers" role="group" aria-label="Choose a reporting slideshow step"></div></div>
+</div><span class="supervisor-slideshow__sr" data-slideshow-status aria-live="polite" aria-atomic="true"></span></div>
+
+  <div class="employee-support-grid">
+    <article class="employee-support-card" id="reporting-capture">
+      <h3>Finish the incident.<br>The report is already there.</h3>
+      <p>Captured conversations, photos, and locations become a detailed incident report automatically. Review the account while the details are still fresh.</p>
+    </article>
+    <article class="employee-support-card" id="reporting-draft">
+      <h3>Return from the walkthrough.<br>Your PDF is ready.</h3>
+      <p>As you record observations, Report6 organises the findings and photos into a complete inspection PDF, ready when you return to your desk.</p>
+    </article>
+    <article class="employee-support-card" id="reporting-share">
+      <h3>Keep management informed.<br>Without another write-up.</h3>
+      <p>Share the full report or a concise summary of findings and open issues. Keep management informed without preparing a separate account.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="section soft-section employee-support" id="employee-support"><div class="wrap">
+  <div class="section-heading">
+    <div><p class="eyebrow">Speed up onboarding</p>
+      <h2>Confident, independent work.</h2>
+      <p class="employee-summary">Give people guidance for the task, context for the next step, and feedback to keep improving.</p>
+    </div>
+  </div>
+  <div class="supervisor-slideshow employee-slideshow" data-supervisor-slideshow data-auto-leaders role="region" aria-roledescription="carousel" aria-label="Guidance for independent work">
+<div class="supervisor-slideshow__viewport">
+<figure class="shared-scene supervisor-slideshow__slide" id="work-scene-a" data-scene-slide data-label="Department store" role="group" aria-roledescription="slide" aria-label="1 of 3: Department store">
+<div class="shared-scene__stage"><div class="shared-scene__photograph"><img src="assets/assistance/work-scene-a-department-store-v1.png" width="1774" height="887" loading="lazy" decoding="async" alt="Inside a department store, a lone guard checks reception passes, a retail colleague helps a customer with a return, and another colleague reads her personal shift feedback. A blurred pedestrian passes outside.">
+<svg class="shared-scene__leaders" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true"><path/><path/><path/></svg>
+<span class="shared-scene__marker" style="left:22.1%;top:29.2%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:49.78%;top:29.99%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:88.61%;top:32.24%" aria-hidden="true"></span>
+</div><svg class="supervisor-slideshow__mobile-leader" aria-hidden="true"><path/><circle r="4"/></svg><ol class="shared-scene__callouts" aria-label="Guidance and feedback for this work">
+<li class="shared-scene__cue is-active-callout" data-scene-callout data-scene-id="W1" data-target-x="22.1" data-target-y="29.2" data-line-side="left" data-label="Reception post orders" data-focus="7%" style="--cue-left:2%;--cue-width:28%;--cue-bottom:72px">
+<div class="shared-scene__context"><span>Guard</span><span class="shared-scene__time">Reception</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4"/></svg><strong>“I forgot again—what do I check before reception closes?”</strong></div>
+<div class="shared-scene__detail">Assistant: “Check the visitor register and note any unreturned passes.”</div>
+<div class="shared-scene__detail">Post orders · Reception</div>
+</li>
+<li class="shared-scene__cue" data-scene-callout data-scene-id="W2" data-target-x="49.78" data-target-y="29.99" data-line-side="left" data-label="Returns policy guidance" data-focus="53%" style="--cue-left:34%;--cue-width:30%;--cue-top:51%">
+<div class="shared-scene__context"><span>Assistant</span><span class="shared-scene__time">Returns policy</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4"/></svg><strong>“Returns are accepted within 30 days with proof of purchase.”</strong></div>
+<div class="shared-scene__detail">Store returns policy</div>
+</li>
+<li class="shared-scene__cue" data-scene-callout data-scene-id="W3" data-target-x="88.61" data-target-y="32.24" data-line-side="left" data-label="Personal shift feedback" data-focus="100%" style="--cue-left:68%;--cue-width:30%;--cue-top:2%">
+<div class="shared-scene__context"><span>Personal feedback</span><span class="shared-scene__time">Shift complete</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8ZM14 3v5h5M8 12h8M8 16h6"/></svg><strong>Your feedback report is ready</strong></div>
+<div class="shared-scene__detail">Based on today’s customer interactions</div>
+</li>
+</ol></div></figure>
+<figure class="shared-scene supervisor-slideshow__slide" id="work-scene-b" data-scene-slide data-label="Office service area" role="group" aria-roledescription="slide" aria-label="2 of 3: Office service area" hidden>
+<div class="shared-scene__stage"><div class="shared-scene__photograph"><img src="assets/assistance/work-scene-b-office-service-area-v2.png" width="1774" height="887" loading="lazy" decoding="async" alt="In an office service area, a lone guard checks uncollected parcels, a maintenance worker compares a repair photo with a door closer, and two colleagues check and photograph a completed cabinet repair. An office worker walks past with subtle motion blur.">
+<svg class="shared-scene__leaders" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true"><path/><path/><path/></svg>
+<span class="shared-scene__marker" style="left:12.4%;top:31%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:54.68%;top:31.34%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:80.33%;top:46.79%" aria-hidden="true"></span>
+</div><svg class="supervisor-slideshow__mobile-leader" aria-hidden="true"><path/><circle r="4"/></svg><ol class="shared-scene__callouts" aria-label="Guidance and feedback for this work">
+<li class="shared-scene__cue is-active-callout" data-scene-callout data-scene-id="W4" data-target-x="12.4" data-target-y="31" data-line-side="left" data-label="Mailroom checkpoint guidance" data-focus="0%" style="--cue-left:2%;--cue-width:29%;--cue-bottom:72px">
+<div class="shared-scene__context"><span>Assistant</span><span class="shared-scene__time">Mailroom</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4"/></svg><strong>“Check for uncollected parcels. Record anything left overnight.”</strong></div>
+<div class="shared-scene__detail">Post orders · Mailroom</div>
+</li>
+<li class="shared-scene__cue" data-scene-callout data-scene-id="W5" data-target-x="54.68" data-target-y="31.34" data-line-side="left" data-label="Door closer repair details" data-focus="58%" style="--cue-left:22%;--cue-width:22%;--cue-top:2%">
+<div class="shared-scene__context"><span>Repair details</span><span class="shared-scene__time">Assigned to you</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l1.5 1.5L7 4M10 6h11M3 13l1.5 1.5L7 11M10 13h11M3 20l1.5 1.5L7 18M10 20h11"/></svg><strong>Door closer needs adjustment</strong></div>
+<div class="shared-scene__detail">Level 2 · West corridor</div>
+<div class="shared-scene__detail">Reported photo + issue description</div>
+</li>
+<li class="shared-scene__cue" data-scene-callout data-scene-id="W6" data-target-x="80.33" data-target-y="46.79" data-line-side="left" data-label="Repair completion photo" data-focus="100%" style="--cue-left:70%;--cue-width:28%;--cue-bottom:72px">
+<div class="shared-scene__context"><span>Repair completed</span><span class="shared-scene__time">Photo added</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h4l2-3h4l2 3h4v13H4ZM15.5 13a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0"/></svg><strong>Ready for verification</strong></div>
+<div class="shared-scene__detail">Completion photo added</div>
+</li>
+</ol></div></figure>
+<figure class="shared-scene supervisor-slideshow__slide" id="work-scene-c" data-scene-slide data-label="Event foyer" role="group" aria-roledescription="slide" aria-label="3 of 3: Event foyer" hidden>
+<div class="shared-scene__stage"><div class="shared-scene__photograph"><img src="assets/assistance/work-scene-c-event-foyer-no-devices-v2.png" width="1774" height="887" loading="lazy" decoding="async" alt="Before an event opens, two hosts prepare registration, a guard guides a visitor to the lift, and an event worker checks an assignment while a colleague installs the directional sign. One staff member walks through the background with motion blur.">
+<svg class="shared-scene__leaders" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true"><path/><path/><path/></svg>
+<span class="shared-scene__marker" style="left:15.67%;top:36.98%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:50.06%;top:37.88%" aria-hidden="true"></span>
+<span class="shared-scene__marker" style="left:80.4%;top:42.4%" aria-hidden="true"></span>
+</div><svg class="supervisor-slideshow__mobile-leader" aria-hidden="true"><path/><circle r="4"/></svg><ol class="shared-scene__callouts" aria-label="Guidance and feedback for this work">
+<li class="shared-scene__cue is-active-callout" data-scene-callout data-scene-id="W7" data-target-x="15.67" data-target-y="36.98" data-line-side="left" data-label="Event opening checklist" data-focus="0%" style="--cue-left:2%;--cue-width:29%;--cue-bottom:72px">
+<div class="shared-scene__context"><span>Assistant</span><span class="shared-scene__time">Opening checklist</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4"/></svg><strong>“Check the signs. Keep the accessible route clear.”</strong></div>
+<div class="shared-scene__detail">Venue opening procedure</div>
+</li>
+<li class="shared-scene__cue" data-scene-callout data-scene-id="W8" data-target-x="50.06" data-target-y="37.88" data-line-side="left" data-label="Step-free visitor guidance" data-focus="54%" style="--cue-left:33%;--cue-width:30%;--cue-top:2%">
+<div class="shared-scene__context"><span>Assistant</span><span class="shared-scene__time">Visitor guidance</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4"/></svg><strong>“Use the lift beside reception for the auditorium.”</strong></div>
+<div class="shared-scene__detail">Venue access guide</div>
+</li>
+<li class="shared-scene__cue" data-scene-callout data-scene-id="W9" data-target-x="80.4" data-target-y="42.4" data-line-side="left" data-label="Assigned event setup" data-focus="100%" style="--cue-left:72%;--cue-width:26%;--cue-bottom:72px">
+<div class="shared-scene__context"><span>Assigned to you</span><span class="shared-scene__time">Before doors open</span></div>
+<div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l1.5 1.5L7 4M10 6h11M3 13l1.5 1.5L7 11M10 13h11M3 20l1.5 1.5L7 18M10 20h11"/></svg><strong>Install the missing directional sign</strong></div>
+<div class="shared-scene__detail">Registration entrance</div>
+<div class="shared-scene__detail">Observation photo + location</div>
+</li>
+</ol></div></figure>
+<div class="supervisor-slideshow__controls"><div class="supervisor-slideshow__markers" role="group" aria-label="Choose a slideshow step"></div></div>
+</div><span class="supervisor-slideshow__sr" data-slideshow-status aria-live="polite" aria-atomic="true"></span></div>
+
+  <div class="employee-support-grid">
+    <article class="employee-support-card" id="onboarding">
+      
+      <h3>Give a new team member<br>a clear next step.</h3>
+      <p>Speed up onboarding with approved procedures and reminders, helping new hires work independently with fewer repeated instructions from colleagues.</p>
+    </article>
+    <article class="employee-support-card" id="work-questions">
+      
+      <h3>Ask the wearable.<br>Get guidance for this site.</h3>
+      <p>Ask questions while you work. Answers grounded in site procedures and post orders support clearer decisions and fewer routine calls.</p>
+    </article>
+    <article class="employee-support-card" id="shift-feedback">
+      
+      <h3>See what went well.<br>Know what to improve.</h3>
+      <p>Automatic feedback after each shift highlights what went well and what to improve in your captured work. Add context or correct the record.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="testimonial-banner" id="testimonial-reporting" aria-label="Customer testimonial">
+<div class="wrap testimonial-banner__band">
+<figure class="testimonial-banner__inner">
+<div class="testimonial-banner__label">From the field</div>
+<blockquote class="testimonial-banner__quote"><span class="testimonial-banner__mark" aria-hidden="true">“</span><p class="testimonial-banner__text">Across our portfolio, we need to know our properties are being looked after, not just hope they are. With PATROL6, we can see exactly what our security partners are doing on site. It’s given us a level of accountability we can count on.</p></blockquote>
+<figcaption class="testimonial-banner__attribution"><span class="testimonial-banner__name">Paul Asher</span><span class="testimonial-banner__company">VP of Property Management, Vestar</span></figcaption>
+</figure></div></section>
+<section class="section visual-section physical-world" id="world" aria-label="Connected Community">
+  <div class="wrap world-heading">
+    <h2 class="visual-tagline">Connected Community.</h2>
+    <div class="world-description">
+      <p>Bring people together to keep a place running well. Share observations, solve problems, and build a common understanding of the work.</p>
+      <p>As people come and go, that knowledge stays—helping everyone pick up where others left off.</p>
+    </div>
+  </div>
+  <figure class="world-map" data-imagery-plan="world">
+    <picture>
+      <source media="(max-width: 800px)" srcset="assets/illustrations/property-map-portrait-green-v2.png" width="1024" height="1536">
+      <img src="assets/illustrations/property-map-green-v2.png" width="1942" height="809" alt="Light gray overhead map of an outdoor property, with muted green trees and shrubs, connected buildings, paths and a courtyard. An open store floor plan shows shelving aisles and a checkout counter." loading="lazy" decoding="async">
+    </picture>
+    <svg class="world-map__patrol" viewBox="0 0 1942 809" preserveAspectRatio="xMidYMid meet" aria-hidden="true" hidden>
+      <defs>
+        <!-- Crown interiors in the original map coordinates. Keep the soft leaf
+             fringe and existing ground shadows in the background image. -->
+        <clipPath id="world-map-canopies" clipPathUnits="userSpaceOnUse">
+          <!-- West buildings and the trees overhanging their sidewalks. -->
+          <ellipse cx="213" cy="96" rx="57" ry="58"/>
+          <ellipse cx="329" cy="83" rx="22" ry="23"/>
+          <ellipse cx="259" cy="173" rx="21" ry="22"/>
+          <ellipse cx="150" cy="220" rx="38" ry="38"/>
+          <ellipse cx="267" cy="296" rx="20" ry="22"/>
+          <ellipse cx="123" cy="369" rx="61" ry="62"/>
+          <ellipse cx="106" cy="657" rx="48" ry="49"/>
+          <ellipse cx="281" cy="716" rx="22" ry="22"/>
+          <ellipse cx="689" cy="464" rx="20" ry="22"/>
+          <ellipse cx="830" cy="709" rx="45" ry="45"/>
+          <!-- Store, courtyard and northern boundary. -->
+          <ellipse cx="761" cy="100" rx="48" ry="48"/>
+          <ellipse cx="901" cy="289" rx="31" ry="32"/>
+          <ellipse cx="982" cy="589" rx="44" ry="44"/>
+          <ellipse cx="1079" cy="603" rx="22" ry="22"/>
+          <ellipse cx="1235" cy="704" rx="43" ry="44"/>
+          <ellipse cx="1331" cy="461" rx="35" ry="35"/>
+          <ellipse cx="1446" cy="65" rx="46" ry="47"/>
+          <ellipse cx="1534" cy="101" rx="49" ry="51"/>
+          <ellipse cx="1607" cy="118" rx="19" ry="20"/>
+          <!-- East drive and parking area. -->
+          <ellipse cx="1867" cy="169" rx="37" ry="39"/>
+          <ellipse cx="1756" cy="429" rx="18" ry="19"/>
+          <ellipse cx="1877" cy="620" rx="34" ry="35"/>
+          <ellipse cx="1778" cy="687" rx="49" ry="48"/>
+        </clipPath>
+        <clipPath id="world-map-store-fixtures" clipPathUnits="userSpaceOnUse">
+          <rect x="1352" y="241" width="18" height="171"/>
+        </clipPath>
+        <clipPath id="world-map-register" clipPathUnits="userSpaceOnUse">
+          <path d="M1238 348 H1259 L1266 356 V364 H1313 L1323 374 V402 H1228 L1217 392 V364 H1238 Z"/>
+        </clipPath>
+        <clipPath id="world-map-portrait-store" clipPathUnits="userSpaceOnUse">
+          <rect x="936" y="112" width="440" height="310"/>
+          <rect x="1100" y="408" width="125" height="65"/>
+        </clipPath>
+        <clipPath id="world-map-portrait-canopies" clipPathUnits="userSpaceOnUse">
+          <ellipse cx="185" cy="103" rx="56" ry="56"/>
+          <ellipse cx="275" cy="80" rx="26" ry="26"/>
+          <ellipse cx="699" cy="104" rx="29" ry="29"/>
+          <ellipse cx="919" cy="116" rx="42" ry="42"/>
+          <ellipse cx="181" cy="239" rx="20" ry="20"/>
+          <ellipse cx="175" cy="190" rx="13" ry="13"/>
+          <ellipse cx="242" cy="338" rx="16" ry="16"/>
+          <ellipse cx="242" cy="372" rx="16" ry="16"/>
+          <ellipse cx="244" cy="400" rx="14" ry="14"/>
+          <ellipse cx="244" cy="431" rx="14" ry="14"/>
+          <ellipse cx="772" cy="302" rx="32" ry="32"/>
+          <ellipse cx="756" cy="354" rx="13" ry="13"/>
+          <ellipse cx="260" cy="515" rx="22" ry="22"/>
+          <ellipse cx="311" cy="526" rx="17" ry="17"/>
+          <ellipse cx="346" cy="527" rx="15" ry="15"/>
+          <ellipse cx="384" cy="525" rx="14" ry="14"/>
+          <ellipse cx="557" cy="529" rx="16" ry="16"/>
+          <ellipse cx="596" cy="528" rx="16" ry="16"/>
+          <ellipse cx="662" cy="538" rx="43" ry="43"/>
+          <ellipse cx="821" cy="522" rx="37" ry="37"/>
+          <ellipse cx="880" cy="474" rx="21" ry="21"/>
+          <ellipse cx="93" cy="642" rx="37" ry="37"/>
+          <ellipse cx="437" cy="657" rx="22" ry="22"/>
+          <ellipse cx="450" cy="722" rx="17" ry="17"/>
+          <ellipse cx="96" cy="730" rx="18" ry="18"/>
+          <ellipse cx="96" cy="771" rx="18" ry="18"/>
+          <ellipse cx="106" cy="811" rx="14" ry="14"/>
+          <ellipse cx="108" cy="845" rx="13" ry="13"/>
+          <ellipse cx="109" cy="878" rx="14" ry="14"/>
+          <ellipse cx="88" cy="933" rx="37" ry="37"/>
+          <ellipse cx="466" cy="911" rx="18" ry="18"/>
+          <ellipse cx="466" cy="874" rx="14" ry="14"/>
+          <ellipse cx="848" cy="697" rx="48" ry="48"/>
+          <ellipse cx="604" cy="805" rx="15" ry="15"/>
+          <ellipse cx="597" cy="854" rx="15" ry="15"/>
+          <ellipse cx="620" cy="976" rx="20" ry="20"/>
+          <ellipse cx="676" cy="979" rx="17" ry="17"/>
+          <ellipse cx="865" cy="953" rx="22" ry="22"/>
+          <ellipse cx="867" cy="889" rx="15" ry="15"/>
+          <ellipse cx="863" cy="842" rx="16" ry="16"/>
+          <ellipse cx="129" cy="1021" rx="20" ry="20"/>
+          <ellipse cx="92" cy="1079" rx="14" ry="14"/>
+          <ellipse cx="88" cy="1117" rx="13" ry="13"/>
+          <ellipse cx="462" cy="1022" rx="20" ry="20"/>
+          <ellipse cx="510" cy="1246" rx="22" ry="22"/>
+          <ellipse cx="487" cy="1326" rx="48" ry="48"/>
+          <ellipse cx="89" cy="1361" rx="50" ry="50"/>
+          <ellipse cx="167" cy="1317" rx="18" ry="18"/>
+          <ellipse cx="210" cy="1318" rx="18" ry="18"/>
+          <ellipse cx="258" cy="1314" rx="13" ry="13"/>
+          <ellipse cx="772" cy="1193" rx="53" ry="53"/>
+          <ellipse cx="851" cy="1177" rx="22" ry="22"/>
+          <ellipse cx="931" cy="1155" rx="42" ry="42"/>
+          <ellipse cx="878" cy="1226" rx="21" ry="21"/>
+          <ellipse cx="930" cy="1319" rx="26" ry="26"/>
+          <ellipse cx="926" cy="1385" rx="42" ry="42"/>
+        </clipPath>
+      </defs>
+      <!-- Preserve the original store and interior animation in the portrait plan. -->
+      <image class="world-map__portrait" href="assets/illustrations/property-map-green-v2.png" width="1942" height="809" clip-path="url(#world-map-portrait-store)" transform="translate(-663 57)"/>
+      <!-- Move the register forward to open the aisle behind it. Reuse nearby
+           floor pixels and the original fixture, preserving the map's light. -->
+      <svg data-store-space="0" x="1215" y="345" width="111" height="60" viewBox="1185 345 28 60" preserveAspectRatio="none" overflow="hidden">
+        <image href="assets/illustrations/property-map-green-v2.png" width="1942" height="809"/>
+      </svg>
+      <path class="world-map__route"/>
+      <path class="world-map__trail"/>
+      <g class="world-map__checkpoints">
+        <circle class="world-map__checkpoint" data-guard-checkpoint="west-corner" data-segment="5" data-progress="0.5" data-portrait-segment="4" data-portrait-progress="0.5909090909090909" r="16"/>
+        <circle class="world-map__checkpoint" data-guard-checkpoint="store-northwest" data-segment="10" data-progress="0.5" data-portrait-segment="9" data-portrait-progress="0.5" r="16"/>
+        <circle class="world-map__checkpoint" data-guard-checkpoint="east-passage" data-segment="13" data-progress="0.68" data-portrait-segment="12" data-portrait-progress="0.7" r="16"/>
+      </g>
+      <g class="world-map__guard">
+        <g class="world-map__pulse"><circle r="30"/><circle r="30"/></g>
+        <g class="world-map__guard-size">
+          <svg class="world-map__sprite" x="-44" y="-44" width="88" height="88" overflow="hidden" viewBox="0 0 128 128">
+            <g class="world-map__clip" data-patrol-clip="walk">
+              <image class="world-map__cast-shadow" href="assets/illustrations/guard-walk-color-v4-shadow.png" width="1024" height="1024"/>
+              <image href="assets/illustrations/guard-walk-color-v4.png" width="1024" height="1024"/>
+            </g>
+            <g class="world-map__clip" data-patrol-clip="turn" hidden>
+              <image class="world-map__cast-shadow" data-desktop-src="assets/illustrations/guard-route-turns-color-v3-shadow.png" data-portrait-src="assets/illustrations/guard-route-turns-portrait-color-v3-shadow.png" data-desktop-width="768" data-desktop-height="12800" data-portrait-width="1024" data-portrait-height="8192" width="768" height="12800"/>
+              <image data-desktop-src="assets/illustrations/guard-route-turns-color-v3.png" data-portrait-src="assets/illustrations/guard-route-turns-portrait-color-v3.png" data-desktop-width="768" data-desktop-height="12800" data-portrait-width="1024" data-portrait-height="8192" width="768" height="12800"/>
+            </g>
+            <g class="world-map__clip" data-patrol-clip="look" hidden>
+              <image class="world-map__cast-shadow" data-desktop-src="assets/illustrations/guard-checkpoints-color-v2-shadow.png" data-portrait-src="assets/illustrations/guard-checkpoints-portrait-color-v3-shadow.png" data-desktop-width="384" data-desktop-height="7552" data-portrait-width="384" data-portrait-height="7552" width="384" height="7552"/>
+              <image data-desktop-src="assets/illustrations/guard-checkpoints-color-v2.png" data-portrait-src="assets/illustrations/guard-checkpoints-portrait-color-v3.png" data-desktop-width="384" data-desktop-height="7552" data-portrait-width="384" data-portrait-height="7552" width="384" height="7552"/>
+            </g>
+          </svg>
+        </g>
+      </g>
+      <g class="world-map__customer" transform="translate(1264 323)" hidden>
+        <svg class="world-map__customer-sprite" x="-44" y="-44" width="88" height="88" overflow="hidden" viewBox="0 0 128 128">
+          <image class="world-map__cast-shadow" href="assets/illustrations/store-customer-color-v3-shadow.png" width="1024" height="3072"/>
+          <image href="assets/illustrations/store-customer-color-v3.png" width="1024" height="3072"/>
+        </svg>
+      </g>
+      <g class="world-map__walker" transform="translate(1784 335)" hidden>
+        <g class="world-map__pulse"><circle r="30"/><circle r="30"/></g>
+        <svg class="world-map__walker-sprite" x="-44" y="-44" width="88" height="88" overflow="hidden" viewBox="0 0 128 128">
+          <image class="world-map__cast-shadow" href="assets/illustrations/property-walker-color-v3-shadow.png" width="1024" height="3968"/>
+          <image href="assets/illustrations/property-walker-color-v3.png" width="1024" height="3968"/>
+        </svg>
+      </g>
+      <g class="world-map__worker" transform="translate(270 246)" hidden>
+        <g class="world-map__pulse"><circle r="30"/><circle r="30"/></g>
+        <svg class="world-map__worker-sprite" x="-44" y="-44" width="88" height="88" overflow="hidden" viewBox="0 0 128 128">
+          <image class="world-map__cast-shadow" href="assets/illustrations/device-worker-color-v2-shadow.png" width="1024" height="3584"/>
+          <image href="assets/illustrations/device-worker-color-v2.png" width="1024" height="3584"/>
+        </svg>
+      </g>
+      <image href="assets/illustrations/property-map-green-v2.png" x="0" y="0" width="1942" height="809" clip-path="url(#world-map-register)" data-store-space="-24" transform="translate(0 -24)"/>
+      <!-- Paint the retail worker above the register so it cannot cover her. -->
+      <g class="world-map__retail" transform="translate(1264 389)" hidden>
+        <g class="world-map__pulse"><circle r="30"/><circle r="30"/></g>
+        <svg class="world-map__retail-sprite" x="-44" y="-44" width="88" height="88" overflow="hidden" viewBox="0 0 128 128">
+          <image class="world-map__cast-shadow" href="assets/illustrations/retail-worker-color-v3-shadow.png" width="1024" height="2560"/>
+          <image href="assets/illustrations/retail-worker-color-v3.png" width="1024" height="2560"/>
+        </svg>
+      </g>
+      <image href="assets/illustrations/property-map-green-v2.png" x="0" y="0" width="1942" height="809" clip-path="url(#world-map-store-fixtures)" data-store-space="0"/>
+      <!-- Reuse the same pixels above the patrol; no second map download or
+           resampling, and both the walker and his shadow pass under the trees. -->
+      <image class="world-map__canopies world-map__landscape" href="assets/illustrations/property-map-green-v2.png" x="0" y="0" width="1942" height="809" clip-path="url(#world-map-canopies)"/>
+      <image class="world-map__canopies world-map__portrait" href="assets/illustrations/property-map-portrait-green-v2.png" width="1024" height="1536" clip-path="url(#world-map-portrait-canopies)"/>
+    </svg>
+    <svg class="world-map__leader" aria-hidden="true" hidden><path/></svg>
+    <div class="world-map__people" role="group" aria-label="Explore the people on this site">
+      <button class="world-map__person" type="button" data-world-person="guard" aria-label="Security guard: explore site knowledge" aria-controls="world-person-callout" aria-expanded="false" title="Security guard" hidden></button>
+      <button class="world-map__person" type="button" data-world-person="retail" aria-label="Retail colleague: explore site knowledge" aria-controls="world-person-callout" aria-expanded="false" title="Retail colleague" hidden></button>
+      <button class="world-map__person" type="button" data-world-person="walker" aria-label="Property manager: explore site knowledge" aria-controls="world-person-callout" aria-expanded="false" title="Property manager" hidden></button>
+      <button class="world-map__person" type="button" data-world-person="worker" aria-label="Maintenance colleague: explore site knowledge" aria-controls="world-person-callout" aria-expanded="false" title="Maintenance colleague" hidden></button>
+      <button class="world-map__person" type="button" data-world-person="customer" aria-label="Customer: explore site knowledge" aria-controls="world-person-callout" aria-expanded="false" title="Customer" hidden></button>
+    </div>
+    <aside class="shared-scene__cue world-map__callout" id="world-person-callout" aria-label="Site knowledge" hidden>
+      <button class="world-map__callout-close" type="button" aria-label="Close person details"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m6 6 8 8m0-8-8 8"/></svg></button>
+      <div aria-live="polite" aria-atomic="true">
+        <div data-world-panel="guard" hidden>
+          <div class="shared-scene__context"><span>Security</span><span class="shared-scene__time">Post orders</span></div>
+          <div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4"/></svg><strong>“What do I check here?”</strong></div>
+          <div class="shared-scene__detail">Site instructions + previous patrol findings</div>
+          <div class="shared-scene__detail">Ready for the next guard on this route.</div>
+        </div>
+        <div data-world-panel="retail" hidden>
+          <div class="shared-scene__context"><span>Retail</span><span class="shared-scene__time">Returns policy</span></div>
+          <div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4"/></svg><strong>“Returns within 30 days.”</strong></div>
+          <div class="shared-scene__detail">With proof of purchase · Approved store policy</div>
+          <div class="shared-scene__detail">The same guidance for every colleague.</div>
+        </div>
+        <div data-world-panel="walker" hidden>
+          <div class="shared-scene__context"><span>Property manager</span><span class="shared-scene__time">Walkthrough</span></div>
+          <div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8ZM14 3v5h5M8 12h8M8 16h6"/></svg><strong>Walkthrough report ready</strong></div>
+          <div class="shared-scene__detail">Generated from photos, locations + findings.</div>
+          <div class="shared-scene__detail">Site history for whoever visits next.</div>
+        </div>
+        <div data-world-panel="worker" hidden>
+          <div class="shared-scene__context"><span>Maintenance</span><span class="shared-scene__time">Repair history</span></div>
+          <div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l1.5 1.5L7 4M10 6h11M3 13l1.5 1.5L7 11M10 13h11M3 20l1.5 1.5L7 18M10 20h11"/></svg><strong>Pick up where the last person left off</strong></div>
+          <div class="shared-scene__detail">Photo, location + repair history</div>
+          <div class="shared-scene__detail">Evidence stays with the issue.</div>
+        </div>
+        <div data-world-panel="customer" hidden>
+          <div class="shared-scene__context"><span>Customer</span><span class="shared-scene__time">In-store experience</span></div>
+          <div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><strong>A consistent experience</strong></div>
+          <div class="shared-scene__detail">Different colleague. The same store knowledge.</div>
+          <div class="shared-scene__detail">Clear answers, whoever is on shift.</div>
+        </div>
+      </div>
+    </aside>
+    <button class="world-map__toggle" type="button" aria-label="Pause map animation" title="Pause map animation" hidden>
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path class="world-map__pause-icon" d="M7 5v10M13 5v10"/><path class="world-map__play-icon" d="m7 4 9 6-9 6Z"/></svg>
+    </button>
+  </figure>
+</section>
+
+<section class="section soft-section" id="how"><div class="wrap"><div class="section-heading">
+<div><h2>How PATROL6 understands the job.</h2><p class="understanding__intro">Five building blocks connect the work happening now with what your team knows.</p></div>
+</div><figure class="understanding" data-understanding aria-label="The five building blocks of PATROL6: Timely, Context, Intelligence, Output and Learning">
+  <span class="understanding__sr">Timely connectivity brings work into the system. Context connects the captured evidence to its place and history. Intelligence applies approved site knowledge. Output turns the work into reports. Reviewed learning feeds back into context and guidance for the next shift.</span>
+  <div class="understanding__stage">
+    <svg class="understanding__connections" aria-hidden="true"><defs><marker id="understanding-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 7 4 1 7"/></marker></defs><g data-connections></g></svg>
+    <div class="shared-scene__cue understanding__card" data-node="timely" role="group" aria-label="01 Timely">
+      <div class="shared-scene__context"><span>Timely</span><span class="shared-scene__time">01</span></div>
+      <div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><strong>Stay connected.</strong></div>
+      <div class="understanding__mechanism">Wi-Fi + cellular</div>
+      <div class="shared-scene__detail">Questions and observations arrive while someone can act.</div>
+    </div>
+    <div class="shared-scene__cue understanding__card" data-node="context" role="group" aria-label="02 Context">
+      <div class="shared-scene__context"><span>Context</span><span class="shared-scene__time">02</span></div>
+      <div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5"/><circle cx="12" cy="12" r="4"/></svg><strong>Build the picture.</strong></div>
+      <div class="understanding__mechanism">Video + audio + GPS</div>
+      <div class="shared-scene__detail">Connect what happened to the place, time and earlier records.</div>
+    </div>
+    <div class="shared-scene__cue understanding__card" data-node="intelligence" role="group" aria-label="03 Intelligence">
+      <div class="shared-scene__context"><span>Intelligence</span><span class="shared-scene__time">03</span></div>
+      <div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 7 7 7-7M5 19l7-7 7 7"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><circle cx="12" cy="12" r="3"/></svg><strong>Apply site knowledge.</strong></div>
+      <div class="understanding__mechanism">AI + documents + post orders</div>
+      <div class="shared-scene__detail">Match the situation with approved procedures to guide the next step.</div>
+    </div>
+    <div class="shared-scene__cue understanding__card" data-node="output" role="group" aria-label="04 Output">
+      <div class="shared-scene__context"><span>Output</span><span class="shared-scene__time">04</span></div>
+      <div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8ZM14 3v5h5M8 12h8M8 16h6"/></svg><strong>Create the record.</strong></div>
+      <div class="understanding__mechanism">Automatic reporting</div>
+      <div class="shared-scene__detail">Organize captured work into reports and structured findings, ready to review.</div>
+    </div>
+    <div class="shared-scene__cue understanding__card understanding__card--learning" data-node="learning" role="group" aria-label="05 Learning">
+      <div class="shared-scene__context"><span>Learning</span><span class="shared-scene__time">05</span></div>
+      <div class="shared-scene__status"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6M9 12l2 2 4-4"/></svg><strong>Improve the next shift.</strong></div>
+      <div class="understanding__mechanism">Reviewed feedback + shared knowledge</div>
+      <div class="shared-scene__detail">Approved tips, corrections and outcomes feed back into the context and guidance.</div>
+    </div>
+  </div>
+  <div class="understanding__caption">Each shift adds understanding for the next.</div>
+</figure>
+</div></section>
+<section class="section" id="products"><div class="wrap"><div class="section-heading"><div><h2>Two ways in.<br>One shared understanding.</h2></div></div><div class="product-pair">
+<article class="product-card product-card--photographic"><a class="product-card__link" href="patrol6.html" aria-labelledby="product-patrol6-title"><img class="product-card__image" src="assets/products/product-system-patrol6-v3.jpg" width="1536" height="1024" alt="P1 body camera and BC1 Badge Cam on a pale desk in window light, in front of a monitor showing the Patrol6 live dashboard." loading="lazy" decoding="async"><div class="product-card__body"><p class="eyebrow">AI cameras + operations platform</p><h3 id="product-patrol6-title">Patrol6</h3><p>Follow patrols, verify checkpoints, and turn incidents into reports.</p><ul class="product-card__features" role="list" aria-label="Patrol6 features"><li>Live supervisor visibility</li><li>AI guidance during patrols</li><li>Body and badge cameras</li></ul></div></a></article>
+<article class="product-card product-card--photographic"><a class="product-card__link" href="report6.html" aria-labelledby="product-report6-title"><img class="product-card__image" src="assets/products/product-system-report6-v1.jpg" width="1536" height="1024" alt="A phone showing Report6 observation capture beside a monitor displaying a detailed field report, photographed in soft window light." loading="lazy" decoding="async"><div class="product-card__body"><p class="eyebrow">iPhone + Android reporting app</p><h3 id="product-report6-title">Report6</h3><p>Describe what you see. Get a report with photos, locations, and findings.</p><ul class="product-card__features" role="list" aria-label="Report6 features"><li>Automatic photos while recording</li><li>Inspection templates</li><li>PDF, DOCX, and report links</li></ul></div></a></article>
+</div></div></section>
+<section class="section soft-section" id="solutions"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Solutions</p><h2>Built around your team’s work.</h2></div></div><div class="solutions-grid four"><article class="solution-card solution-card--photographic"><a class="solution-card__link" href="security.html" aria-labelledby="solution-security-title">
+<img class="solution-card__portrait" src="assets/solutions/solution-security-portrait-v1.jpg?v=089fe01cd2" width="896" height="1120" alt="A security guard wearing a P1 body camera in a lobby lit by warm window light." loading="lazy" decoding="async">
+<div class="solution-card__body"><h3 id="solution-security-title">Security guard</h3><p class="solution-benefit">Verify the patrol. See the incident.</p><p>Live visibility, checkpoint proof, AI guidance, and automated reporting.</p></div>
+</a></article><article class="solution-card solution-card--photographic"><a class="solution-card__link" href="property.html" aria-labelledby="solution-property-title">
+<img class="solution-card__portrait" src="assets/solutions/solution-property-portrait-v1.jpg?v=37e09f84a7" width="896" height="1120" alt="A property manager holding her phone during a walkthrough of a sunlit atrium." loading="lazy" decoding="async">
+<div class="solution-card__body"><h3 id="solution-property-title">Property manager</h3><p class="solution-benefit">Walk the property. Reduce the write-up.</p><p>Voice-led inspections, unit turnovers, and work order follow-ups.</p></div>
+</a></article><article class="solution-card solution-card--photographic"><a class="solution-card__link" href="retail.html" aria-labelledby="solution-retail-title">
+<img class="solution-card__portrait" src="assets/solutions/solution-retail-portrait-v1.jpg?v=52ed3462ad" width="896" height="1120" alt="A retail colleague wearing a BC1 Badge Cam in a bright clothing store." loading="lazy" decoding="async">
+<div class="solution-card__body"><h3 id="solution-retail-title">Retail associate</h3><p class="solution-benefit">Capture what happened on the floor.</p><p>Discreet badge cameras and documented store walkthroughs.</p></div>
+</a></article><article class="solution-card solution-card--photographic"><a class="solution-card__link" href="events.html" aria-labelledby="solution-events-title">
+<img class="solution-card__portrait" src="assets/solutions/solution-events-portrait-pendant-v2.jpg?v=22a131579a" width="1122" height="1402" alt="An event host wearing a BC1 Badge Cam pendant welcomes a guest in a sunlit venue." loading="lazy" decoding="async">
+<div class="solution-card__body"><h3 id="solution-events-title">Event staff</h3><p class="solution-benefit">Keep the event record together.</p><p>Security patrols, incident capture, and venue condition reports.</p></div>
+</a></article><article class="solution-card solution-invitation conversation" id="conversation">
+<div><p class="eyebrow">Start with your operation</p>
+<h3>Your industry isn’t listed?</h3>
+<p>If your team works in the field, this could fit your operation too. Show us where you need answers, visibility, or less paperwork.</p></div>
+<div class="conversation-aside"><p>Your team. Your procedures.<br>One shift to start.</p><button class="button light" type="button" data-open-demo="homepage_conversation">Request a demo</button></div>
+</article></div></div></section></main>
+<footer class="site-footer full-footer" id="footer"><div class="wrap">
+  <div class="footer-grid">
+    <div class="footer-intro">
+      <a class="brand" href="index.html#top" aria-label="PATROL6 home"><span class="brand-mark"><span class="brand-word">PATROL</span><span class="brand-digit">6</span></span></a>
+      <p>AI assistance for the work in front of you. Reliable work, supervisor visibility, and less paperwork, with a shared memory for the whole team.</p>
+    </div>
+    <nav class="footer-column" aria-labelledby="footer-patrol6"><h2 id="footer-patrol6">Patrol6</h2><ul>
+      <li><a href="patrol6.html">Overview</a></li>
+      <li><a href="patrol6.html#cameras">Cameras &amp; hardware</a></li>
+      <li><a href="patrol6.html#integrations">Integrations &amp; API</a></li>
+      <li><a href="patrol6.html#pricing">Pricing</a></li>
+      <li><a href="patrol6.html#faq">FAQ</a></li>
+      <li><a href="patrol6.html#support">Support</a></li>
+    </ul></nav>
+    <nav class="footer-column" aria-labelledby="footer-report6"><h2 id="footer-report6">Report6</h2><ul>
+      <li><a href="report6.html">Overview</a></li>
+      <li><a href="report6.html#download">Get the app</a></li>
+      <li><a href="report6.html#templates">Report templates</a></li>
+      <li><a href="report6.html#pricing">Pricing</a></li>
+      <li><a href="report6.html#faq">FAQ</a></li>
+      <li><a href="https://report6.ai/support">Support</a></li>
+    </ul></nav>
+    <nav class="footer-column" aria-labelledby="footer-solutions"><h2 id="footer-solutions">Solutions</h2><ul>
+      <li><a href="security.html">Security</a></li>
+      <li><a href="property.html">Property management</a></li>
+      <li><a href="retail.html">Retail</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="index.html#conversation">Your industry</a></li>
+    </ul></nav>
+    <nav class="footer-column" aria-labelledby="footer-resources"><h2 id="footer-resources">Resources</h2><ul>
+      <li><a href="developers.html">Developer API</a></li>
+      <li><a href="https://trust.patrol6.com/">Trust Center</a></li>
+      <li><a href="enterprise-readiness.html">Enterprise readiness</a></li>
+      <li><a href="privacy-policy.html">Privacy policy</a></li>
+      <li><a href="terms-of-service.html">Terms of service</a></li>
+      <li><a href="accessibility.html">Accessibility</a></li>
+    </ul></nav>
+    <nav class="footer-column" aria-labelledby="footer-company"><h2 id="footer-company">Company</h2><ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="mailto:info@patrol6.com">Contact</a></li>
+      <li><button class="footer-demo" type="button" data-open-demo="footer">Request a demo</button></li>
+    </ul></nav>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copyright">© <span data-current-year>2026</span> PATROL6, Inc. All rights reserved.</p>
+  </div>
+</div></footer><dialog class="demo-dialog" id="demo-request-dialog" aria-labelledby="demo-request-title" aria-describedby="demo-request-intro">
+  <button class="demo-dialog__close" type="button" data-close-demo aria-label="Close demo request"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  <h2 id="demo-request-title">Request a demo</h2>
+  <p class="demo-dialog__intro" id="demo-request-intro">Fill out the form below and we’ll get back to you shortly.</p>
+  <form class="demo-form" action="https://formsubmit.co/ajax/info@patrol6.com" method="post">
+    <input type="hidden" name="_subject" value="Demo Request - PATROL6">
+    <input type="hidden" name="product" value="General">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden aria-hidden="true">
+    <fieldset class="demo-form__fields">
+      <legend class="demo-form__sr-only">Your contact details</legend>
+      <div class="demo-form__field"><label for="demo-name">Name <span aria-hidden="true">*</span></label><input id="demo-name" name="name" autocomplete="name" required maxlength="200" autofocus></div>
+      <div class="demo-form__field"><label for="demo-organization">Organization <span class="demo-form__optional">(optional)</span></label><input id="demo-organization" name="organization" autocomplete="organization" maxlength="200"></div>
+      <div class="demo-form__field"><label for="demo-email">Email <span aria-hidden="true">*</span></label><input id="demo-email" name="email" type="email" autocomplete="email" required maxlength="254"></div>
+      <div class="demo-form__field"><label for="demo-phone">Phone <span class="demo-form__optional">(optional)</span></label><input id="demo-phone" name="phone" type="tel" autocomplete="tel" maxlength="80"></div>
+      <div class="demo-form__field demo-form__field--wide"><label for="demo-note">Note <span class="demo-form__optional">(optional)</span></label><textarea id="demo-note" name="note" rows="3" maxlength="5000" placeholder="Anything you’d like us to know?"></textarea></div>
+    </fieldset>
+    <p class="demo-form__required">* Required fields</p>
+    <p class="demo-form__error" role="alert" tabindex="-1" hidden>We couldn’t confirm your request. Please try again or email <a href="mailto:info@patrol6.com">info@patrol6.com</a>.</p>
+    <button class="button demo-form__submit" type="submit">Submit request</button>
+    <span class="demo-form__sr-only" role="status" data-demo-status></span>
+    <p class="demo-form__email">Prefer email? <a href="mailto:info@patrol6.com">info@patrol6.com</a></p>
+  </form>
+  <div class="demo-dialog__success" hidden tabindex="-1">
+    <span class="demo-dialog__check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>
+    <p>Your demo request is on the way. We’ll respond as soon as possible.</p>
+    <button class="button" type="button" data-close-demo>Close</button>
+  </div>
+</dialog>
+</body></html>

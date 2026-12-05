@@ -1,0 +1,241 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D/A</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002039410</cik>
+        <entityName>Latitude IV, L.P.</entityName>
+        <issuerAddress>
+            <street1>SUITE 1, FIRST FLOOR</street1>
+            <street2>THE ENERGY CENTRE, ADMIRAL PARK</street2>
+            <city>ST PETER PORT</city>
+            <stateOrCountry>Y7</stateOrCountry>
+            <stateOrCountryDescription>GUERNSEY</stateOrCountryDescription>
+            <zipCode>GY1 2BB</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>44 1481 722066</issuerPhoneNumber>
+        <jurisdictionOfInc>GUERNSEY</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2024</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Latitude IV GP Limited</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Suite 1, First Floor</street1>
+                <street2>The Energy Centre, Admiral Park</street2>
+                <city>St. Peter Port</city>
+                <stateOrCountry>Y7</stateOrCountry>
+                <stateOrCountryDescription>GUERNSEY</stateOrCountryDescription>
+                <zipCode>GY1 2BB</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>The general partner of the Issuer.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>N/A</firstName>
+                <lastName>Phoenix Court Fund Management Limited</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Suite 1, First Floor</street1>
+                <street2>The Energy Centre, Admiral Park</street2>
+                <city>St. Peter Port</city>
+                <stateOrCountry>Y7</stateOrCountry>
+                <stateOrCountryDescription>GUERNSEY</stateOrCountryDescription>
+                <zipCode>GY1 2BB</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Manager of the Issuer.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Matthew</firstName>
+                <lastName>Westgarth-Smith</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Suite 1, First Floor</street1>
+                <street2>The Energy Centre, Admiral Park</street2>
+                <city>St. Peter Port</city>
+                <stateOrCountry>Y7</stateOrCountry>
+                <stateOrCountryDescription>GUERNSEY</stateOrCountryDescription>
+                <zipCode>GY1 2BB</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Director of the Manager of the Issuer.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Megan</firstName>
+                <lastName>Thomas</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Suite 1, First Floor</street1>
+                <street2>The Energy Centre, Admiral Park</street2>
+                <city>St. Peter Port</city>
+                <stateOrCountry>Y7</stateOrCountry>
+                <stateOrCountryDescription>GUERNSEY</stateOrCountryDescription>
+                <zipCode>GY1 2BB</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Director of the Manager of the Issuer.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Abbie</firstName>
+                <lastName>Hewlett</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Suite 1, First Floor</street1>
+                <street2>The Energy Centre, Admiral Park</street2>
+                <city>St. Peter Port</city>
+                <stateOrCountry>Y7</stateOrCountry>
+                <stateOrCountryDescription>GUERNSEY</stateOrCountryDescription>
+                <zipCode>GY1 2BB</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Director of the Manager of the Issuer.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Kristy</firstName>
+                <lastName>Webber</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Suite 1, First Floor</street1>
+                <street2>The Energy Centre, Admiral Park</street2>
+                <city>St. Peter Port</city>
+                <stateOrCountry>Y7</stateOrCountry>
+                <stateOrCountryDescription>GUERNSEY</stateOrCountryDescription>
+                <zipCode>GY1 2BB</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Director of the Manager of the Issuer.</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Alice</firstName>
+                <lastName>Meerveld</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>Suite 1, First Floor</street1>
+                <street2>The Energy Centre, Admiral Park</street2>
+                <city>St. Peter Port</city>
+                <stateOrCountry>Y7</stateOrCountry>
+                <stateOrCountryDescription>GUERNSEY</stateOrCountryDescription>
+                <zipCode>GY1 2BB</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Director</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Director of the Manager of the Issuer.</relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Private Equity Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Not Applicable</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>true</isAmendment>
+                <previousAccessionNumber>0002039413-24-000002</previousAccessionNumber>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <value>2024-12-06</value>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>true</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>61005317</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse>Total Amount Sold converted from GBP to USD on December 1, 2025 at a rate of GBP 1 to USD 1.3256 and reflect amounts sold to US persons only.</clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>11</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse>The Manager of the Issuer will receive a fee for
+management services, which will equal a percentage
+of the total commitments of the Issuer's investors as
+specified in the limited partnership agreement.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>Latitude IV, L.P.</issuerName>
+                <signatureName>/s/ Kristy Webber</signatureName>
+                <nameOfSigner>Kristy Webber</nameOfSigner>
+                <signatureTitle>Director of the Manager</signatureTitle>
+                <signatureDate>2025-12-04</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

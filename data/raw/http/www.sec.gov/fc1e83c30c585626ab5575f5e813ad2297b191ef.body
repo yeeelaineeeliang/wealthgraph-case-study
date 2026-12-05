@@ -1,0 +1,163 @@
+<?xml version="1.0"?>
+<edgarSubmission>
+
+    <schemaVersion>X0708</schemaVersion>
+
+    <submissionType>D</submissionType>
+
+    <testOrLive>LIVE</testOrLive>
+
+    <primaryIssuer>
+        <cik>0002083919</cik>
+        <entityName>NPGF 2025 Co-Investment S.L.P. - Strike Compartment I</entityName>
+        <issuerAddress>
+            <street1>16 AVENUE DE MESSINE</street1>
+            <city>PARIS</city>
+            <stateOrCountry>I0</stateOrCountry>
+            <stateOrCountryDescription>FRANCE</stateOrCountryDescription>
+            <zipCode>75008</zipCode>
+        </issuerAddress>
+        <issuerPhoneNumber>33 6 71 04 15 64</issuerPhoneNumber>
+        <jurisdictionOfInc>FRANCE</jurisdictionOfInc>
+        <issuerPreviousNameList>
+            <value>None</value>
+        </issuerPreviousNameList>
+        <edgarPreviousNameList>
+            <value>None</value>
+        </edgarPreviousNameList>
+        <entityType>Limited Partnership</entityType>
+        <yearOfInc>
+            <withinFiveYears>true</withinFiveYears>
+            <value>2025</value>
+        </yearOfInc>
+    </primaryIssuer>
+
+    <relatedPersonsList>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Yann-Herve</firstName>
+                <middleName>De L'estang</middleName>
+                <lastName>Du Rusquec</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>16 avenue de Messine</street1>
+                <city>Paris</city>
+                <stateOrCountry>I0</stateOrCountry>
+                <stateOrCountryDescription>FRANCE</stateOrCountryDescription>
+                <zipCode>75008</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>[none]</firstName>
+                <lastName>Noteus Partners SAS</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>16 avenue de Messine</street1>
+                <city>Paris</city>
+                <stateOrCountry>I0</stateOrCountry>
+                <stateOrCountryDescription>FRANCE</stateOrCountryDescription>
+                <zipCode>75008</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Promoter</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification>Manager of the Issuer</relationshipClarification>
+        </relatedPersonInfo>
+        <relatedPersonInfo>
+            <relatedPersonName>
+                <firstName>Laurent</firstName>
+                <lastName>Dronniou</lastName>
+            </relatedPersonName>
+            <relatedPersonAddress>
+                <street1>16 avenue de Messine</street1>
+                <city>Paris</city>
+                <stateOrCountry>I0</stateOrCountry>
+                <stateOrCountryDescription>FRANCE</stateOrCountryDescription>
+                <zipCode>75008</zipCode>
+            </relatedPersonAddress>
+            <relatedPersonRelationshipList>
+                <relationship>Executive Officer</relationship>
+            </relatedPersonRelationshipList>
+            <relationshipClarification></relationshipClarification>
+        </relatedPersonInfo>
+    </relatedPersonsList>
+
+    <offeringData>
+        <industryGroup>
+            <industryGroupType>Pooled Investment Fund</industryGroupType>
+            <investmentFundInfo>
+                <investmentFundType>Private Equity Fund</investmentFundType>
+                <is40Act>false</is40Act>
+            </investmentFundInfo>
+        </industryGroup>
+        <issuerSize>
+            <revenueRange>Decline to Disclose</revenueRange>
+        </issuerSize>
+        <federalExemptionsExclusions>
+            <item>06b</item>
+            <item>3C</item>
+            <item>3C.7</item>
+        </federalExemptionsExclusions>
+        <typeOfFiling>
+            <newOrAmendment>
+                <isAmendment>false</isAmendment>
+            </newOrAmendment>
+            <dateOfFirstSale>
+                <yetToOccur>true</yetToOccur>
+            </dateOfFirstSale>
+        </typeOfFiling>
+        <durationOfOffering>
+            <moreThanOneYear>false</moreThanOneYear>
+        </durationOfOffering>
+        <typesOfSecuritiesOffered>
+            <isEquityType>true</isEquityType>
+            <isPooledInvestmentFundType>true</isPooledInvestmentFundType>
+        </typesOfSecuritiesOffered>
+        <businessCombinationTransaction>
+            <isBusinessCombinationTransaction>false</isBusinessCombinationTransaction>
+            <clarificationOfResponse></clarificationOfResponse>
+        </businessCombinationTransaction>
+        <minimumInvestmentAccepted>0</minimumInvestmentAccepted>
+        <salesCompensationList></salesCompensationList>
+        <offeringSalesAmounts>
+            <totalOfferingAmount>Indefinite</totalOfferingAmount>
+            <totalAmountSold>0</totalAmountSold>
+            <totalRemaining>Indefinite</totalRemaining>
+            <clarificationOfResponse></clarificationOfResponse>
+        </offeringSalesAmounts>
+        <investors>
+            <hasNonAccreditedInvestors>false</hasNonAccreditedInvestors>
+            <totalNumberAlreadyInvested>0</totalNumberAlreadyInvested>
+        </investors>
+        <salesCommissionsFindersFees>
+            <salesCommissions>
+                <dollarAmount>0</dollarAmount>
+            </salesCommissions>
+            <findersFees>
+                <dollarAmount>0</dollarAmount>
+            </findersFees>
+            <clarificationOfResponse></clarificationOfResponse>
+        </salesCommissionsFindersFees>
+        <useOfProceeds>
+            <grossProceedsUsed>
+                <dollarAmount>0</dollarAmount>
+            </grossProceedsUsed>
+            <clarificationOfResponse>The manger is entitled to an investment management fee.  This is discussed in the Issuer's confidential offering documents.</clarificationOfResponse>
+        </useOfProceeds>
+        <signatureBlock>
+            <authorizedRepresentative>false</authorizedRepresentative>
+            <signature>
+                <issuerName>NPGF 2025 Co-Investment S.L.P. - Strike Compartment I</issuerName>
+                <signatureName>/s/ Yann-Herve Du Rusquec</signatureName>
+                <nameOfSigner>Yann-Herve Du Rusquec</nameOfSigner>
+                <signatureTitle>President</signatureTitle>
+                <signatureDate>2025-09-09</signatureDate>
+            </signature>
+        </signatureBlock>
+    </offeringData>
+</edgarSubmission>

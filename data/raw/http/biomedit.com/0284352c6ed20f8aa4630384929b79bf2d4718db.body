@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /content-modules/
+Disallow: /home-video/
+Disallow: /notes/
+Disallow: /series-c/
+Disallow: /keystatic/
+
+Sitemap: https://www.biomedit.com/sitemap-index.xml
